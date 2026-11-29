@@ -17,17 +17,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/217893148?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.</div>",
-            "url": "https://github.com/Tushar20250/cheque-flask-api",
-            "title": "Tushar20250/cheque-flask-api: Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.",
-            "date_modified": "2026-11-28T05:45:00.000Z",
-            "date_published": "2026-11-28T05:43:26.000Z",
-            "author": {
-                "name": "Tushar20250",
-                "url": "https://github.com/Tushar20250"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/46831531?u=5ab9981b2dd76955cedb0d17615de26c9e138a8b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unsupervised anomaly detection for James Webb Space Telescope images, with DINOv3 features and a web viewer for the ranked tiles</div>",
             "url": "https://github.com/SomethingObvious/jwst-peculiar",
             "title": "SomethingObvious/jwst-peculiar: Unsupervised anomaly detection for James Webb Space Telescope images, with DINOv3 features and a web viewer for the ranked tiles",
@@ -39,6 +28,17 @@
             }
         },
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.</div>",
+            "url": "https://github.com/wlejon/brovisionml",
+            "title": "wlejon/brovisionml: Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.",
+            "date_modified": "2026-11-25T04:21:55.000Z",
+            "date_published": "2026-05-31T17:50:51.000Z",
+            "author": {
+                "name": "wlejon",
+                "url": "https://github.com/wlejon"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/240330551?u=bcbcd548c7b70016e4fe7e7c88a00f94f3244c86&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>GeoRecViT: Heterogeneous Recursive ViT with SAM 3 and DINOv3-SAT for Remote Sensing Segmentation</div>",
             "url": "https://github.com/wangyam1/GeoRecViT",
             "title": "wangyam1/GeoRecViT: GeoRecViT: Heterogeneous Recursive ViT with SAM 3 and DINOv3-SAT for Remote Sensing Segmentation",
@@ -47,6 +47,50 @@
             "author": {
                 "name": "wangyam1",
                 "url": "https://github.com/wangyam1"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/59510520?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Frozen DINOv3 features for Martian terrain segmentation on AI4Mars: notebook, results and figures</div>",
+            "url": "https://github.com/gonzaquis29/DinoV3-AI4Mars",
+            "title": "gonzaquis29/DinoV3-AI4Mars: Frozen DINOv3 features for Martian terrain segmentation on AI4Mars: notebook, results and figures",
+            "date_modified": "2026-11-28T15:16:29.000Z",
+            "date_published": "2026-10-23T21:31:32.000Z",
+            "author": {
+                "name": "gonzaquis29",
+                "url": "https://github.com/gonzaquis29"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/248142648?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>**Safety-gated, causal vision controller research for Watch Dogs 2 driving — training, offline replay, and DINOv3 policy evaluation.**</div>",
+            "url": "https://github.com/thatsmeeeee/wd2-fsd",
+            "title": "thatsmeeeee/wd2-fsd: **Safety-gated, causal vision controller research for Watch Dogs 2 driving — training, offline replay, and DINOv3 policy evaluation.**",
+            "date_modified": "2026-07-28T15:32:23.000Z",
+            "date_published": "2026-07-28T15:28:26.000Z",
+            "author": {
+                "name": "thatsmeeeee",
+                "url": "https://github.com/thatsmeeeee"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.</div>",
+            "url": "https://github.com/flyaurelien/kinesia",
+            "title": "flyaurelien/kinesia: Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.",
+            "date_modified": "2026-11-28T17:43:24.000Z",
+            "date_published": "2026-10-08T12:38:06.000Z",
+            "author": {
+                "name": "flyaurelien",
+                "url": "https://github.com/flyaurelien"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/217893148?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.</div>",
+            "url": "https://github.com/Tushar20250/cheque-flask-api",
+            "title": "Tushar20250/cheque-flask-api: Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.",
+            "date_modified": "2026-11-28T05:45:00.000Z",
+            "date_published": "2026-11-28T05:43:26.000Z",
+            "author": {
+                "name": "Tushar20250",
+                "url": "https://github.com/Tushar20250"
             }
         },
         {
@@ -119,7 +163,7 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/102985398?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Person re-identification for retail footfall &amp; repeat-customer analytics: DINOv3 ViT-B/16 fine-tuned with triplet loss + EMA teacher-student (cross-view consistency), a rule-based matching engine, and an optional age/gender head.</div>",
             "url": "https://github.com/ai-by-sourav/dinov3-retail-reid",
             "title": "ai-by-sourav/dinov3-retail-reid: Person re-identification for retail footfall & repeat-customer analytics: DINOv3 ViT-B/16 fine-tuned with triplet loss + EMA teacher-student (cross-view consistency), a rule-based matching engine, and an optional age/gender head.",
-            "date_modified": "2026-11-27T19:57:08.000Z",
+            "date_modified": "2026-11-28T11:13:29.000Z",
             "date_published": "2026-11-27T19:54:16.000Z",
             "author": {
                 "name": "ai-by-sourav",
@@ -179,50 +223,6 @@
             "author": {
                 "name": "Bovi-analytics",
                 "url": "https://github.com/Bovi-analytics"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75785469?u=ed39a902a97a4c8c71615b4a0111e4d2363df279&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Master's thesis codebase (OVGU Magdeburg &amp; SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.</div>",
-            "url": "https://github.com/kiranbabuthatha/wild-fish-zeroshot-clustering",
-            "title": "kiranbabuthatha/wild-fish-zeroshot-clustering: Master's thesis codebase (OVGU Magdeburg & SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.",
-            "date_modified": "2026-11-26T17:25:48.000Z",
-            "date_published": "2026-11-26T07:53:59.000Z",
-            "author": {
-                "name": "kiranbabuthatha",
-                "url": "https://github.com/kiranbabuthatha"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/290115286?u=bd6031d4d6c28bc50cf12171d90f5a6d674cb818&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tesla FSD V15 Deployment Attempt — an independent, offline recreation of Reality View using real KITTI stereo footage, DINOv3 and conditional diffusion.</div>",
-            "url": "https://github.com/lewislew666/Tesla-FSD-V15-Deployment-Attempt",
-            "title": "lewislew666/Tesla-FSD-V15-Deployment-Attempt: Tesla FSD V15 Deployment Attempt — an independent, offline recreation of Reality View using real KITTI stereo footage, DINOv3 and conditional diffusion.",
-            "date_modified": "2026-11-27T07:20:12.000Z",
-            "date_published": "2026-11-26T07:41:53.000Z",
-            "author": {
-                "name": "lewislew666",
-                "url": "https://github.com/lewislew666"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/147647438?u=581dbfcd9e0c0334a967a67cd59e927c0e3ecc49&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Every shelf. In sight. Shelf intelligence from ceiling cameras: right product, how full, and a to-do list for the store staff.</div>",
-            "url": "https://github.com/franciscogfsm/ShelfOS",
-            "title": "franciscogfsm/ShelfOS: Every shelf. In sight. Shelf intelligence from ceiling cameras: right product, how full, and a to-do list for the store staff.",
-            "date_modified": "2026-11-26T13:02:30.000Z",
-            "date_published": "2026-10-10T11:47:21.000Z",
-            "author": {
-                "name": "franciscogfsm",
-                "url": "https://github.com/franciscogfsm"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/178766753?u=4ca07d928af4333f4d356bb1ae116e61322df9da&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Rice leaf disease classification using DINOv3 ViT-Huge+ transfer learning</div>",
-            "url": "https://github.com/dontpanic-v/DINOv3-Rice-leaf-classifier",
-            "title": "dontpanic-v/DINOv3-Rice-leaf-classifier: Rice leaf disease classification using DINOv3 ViT-Huge+ transfer learning",
-            "date_modified": "2026-11-26T11:45:47.000Z",
-            "date_published": "2026-11-26T11:45:36.000Z",
-            "author": {
-                "name": "dontpanic-v",
-                "url": "https://github.com/dontpanic-v"
             }
         }
     ]
