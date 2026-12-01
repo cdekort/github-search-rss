@@ -6,6 +6,28 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/12496416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper</div>",
+            "url": "https://github.com/harveyalferez/zircon-morphology",
+            "title": "harveyalferez/zircon-morphology: Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper",
+            "date_modified": "2026-12-01T14:24:55.000Z",
+            "date_published": "2026-12-01T14:24:44.000Z",
+            "author": {
+                "name": "harveyalferez",
+                "url": "https://github.com/harveyalferez"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/110649214?u=aae4edb5a873ec6bcd68dc4b238f7a3bed33ec5e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>AstraTag — Local character &amp; multi-label image tagging workbench powered by DINOv3 + LoRA (PySide6 + PyTorch). 专注人物/角色多标签识别与本地图库归档，同样支持服装、物件、宠物/动物、画风等自定义视觉标签。</div>",
+            "url": "https://github.com/AlyoshaLV999/AstraTag",
+            "title": "AlyoshaLV999/AstraTag: AstraTag — Local character & multi-label image tagging workbench powered by DINOv3 + LoRA (PySide6 + PyTorch). 专注人物/角色多标签识别与本地图库归档，同样支持服装、物件、宠物/动物、画风等自定义视觉标签。",
+            "date_modified": "2026-12-01T13:57:25.000Z",
+            "date_published": "2026-09-20T04:53:27.000Z",
+            "author": {
+                "name": "AlyoshaLV999",
+                "url": "https://github.com/AlyoshaLV999"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/209926562?u=917c0d92dfab9976a7a800bfd803dd03f54b0b88&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)</div>",
             "url": "https://github.com/tomgrizz/ganaraska-live",
             "title": "tomgrizz/ganaraska-live: Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)",
@@ -28,25 +50,80 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/46831531?u=5ab9981b2dd76955cedb0d17615de26c9e138a8b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Unsupervised anomaly detection for James Webb Space Telescope images, with DINOv3 features and a web viewer for the ranked tiles</div>",
-            "url": "https://github.com/SomethingObvious/jwst-peculiar",
-            "title": "SomethingObvious/jwst-peculiar: Unsupervised anomaly detection for James Webb Space Telescope images, with DINOv3 features and a web viewer for the ranked tiles",
-            "date_modified": "2026-11-21T19:32:56.000Z",
-            "date_published": "2026-01-03T07:48:06.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.</div>",
+            "url": "https://github.com/flyaurelien/kinesia",
+            "title": "flyaurelien/kinesia: Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.",
+            "date_modified": "2026-12-01T10:49:38.000Z",
+            "date_published": "2026-10-08T12:38:06.000Z",
             "author": {
-                "name": "SomethingObvious",
-                "url": "https://github.com/SomethingObvious"
+                "name": "flyaurelien",
+                "url": "https://github.com/flyaurelien"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/255753239?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>RS-MUCA road-barrier segmentation: DINOv3 ViT-L Teacher + SegFormer-B3 Student (final model, experiments, report)</div>",
-            "url": "https://github.com/jiaguolin-3667/RS-MUCA",
-            "title": "jiaguolin-3667/RS-MUCA: RS-MUCA road-barrier segmentation: DINOv3 ViT-L Teacher + SegFormer-B3 Student (final model, experiments, report)",
-            "date_modified": "2026-11-29T23:42:15.000Z",
-            "date_published": "2026-11-29T23:40:29.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75724261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
+            "title": "jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
+            "date_modified": "2026-09-28T00:41:29.000Z",
+            "date_published": "2026-02-05T11:01:15.000Z",
             "author": {
-                "name": "jiaguolin-3667",
-                "url": "https://github.com/jiaguolin-3667"
+                "name": "jayd972",
+                "url": "https://github.com/jayd972"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/163404300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>SayEye 초기 실험 · YOLO11s-seg에 VFM(SigLIP2 · DINOv3) 지식증류 파일럿 · 인공지능종합설계 2026</div>",
+            "url": "https://github.com/window7458/AI-Comprehensive-Design",
+            "title": "window7458/AI-Comprehensive-Design: SayEye 초기 실험 · YOLO11s-seg에 VFM(SigLIP2 · DINOv3) 지식증류 파일럿 · 인공지능종합설계 2026",
+            "date_modified": "2026-12-01T10:31:40.000Z",
+            "date_published": "2026-09-30T02:10:04.000Z",
+            "author": {
+                "name": "window7458",
+                "url": "https://github.com/window7458"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>",
+            "url": "https://github.com/kaigeliang/LoupeAD",
+            "title": "kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection",
+            "date_modified": "2026-11-29T18:10:48.000Z",
+            "date_published": "2026-10-20T11:36:55.000Z",
+            "author": {
+                "name": "kaigeliang",
+                "url": "https://github.com/kaigeliang"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/80533774?u=f332ba6a56099a2d60a6b4d1be693d8ffcfa05f0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Data and code for \"Characterizing the Visual Homogenization of LLM-Generated Homepages Using DINOv3 Embeddings and a Paired Pre-Generative Web Baseline\" (IDEA HCI 2027): 200 pre-generative homepages paired with Claude Sonnet 5.5 and Gemini 3.6 Flash pages.</div>",
+            "url": "https://github.com/nadiapnworks/llm-homepage-homogenization",
+            "title": "nadiapnworks/llm-homepage-homogenization: Data and code for \"Characterizing the Visual Homogenization of LLM-Generated Homepages Using DINOv3 Embeddings and a Paired Pre-Generative Web Baseline\" (IDEA HCI 2027): 200 pre-generative homepages paired with Claude Sonnet 5.5 and Gemini 3.6 Flash pages.",
+            "date_modified": "2026-12-01T03:52:57.000Z",
+            "date_published": "2026-12-01T03:27:26.000Z",
+            "author": {
+                "name": "nadiapnworks",
+                "url": "https://github.com/nadiapnworks"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/161004754?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Demo workspace for DINOv3-based fresh lunar crater detection</div>",
+            "url": "https://github.com/liuxinigg/dinov3_crater_demo",
+            "title": "liuxinigg/dinov3_crater_demo: Demo workspace for DINOv3-based fresh lunar crater detection",
+            "date_modified": "2026-12-01T04:23:50.000Z",
+            "date_published": "2026-08-01T02:08:48.000Z",
+            "author": {
+                "name": "liuxinigg",
+                "url": "https://github.com/liuxinigg"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/58487608?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A self-supervised computer vision project testing whether hospital-specific visual prompts and LoRA adapters help DINOv3 generalize to unseen hospitals. Using Camelyon17-WILDS, we remove the prompts and adapters after training and evaluate the shared backbone on tumor detection in histopathology images.</div>",
+            "url": "https://github.com/mohit-cell/HistoPrompt-LoRA",
+            "title": "mohit-cell/HistoPrompt-LoRA: A self-supervised computer vision project testing whether hospital-specific visual prompts and LoRA adapters help DINOv3 generalize to unseen hospitals. Using Camelyon17-WILDS, we remove the prompts and adapters after training and evaluate the shared backbone on tumor detection in histopathology images.",
+            "date_modified": "2026-12-01T01:45:55.000Z",
+            "date_published": "2026-12-01T01:45:53.000Z",
+            "author": {
+                "name": "mohit-cell",
+                "url": "https://github.com/mohit-cell"
             }
         },
         {
@@ -58,6 +135,72 @@
             "author": {
                 "name": "gonzaquis29",
                 "url": "https://github.com/gonzaquis29"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/65287357?u=570cdc7c29f63b2873ade16b89a0ed119c1b19d5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/nguyenlean96/dinov3-cli",
+            "title": "nguyenlean96/dinov3-cli",
+            "date_modified": "2026-11-21T19:50:12.000Z",
+            "date_published": "2026-05-14T03:22:36.000Z",
+            "author": {
+                "name": "nguyenlean96",
+                "url": "https://github.com/nguyenlean96"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38573173?u=c782ae0c30b0c5d4b01eda58230ea90a5d9a9287&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.</div>",
+            "url": "https://github.com/kingwingfly/lets_embed",
+            "title": "kingwingfly/lets_embed: A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.",
+            "date_modified": "2026-11-29T17:15:46.000Z",
+            "date_published": "2026-05-17T07:13:23.000Z",
+            "author": {
+                "name": "kingwingfly",
+                "url": "https://github.com/kingwingfly"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/109196606?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>HKU COMP9501 Group 14: noise-robust DINOv3 + ACT manipulation experiments on PushT and RoboTwin 2.0.</div>",
+            "url": "https://github.com/Yuzuruuuu/noise-robust-manipulation",
+            "title": "Yuzuruuuu/noise-robust-manipulation: HKU COMP9501 Group 14: noise-robust DINOv3 + ACT manipulation experiments on PushT and RoboTwin 2.0.",
+            "date_modified": "2026-11-30T09:30:05.000Z",
+            "date_published": "2026-11-30T09:29:13.000Z",
+            "author": {
+                "name": "Yuzuruuuu",
+                "url": "https://github.com/Yuzuruuuu"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/53022797?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Applying dinov3 to whale identification to help with tedious counting and labeling task</div>",
+            "url": "https://github.com/Trudes808/Dinov3-WhaleID",
+            "title": "Trudes808/Dinov3-WhaleID: Applying dinov3 to whale identification to help with tedious counting and labeling task",
+            "date_modified": "2026-10-23T14:21:46.000Z",
+            "date_published": "2025-12-19T00:23:18.000Z",
+            "author": {
+                "name": "Trudes808",
+                "url": "https://github.com/Trudes808"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.</div>",
+            "url": "https://github.com/wlejon/brovisionml",
+            "title": "wlejon/brovisionml: Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.",
+            "date_modified": "2026-11-25T04:21:55.000Z",
+            "date_published": "2026-05-31T17:50:51.000Z",
+            "author": {
+                "name": "wlejon",
+                "url": "https://github.com/wlejon"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/255753239?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>RS-MUCA road-barrier segmentation: DINOv3 ViT-L Teacher + SegFormer-B3 Student (final model, experiments, report)</div>",
+            "url": "https://github.com/jiaguolin-3667/RS-MUCA",
+            "title": "jiaguolin-3667/RS-MUCA: RS-MUCA road-barrier segmentation: DINOv3 ViT-L Teacher + SegFormer-B3 Student (final model, experiments, report)",
+            "date_modified": "2026-11-29T23:42:15.000Z",
+            "date_published": "2026-11-29T23:40:29.000Z",
+            "author": {
+                "name": "jiaguolin-3667",
+                "url": "https://github.com/jiaguolin-3667"
             }
         },
         {
@@ -80,149 +223,6 @@
             "author": {
                 "name": "vincentamato",
                 "url": "https://github.com/vincentamato"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>",
-            "url": "https://github.com/kaigeliang/LoupeAD",
-            "title": "kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection",
-            "date_modified": "2026-11-29T18:10:48.000Z",
-            "date_published": "2026-10-20T11:36:55.000Z",
-            "author": {
-                "name": "kaigeliang",
-                "url": "https://github.com/kaigeliang"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/225652879?u=3a02a9c787f4c670e4790b532e5e013268374a11&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Controlled benchmark of frozen visual representations for outfit compatibility across Polyvore, IQON3000 and human-grounded A100, with robustness, calibration and efficiency analysis.</div>",
-            "url": "https://github.com/alifarzadjamali/fashion-compatibility-benchmark",
-            "title": "alifarzadjamali/fashion-compatibility-benchmark: Controlled benchmark of frozen visual representations for outfit compatibility across Polyvore, IQON3000 and human-grounded A100, with robustness, calibration and efficiency analysis.",
-            "date_modified": "2026-11-27T15:50:34.000Z",
-            "date_published": "2026-03-25T17:20:53.000Z",
-            "author": {
-                "name": "alifarzadjamali",
-                "url": "https://github.com/alifarzadjamali"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/129951892?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.</div>",
-            "url": "https://github.com/MikyLanfra/ffdamage",
-            "title": "MikyLanfra/ffdamage: Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.",
-            "date_modified": "2026-11-29T09:10:06.000Z",
-            "date_published": "2026-11-27T14:20:37.000Z",
-            "author": {
-                "name": "MikyLanfra",
-                "url": "https://github.com/MikyLanfra"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/290115286?u=bd6031d4d6c28bc50cf12171d90f5a6d674cb818&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tesla FSD V15 Deployment Attempt — an independent, offline recreation of Reality View using real KITTI stereo footage, DINOv3 and conditional diffusion.</div>",
-            "url": "https://github.com/lewislew666/Tesla-FSD-V15-Deployment-Attempt",
-            "title": "lewislew666/Tesla-FSD-V15-Deployment-Attempt: Tesla FSD V15 Deployment Attempt — an independent, offline recreation of Reality View using real KITTI stereo footage, DINOv3 and conditional diffusion.",
-            "date_modified": "2026-11-29T15:50:55.000Z",
-            "date_published": "2026-11-26T07:41:53.000Z",
-            "author": {
-                "name": "lewislew666",
-                "url": "https://github.com/lewislew666"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/131695330?u=650bfe73ecd381de1e3880d9c57428b332ad3735&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Open-source Reality View (Tesla FSD v15-inspired): real-time 360° drone-view synthesis from 4 robot cameras via pixel-space Hourglass DiT MeanFlow &amp; DINOv3 in MuJoCo (58 FPS, no 3D/VAE).</div>",
-            "url": "https://github.com/JasonG98/reality-view-zero",
-            "title": "JasonG98/reality-view-zero: Open-source Reality View (Tesla FSD v15-inspired): real-time 360° drone-view synthesis from 4 robot cameras via pixel-space Hourglass DiT MeanFlow & DINOv3 in MuJoCo (58 FPS, no 3D/VAE).",
-            "date_modified": "2026-11-29T15:48:11.000Z",
-            "date_published": "2026-11-25T11:43:27.000Z",
-            "author": {
-                "name": "JasonG98",
-                "url": "https://github.com/JasonG98"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.</div>",
-            "url": "https://github.com/wlejon/brovisionml",
-            "title": "wlejon/brovisionml: Pure C++20 vision-model inference on brotensor (CPU, CUDA, Metal, Vulkan): SAM, Depth-Anything-V2, DSINE, BiRefNet, OWLv2, DINOv3, StyleGAN3, and ControlNet annotators.",
-            "date_modified": "2026-11-25T04:21:55.000Z",
-            "date_published": "2026-05-31T17:50:51.000Z",
-            "author": {
-                "name": "wlejon",
-                "url": "https://github.com/wlejon"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/248142648?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>**Safety-gated, causal vision controller research for Watch Dogs 2 driving — training, offline replay, and DINOv3 policy evaluation.**</div>",
-            "url": "https://github.com/thatsmeeeee/wd2-fsd",
-            "title": "thatsmeeeee/wd2-fsd: **Safety-gated, causal vision controller research for Watch Dogs 2 driving — training, offline replay, and DINOv3 policy evaluation.**",
-            "date_modified": "2026-07-28T15:32:23.000Z",
-            "date_published": "2026-07-28T15:28:26.000Z",
-            "author": {
-                "name": "thatsmeeeee",
-                "url": "https://github.com/thatsmeeeee"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.</div>",
-            "url": "https://github.com/flyaurelien/kinesia",
-            "title": "flyaurelien/kinesia: Multi-person 3D motion capture from a single fixed-camera video: SAM 3.1, SAM 3D Body and DINOv3 turned into a video system with tracking, re-identification, foot-contact physics and a web viewer. 93.4 3DPCK and 82.1 HOTA on MuPoTS-3D.",
-            "date_modified": "2026-11-29T08:20:26.000Z",
-            "date_published": "2026-10-08T12:38:06.000Z",
-            "author": {
-                "name": "flyaurelien",
-                "url": "https://github.com/flyaurelien"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/217893148?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.</div>",
-            "url": "https://github.com/Tushar20250/cheque-flask-api",
-            "title": "Tushar20250/cheque-flask-api: Flask REST API that finds a signature on a cheque with Gemma 4 and verifies it as genuine or forged with DINOv3.",
-            "date_modified": "2026-11-28T05:45:00.000Z",
-            "date_published": "2026-11-28T05:43:26.000Z",
-            "author": {
-                "name": "Tushar20250",
-                "url": "https://github.com/Tushar20250"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/180333412?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>42 configurations (11 frozen, 31 fine-tuned) of vision foundation models for 11-class Arctic tundra vegetation mapping from drone orthomosaics. Tile context, mean-field smoothing, LoRA and GNN controls.</div>",
-            "url": "https://github.com/Lmague/uav-vegetation-vfm",
-            "title": "Lmague/uav-vegetation-vfm: 42 configurations (11 frozen, 31 fine-tuned) of vision foundation models for 11-class Arctic tundra vegetation mapping from drone orthomosaics. Tile context, mean-field smoothing, LoRA and GNN controls.",
-            "date_modified": "2026-11-25T23:24:01.000Z",
-            "date_published": "2026-06-02T05:37:29.000Z",
-            "author": {
-                "name": "Lmague",
-                "url": "https://github.com/Lmague"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/43761668?u=28f67e6c849c1e2e572ea8e71f38110cc6f4f712&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Person identification from the dorsal side of the hand (PyTorch Lightning, Hydra, MLflow, DINOv3)</div>",
-            "url": "https://github.com/marekvasko/HandID",
-            "title": "marekvasko/HandID: Person identification from the dorsal side of the hand (PyTorch Lightning, Hydra, MLflow, DINOv3)",
-            "date_modified": "2026-11-27T23:53:52.000Z",
-            "date_published": "2026-11-27T19:36:57.000Z",
-            "author": {
-                "name": "marekvasko",
-                "url": "https://github.com/marekvasko"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/53022797?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Applying dinov3 to whale identification to help with tedious counting and labeling task</div>",
-            "url": "https://github.com/Trudes808/Dinov3-WhaleID",
-            "title": "Trudes808/Dinov3-WhaleID: Applying dinov3 to whale identification to help with tedious counting and labeling task",
-            "date_modified": "2026-10-23T14:21:46.000Z",
-            "date_published": "2025-12-19T00:23:18.000Z",
-            "author": {
-                "name": "Trudes808",
-                "url": "https://github.com/Trudes808"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/42668840?u=976411f1a8ea0cb8fb241689648f6237b44ebb21&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.</div>",
-            "url": "https://github.com/ElikplimSunu/model-shop",
-            "title": "ElikplimSunu/model-shop: Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.",
-            "date_modified": "2026-11-16T20:09:31.000Z",
-            "date_published": "2026-04-11T04:09:55.000Z",
-            "author": {
-                "name": "ElikplimSunu",
-                "url": "https://github.com/ElikplimSunu"
             }
         }
     ]
