@@ -2,23 +2,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cdekort.github.io/github-search-rss/dinov3-repos.rss</id>
     <title>DINOv3 Repositories</title>
-    <updated>2026-12-02T20:26:58.164Z</updated>
+    <updated>2026-12-04T00:01:53.756Z</updated>
     <generator>github-search-rss</generator>
     <link rel="alternate" href="https://cdekort.github.io/github-search-rss/dinov3-repos.rss"/>
     <subtitle>DINOv3 Repositories on GitHub</subtitle>
     <rights>github-search-rss</rights>
     <entry>
-        <title type="html"><![CDATA[marco-willi/sat-finder: Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.]]></title>
-        <id>https://github.com/marco-willi/sat-finder</id>
-        <link href="https://github.com/marco-willi/sat-finder"/>
-        <updated>2026-11-02T22:46:11.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/19252323?u=d21b96c40ab4f5334cc112c96ad2d43652e30e13&v=4" width="64" height="64" alt=""/><br/><div>Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.</div>]]></content>
+        <title type="html"><![CDATA[kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup]]></title>
+        <id>https://github.com/kleinicke/fastforks</id>
+        <link href="https://github.com/kleinicke/fastforks"/>
+        <updated>2026-12-03T23:31:48.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4" width="64" height="64" alt=""/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>]]></content>
         <author>
-            <name>marco-willi</name>
-            <email>marco-willi@noreply.github.com</email>
-            <uri>https://github.com/marco-willi</uri>
+            <name>kleinicke</name>
+            <email>kleinicke@noreply.github.com</email>
+            <uri>https://github.com/kleinicke</uri>
         </author>
-        <published>2025-12-27T21:02:38.000Z</published>
+        <published>2026-11-03T17:21:42.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[tomgrizz/ganaraska-live: Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)]]></title>
@@ -34,17 +34,160 @@
         <published>2026-08-25T14:33:27.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup]]></title>
-        <id>https://github.com/kleinicke/fastforks</id>
-        <link href="https://github.com/kleinicke/fastforks"/>
-        <updated>2026-11-25T13:38:05.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4" width="64" height="64" alt=""/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>]]></content>
+        <title type="html"><![CDATA[Prdeblog/DINOv3-Dry-Matter]]></title>
+        <id>https://github.com/Prdeblog/DINOv3-Dry-Matter</id>
+        <link href="https://github.com/Prdeblog/DINOv3-Dry-Matter"/>
+        <updated>2026-12-01T10:44:04.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
         <author>
-            <name>kleinicke</name>
-            <email>kleinicke@noreply.github.com</email>
-            <uri>https://github.com/kleinicke</uri>
+            <name>Prdeblog</name>
+            <email>Prdeblog@noreply.github.com</email>
+            <uri>https://github.com/Prdeblog</uri>
         </author>
-        <published>2026-11-03T17:21:42.000Z</published>
+        <published>2026-11-24T14:35:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[fahimrayhan/vjepa2-cataract101: Frozen V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition on Cataract-101. TCN + HMM heads reach 87.6% accuracy; also covers label efficiency, unseen surgeons, phase anticipation and latent "surprise". Uppsala University course project.]]></title>
+        <id>https://github.com/fahimrayhan/vjepa2-cataract101</id>
+        <link href="https://github.com/fahimrayhan/vjepa2-cataract101"/>
+        <updated>2026-12-03T17:31:47.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/21247761?u=f220e86f6e372e5a0a506da07db451d7c20cc3dd&v=4" width="64" height="64" alt=""/><br/><div>Frozen V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition on Cataract-101. TCN + HMM heads reach 87.6% accuracy; also covers label efficiency, unseen surgeons, phase anticipation and latent "surprise". Uppsala University course project.</div>]]></content>
+        <author>
+            <name>fahimrayhan</name>
+            <email>fahimrayhan@noreply.github.com</email>
+            <uri>https://github.com/fahimrayhan</uri>
+        </author>
+        <published>2026-12-03T17:19:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1MD049-Contemporary-Methods-Course/HT26_Group_G_VJEPA2_Cataract101: V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition, anticipation and label efficiency on Cataract-101, with TCN + HMM heads]]></title>
+        <id>https://github.com/1MD049-Contemporary-Methods-Course/HT26_Group_G_VJEPA2_Cataract101</id>
+        <link href="https://github.com/1MD049-Contemporary-Methods-Course/HT26_Group_G_VJEPA2_Cataract101"/>
+        <updated>2026-12-03T17:14:47.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/241505715?v=4" width="64" height="64" alt=""/><br/><div>V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition, anticipation and label efficiency on Cataract-101, with TCN + HMM heads</div>]]></content>
+        <author>
+            <name>1MD049-Contemporary-Methods-Course</name>
+            <email>1MD049-Contemporary-Methods-Course@noreply.github.com</email>
+            <uri>https://github.com/1MD049-Contemporary-Methods-Course</uri>
+        </author>
+        <published>2026-12-01T21:28:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ishruq1317/Ultrasound_Lesion_Classification: Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.]]></title>
+        <id>https://github.com/ishruq1317/Ultrasound_Lesion_Classification</id>
+        <link href="https://github.com/ishruq1317/Ultrasound_Lesion_Classification"/>
+        <updated>2026-12-03T13:13:54.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/307703791?u=eeb4abbc6d22c8268f1848150c1d858a586b348f&v=4" width="64" height="64" alt=""/><br/><div>Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.</div>]]></content>
+        <author>
+            <name>ishruq1317</name>
+            <email>ishruq1317@noreply.github.com</email>
+            <uri>https://github.com/ishruq1317</uri>
+        </author>
+        <published>2026-11-30T19:42:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IoT-gamer/flutter_dinov3_arcore_demo: Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor]]></title>
+        <id>https://github.com/IoT-gamer/flutter_dinov3_arcore_demo</id>
+        <link href="https://github.com/IoT-gamer/flutter_dinov3_arcore_demo"/>
+        <updated>2026-11-28T11:52:55.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4" width="64" height="64" alt=""/><br/><div>Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor</div>]]></content>
+        <author>
+            <name>IoT-gamer</name>
+            <email>IoT-gamer@noreply.github.com</email>
+            <uri>https://github.com/IoT-gamer</uri>
+        </author>
+        <published>2025-10-03T03:17:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[kingwingfly/lets_embed: A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.]]></title>
+        <id>https://github.com/kingwingfly/lets_embed</id>
+        <link href="https://github.com/kingwingfly/lets_embed"/>
+        <updated>2026-11-29T17:15:46.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/38573173?u=c782ae0c30b0c5d4b01eda58230ea90a5d9a9287&v=4" width="64" height="64" alt=""/><br/><div>A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.</div>]]></content>
+        <author>
+            <name>kingwingfly</name>
+            <email>kingwingfly@noreply.github.com</email>
+            <uri>https://github.com/kingwingfly</uri>
+        </author>
+        <published>2026-05-17T07:13:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[wondron/dinov3_machine: 基于Dinov3的embedding模型搭建]]></title>
+        <id>https://github.com/wondron/dinov3_machine</id>
+        <link href="https://github.com/wondron/dinov3_machine"/>
+        <updated>2026-10-17T09:09:43.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/36097028?u=43ef8e5c953f545afd85a8476d970d82076e03df&v=4" width="64" height="64" alt=""/><br/><div>基于Dinov3的embedding模型搭建</div>]]></content>
+        <author>
+            <name>wondron</name>
+            <email>wondron@noreply.github.com</email>
+            <uri>https://github.com/wondron</uri>
+        </author>
+        <published>2026-09-27T07:18:18.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IoT-gamer/flutter_dinov3_one_shot_demo: Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model]]></title>
+        <id>https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo</id>
+        <link href="https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo"/>
+        <updated>2026-12-03T10:50:58.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4" width="64" height="64" alt=""/><br/><div>Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model</div>]]></content>
+        <author>
+            <name>IoT-gamer</name>
+            <email>IoT-gamer@noreply.github.com</email>
+            <uri>https://github.com/IoT-gamer</uri>
+        </author>
+        <published>2025-09-18T08:33:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[hj020723/SELO: Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.]]></title>
+        <id>https://github.com/hj020723/SELO</id>
+        <link href="https://github.com/hj020723/SELO"/>
+        <updated>2026-12-03T04:43:44.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/326343203?v=4" width="64" height="64" alt=""/><br/><div>Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.</div>]]></content>
+        <author>
+            <name>hj020723</name>
+            <email>hj020723@noreply.github.com</email>
+            <uri>https://github.com/hj020723</uri>
+        </author>
+        <published>2026-12-03T04:11:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stephentynan/SkeleCap-open: Free, open base pose model behind SkeleCap. Video in, rig-ready 3D skeleton out. Early scaffold, no weights yet. Built with DINOv3.]]></title>
+        <id>https://github.com/Stephentynan/SkeleCap-open</id>
+        <link href="https://github.com/Stephentynan/SkeleCap-open"/>
+        <updated>2026-12-03T02:41:22.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/67028347?v=4" width="64" height="64" alt=""/><br/><div>Free, open base pose model behind SkeleCap. Video in, rig-ready 3D skeleton out. Early scaffold, no weights yet. Built with DINOv3.</div>]]></content>
+        <author>
+            <name>Stephentynan</name>
+            <email>Stephentynan@noreply.github.com</email>
+            <uri>https://github.com/Stephentynan</uri>
+        </author>
+        <published>2026-12-03T02:37:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AndressaVonAhnt/Projeto-de-Classifica-o-vegetal-com-DINOV3]]></title>
+        <id>https://github.com/AndressaVonAhnt/Projeto-de-Classifica-o-vegetal-com-DINOV3</id>
+        <link href="https://github.com/AndressaVonAhnt/Projeto-de-Classifica-o-vegetal-com-DINOV3"/>
+        <updated>2026-12-03T05:45:40.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/188714563?u=c8e97d0fac5f5afeea5cda34ac88751bce16911e&v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
+        <author>
+            <name>AndressaVonAhnt</name>
+            <email>AndressaVonAhnt@noreply.github.com</email>
+            <uri>https://github.com/AndressaVonAhnt</uri>
+        </author>
+        <published>2026-12-02T21:55:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[marco-willi/sat-finder: Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.]]></title>
+        <id>https://github.com/marco-willi/sat-finder</id>
+        <link href="https://github.com/marco-willi/sat-finder"/>
+        <updated>2026-11-02T22:46:11.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/19252323?u=d21b96c40ab4f5334cc112c96ad2d43652e30e13&v=4" width="64" height="64" alt=""/><br/><div>Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.</div>]]></content>
+        <author>
+            <name>marco-willi</name>
+            <email>marco-willi@noreply.github.com</email>
+            <uri>https://github.com/marco-willi</uri>
+        </author>
+        <published>2025-12-27T21:02:38.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[flyaurelien/kinesia: State-of-the-art multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training. 1st on MuPoTS-3D (3DPCK 93.3, HOTA 82.3) and CMU Panoptic.]]></title>
@@ -73,19 +216,6 @@
         <published>2026-08-18T18:07:16.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[gaoqiqi88888/luc-dino-phi-otdr: Gradient-free few-shot Phi-OTDR recognition with DINOv3 late-block update correction and dual-view subspaces. Code only; private dataset excluded.]]></title>
-        <id>https://github.com/gaoqiqi88888/luc-dino-phi-otdr</id>
-        <link href="https://github.com/gaoqiqi88888/luc-dino-phi-otdr"/>
-        <updated>2026-12-02T14:42:00.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/242771036?v=4" width="64" height="64" alt=""/><br/><div>Gradient-free few-shot Phi-OTDR recognition with DINOv3 late-block update correction and dual-view subspaces. Code only; private dataset excluded.</div>]]></content>
-        <author>
-            <name>gaoqiqi88888</name>
-            <email>gaoqiqi88888@noreply.github.com</email>
-            <uri>https://github.com/gaoqiqi88888</uri>
-        </author>
-        <published>2026-12-02T14:31:53.000Z</published>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA: Task 2, Group C, 1MD049: cardiac anomaly detection on the ACDC MRI dataset using V-JEPA 2.1. We study anomalies across cardiac phases, compare V-JEPA with DINOv3 and investigate the role of temporal information, and analyse which diseases are detected or missed.]]></title>
         <id>https://github.com/1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA</id>
         <link href="https://github.com/1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA"/>
@@ -97,19 +227,6 @@
             <uri>https://github.com/1MD049-Contemporary-Methods-Course</uri>
         </author>
         <published>2026-12-02T12:25:37.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[wondron/dinov3_machine: 基于Dinov3的embedding模型搭建]]></title>
-        <id>https://github.com/wondron/dinov3_machine</id>
-        <link href="https://github.com/wondron/dinov3_machine"/>
-        <updated>2026-10-17T09:09:43.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/36097028?u=43ef8e5c953f545afd85a8476d970d82076e03df&v=4" width="64" height="64" alt=""/><br/><div>基于Dinov3的embedding模型搭建</div>]]></content>
-        <author>
-            <name>wondron</name>
-            <email>wondron@noreply.github.com</email>
-            <uri>https://github.com/wondron</uri>
-        </author>
-        <published>2026-09-27T07:18:18.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[ElikplimSunu/model-shop: Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.]]></title>
@@ -149,122 +266,5 @@
             <uri>https://github.com/kiranbabuthatha</uri>
         </author>
         <published>2026-11-26T07:53:59.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[danmartsarr/mac-mockup: PhD research: prototype website for the MAC USP collection with a visual-similarity map of the artworks (DINOv3), image search and OCR-transcribed bulletins]]></title>
-        <id>https://github.com/danmartsarr/mac-mockup</id>
-        <link href="https://github.com/danmartsarr/mac-mockup"/>
-        <updated>2026-11-14T20:32:41.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/218811466?v=4" width="64" height="64" alt=""/><br/><div>PhD research: prototype website for the MAC USP collection with a visual-similarity map of the artworks (DINOv3), image search and OCR-transcribed bulletins</div>]]></content>
-        <author>
-            <name>danmartsarr</name>
-            <email>danmartsarr@noreply.github.com</email>
-            <uri>https://github.com/danmartsarr</uri>
-        </author>
-        <published>2026-11-14T18:51:34.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[wangyam1/GeoRecViT: GeoRecViT: Heterogeneous Recursive ViT with SAM 3 and DINOv3-SAT for Remote Sensing Segmentation]]></title>
-        <id>https://github.com/wangyam1/GeoRecViT</id>
-        <link href="https://github.com/wangyam1/GeoRecViT"/>
-        <updated>2026-11-28T00:24:39.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/240330551?u=bcbcd548c7b70016e4fe7e7c88a00f94f3244c86&v=4" width="64" height="64" alt=""/><br/><div>GeoRecViT: Heterogeneous Recursive ViT with SAM 3 and DINOv3-SAT for Remote Sensing Segmentation</div>]]></content>
-        <author>
-            <name>wangyam1</name>
-            <email>wangyam1@noreply.github.com</email>
-            <uri>https://github.com/wangyam1</uri>
-        </author>
-        <published>2026-11-27T10:28:36.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging: Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.]]></title>
-        <id>https://github.com/FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging</id>
-        <link href="https://github.com/FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging"/>
-        <updated>2026-12-01T18:48:58.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/111402088?u=544d6a75e7e37ccf45c4214071de399943b1f769&v=4" width="64" height="64" alt=""/><br/><div>Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.</div>]]></content>
-        <author>
-            <name>FaramarzAboutalebi</name>
-            <email>FaramarzAboutalebi@noreply.github.com</email>
-            <uri>https://github.com/FaramarzAboutalebi</uri>
-        </author>
-        <published>2026-11-06T10:18:51.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[kshitijrajsharma/dinov3-continual-vhr: Continual Pretraining of DINO V3 in Aerial and Satellite VHR ]]></title>
-        <id>https://github.com/kshitijrajsharma/dinov3-continual-vhr</id>
-        <link href="https://github.com/kshitijrajsharma/dinov3-continual-vhr"/>
-        <updated>2026-11-26T09:57:57.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/36752999?u=5f103a26d0dd3a7b00cdcf22199e5aee6f69de0b&v=4" width="64" height="64" alt=""/><br/><div>Continual Pretraining of DINO V3 in Aerial and Satellite VHR </div>]]></content>
-        <author>
-            <name>kshitijrajsharma</name>
-            <email>kshitijrajsharma@noreply.github.com</email>
-            <uri>https://github.com/kshitijrajsharma</uri>
-        </author>
-        <published>2026-11-25T17:49:27.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AlyoshaLV999/AstraTag: AstraTag — Local character & multi-label image tagging workbench powered by DINOv3 + LoRA (PySide6 + PyTorch). 专注人物/角色多标签识别与本地图库归档，同样支持服装、物件、宠物/动物、画风等自定义视觉标签。]]></title>
-        <id>https://github.com/AlyoshaLV999/AstraTag</id>
-        <link href="https://github.com/AlyoshaLV999/AstraTag"/>
-        <updated>2026-12-01T13:57:25.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/110649214?u=aae4edb5a873ec6bcd68dc4b238f7a3bed33ec5e&v=4" width="64" height="64" alt=""/><br/><div>AstraTag — Local character &amp; multi-label image tagging workbench powered by DINOv3 + LoRA (PySide6 + PyTorch). 专注人物/角色多标签识别与本地图库归档，同样支持服装、物件、宠物/动物、画风等自定义视觉标签。</div>]]></content>
-        <author>
-            <name>AlyoshaLV999</name>
-            <email>AlyoshaLV999@noreply.github.com</email>
-            <uri>https://github.com/AlyoshaLV999</uri>
-        </author>
-        <published>2026-09-20T04:53:27.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Yuzuruuuu/noise-robust-manipulation: HKU COMP9501 Group 14: noise-robust DINOv3 + ACT manipulation experiments on PushT and RoboTwin 2.0.]]></title>
-        <id>https://github.com/Yuzuruuuu/noise-robust-manipulation</id>
-        <link href="https://github.com/Yuzuruuuu/noise-robust-manipulation"/>
-        <updated>2026-11-30T09:30:05.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/109196606?v=4" width="64" height="64" alt=""/><br/><div>HKU COMP9501 Group 14: noise-robust DINOv3 + ACT manipulation experiments on PushT and RoboTwin 2.0.</div>]]></content>
-        <author>
-            <name>Yuzuruuuu</name>
-            <email>Yuzuruuuu@noreply.github.com</email>
-            <uri>https://github.com/Yuzuruuuu</uri>
-        </author>
-        <published>2026-11-30T09:29:13.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework]]></title>
-        <id>https://github.com/jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework</id>
-        <link href="https://github.com/jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework"/>
-        <updated>2026-09-28T00:41:29.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/75724261?v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
-        <author>
-            <name>jayd972</name>
-            <email>jayd972@noreply.github.com</email>
-            <uri>https://github.com/jayd972</uri>
-        </author>
-        <published>2026-02-05T11:01:15.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[window7458/AI-Comprehensive-Design: SayEye 초기 실험 · YOLO11s-seg에 VFM(SigLIP2 · DINOv3) 지식증류 파일럿 · 인공지능종합설계 2026]]></title>
-        <id>https://github.com/window7458/AI-Comprehensive-Design</id>
-        <link href="https://github.com/window7458/AI-Comprehensive-Design"/>
-        <updated>2026-12-01T10:31:40.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/163404300?v=4" width="64" height="64" alt=""/><br/><div>SayEye 초기 실험 · YOLO11s-seg에 VFM(SigLIP2 · DINOv3) 지식증류 파일럿 · 인공지능종합설계 2026</div>]]></content>
-        <author>
-            <name>window7458</name>
-            <email>window7458@noreply.github.com</email>
-            <uri>https://github.com/window7458</uri>
-        </author>
-        <published>2026-09-30T02:10:04.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection]]></title>
-        <id>https://github.com/kaigeliang/LoupeAD</id>
-        <link href="https://github.com/kaigeliang/LoupeAD"/>
-        <updated>2026-11-29T18:10:48.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/264918625?v=4" width="64" height="64" alt=""/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>]]></content>
-        <author>
-            <name>kaigeliang</name>
-            <email>kaigeliang@noreply.github.com</email>
-            <uri>https://github.com/kaigeliang</uri>
-        </author>
-        <published>2026-10-20T11:36:55.000Z</published>
     </entry>
 </feed>
