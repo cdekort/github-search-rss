@@ -6,80 +6,47 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-03T23:31:48.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/88944384?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.</div>",
+            "url": "https://github.com/xocialize-code/gaea-plugin-trellis2",
+            "title": "xocialize-code/gaea-plugin-trellis2: TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.",
+            "date_modified": "2026-11-09T18:02:30.000Z",
+            "date_published": "2026-11-09T18:02:18.000Z",
             "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
+                "name": "xocialize-code",
+                "url": "https://github.com/xocialize-code"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/209926562?u=917c0d92dfab9976a7a800bfd803dd03f54b0b88&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)</div>",
-            "url": "https://github.com/tomgrizz/ganaraska-live",
-            "title": "tomgrizz/ganaraska-live: Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)",
-            "date_modified": "2026-11-12T16:19:45.000Z",
-            "date_published": "2026-08-25T14:33:27.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2223231?u=e6937f87fabf1c66761685ed5b77c65e06bed421&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.</div>",
+            "url": "https://github.com/xocialize/mlx-trellis2-swift",
+            "title": "xocialize/mlx-trellis2-swift: Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.",
+            "date_modified": "2026-11-09T17:49:55.000Z",
+            "date_published": "2026-07-14T18:36:41.000Z",
             "author": {
-                "name": "tomgrizz",
-                "url": "https://github.com/tomgrizz"
+                "name": "xocialize",
+                "url": "https://github.com/xocialize"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/Prdeblog/DINOv3-Dry-Matter",
-            "title": "Prdeblog/DINOv3-Dry-Matter",
-            "date_modified": "2026-12-01T10:44:04.000Z",
-            "date_published": "2026-11-24T14:35:52.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/111402088?u=544d6a75e7e37ccf45c4214071de399943b1f769&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.</div>",
+            "url": "https://github.com/FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging",
+            "title": "FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging: Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.",
+            "date_modified": "2026-12-01T18:48:58.000Z",
+            "date_published": "2026-11-06T10:18:51.000Z",
             "author": {
-                "name": "Prdeblog",
-                "url": "https://github.com/Prdeblog"
+                "name": "FaramarzAboutalebi",
+                "url": "https://github.com/FaramarzAboutalebi"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/21247761?u=f220e86f6e372e5a0a506da07db451d7c20cc3dd&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Frozen V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition on Cataract-101. TCN + HMM heads reach 87.6% accuracy; also covers label efficiency, unseen surgeons, phase anticipation and latent \"surprise\". Uppsala University course project.</div>",
-            "url": "https://github.com/fahimrayhan/vjepa2-cataract101",
-            "title": "fahimrayhan/vjepa2-cataract101: Frozen V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition on Cataract-101. TCN + HMM heads reach 87.6% accuracy; also covers label efficiency, unseen surgeons, phase anticipation and latent \"surprise\". Uppsala University course project.",
-            "date_modified": "2026-12-03T17:31:47.000Z",
-            "date_published": "2026-12-03T17:19:24.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/12496416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper</div>",
+            "url": "https://github.com/harveyalferez/zircon-morphology",
+            "title": "harveyalferez/zircon-morphology: Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper",
+            "date_modified": "2026-12-04T15:02:38.000Z",
+            "date_published": "2026-12-01T15:05:24.000Z",
             "author": {
-                "name": "fahimrayhan",
-                "url": "https://github.com/fahimrayhan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/241505715?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition, anticipation and label efficiency on Cataract-101, with TCN + HMM heads</div>",
-            "url": "https://github.com/1MD049-Contemporary-Methods-Course/HT26_Group_G_VJEPA2_Cataract101",
-            "title": "1MD049-Contemporary-Methods-Course/HT26_Group_G_VJEPA2_Cataract101: V-JEPA 2 (video world model) vs. DINOv3 (image model) for surgical phase recognition, anticipation and label efficiency on Cataract-101, with TCN + HMM heads",
-            "date_modified": "2026-12-03T17:14:47.000Z",
-            "date_published": "2026-12-01T21:28:55.000Z",
-            "author": {
-                "name": "1MD049-Contemporary-Methods-Course",
-                "url": "https://github.com/1MD049-Contemporary-Methods-Course"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/307703791?u=eeb4abbc6d22c8268f1848150c1d858a586b348f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.</div>",
-            "url": "https://github.com/ishruq1317/Ultrasound_Lesion_Classification",
-            "title": "ishruq1317/Ultrasound_Lesion_Classification: Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.",
-            "date_modified": "2026-12-03T13:13:54.000Z",
-            "date_published": "2026-11-30T19:42:03.000Z",
-            "author": {
-                "name": "ishruq1317",
-                "url": "https://github.com/ishruq1317"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor</div>",
-            "url": "https://github.com/IoT-gamer/flutter_dinov3_arcore_demo",
-            "title": "IoT-gamer/flutter_dinov3_arcore_demo: Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor",
-            "date_modified": "2026-11-28T11:52:55.000Z",
-            "date_published": "2025-10-03T03:17:56.000Z",
-            "author": {
-                "name": "IoT-gamer",
-                "url": "https://github.com/IoT-gamer"
+                "name": "harveyalferez",
+                "url": "https://github.com/harveyalferez"
             }
         },
         {
@@ -94,69 +61,102 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/36097028?u=43ef8e5c953f545afd85a8476d970d82076e03df&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>基于Dinov3的embedding模型搭建</div>",
-            "url": "https://github.com/wondron/dinov3_machine",
-            "title": "wondron/dinov3_machine: 基于Dinov3的embedding模型搭建",
-            "date_modified": "2026-10-17T09:09:43.000Z",
-            "date_published": "2026-09-27T07:18:18.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/Prdeblog/DINOv3-Dry-Matter",
+            "title": "Prdeblog/DINOv3-Dry-Matter",
+            "date_modified": "2026-12-01T10:44:04.000Z",
+            "date_published": "2026-11-24T14:35:52.000Z",
             "author": {
-                "name": "wondron",
-                "url": "https://github.com/wondron"
+                "name": "Prdeblog",
+                "url": "https://github.com/Prdeblog"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model</div>",
-            "url": "https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo",
-            "title": "IoT-gamer/flutter_dinov3_one_shot_demo: Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model",
-            "date_modified": "2026-12-03T10:50:58.000Z",
-            "date_published": "2025-09-18T08:33:33.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/129951892?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.</div>",
+            "url": "https://github.com/MikyLanfra/ffdamage",
+            "title": "MikyLanfra/ffdamage: Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.",
+            "date_modified": "2026-11-29T09:10:06.000Z",
+            "date_published": "2026-11-27T14:20:37.000Z",
             "author": {
-                "name": "IoT-gamer",
-                "url": "https://github.com/IoT-gamer"
+                "name": "MikyLanfra",
+                "url": "https://github.com/MikyLanfra"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/326343203?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.</div>",
-            "url": "https://github.com/hj020723/SELO",
-            "title": "hj020723/SELO: Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.",
-            "date_modified": "2026-12-03T04:43:44.000Z",
-            "date_published": "2026-12-03T04:11:27.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
+            "url": "https://github.com/kleinicke/fastforks",
+            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+            "date_modified": "2026-12-04T12:13:22.000Z",
+            "date_published": "2026-11-03T17:21:42.000Z",
             "author": {
-                "name": "hj020723",
-                "url": "https://github.com/hj020723"
+                "name": "kleinicke",
+                "url": "https://github.com/kleinicke"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/67028347?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Free, open base pose model behind SkeleCap. Video in, rig-ready 3D skeleton out. Early scaffold, no weights yet. Built with DINOv3.</div>",
-            "url": "https://github.com/Stephentynan/SkeleCap-open",
-            "title": "Stephentynan/SkeleCap-open: Free, open base pose model behind SkeleCap. Video in, rig-ready 3D skeleton out. Early scaffold, no weights yet. Built with DINOv3.",
-            "date_modified": "2026-12-03T02:41:22.000Z",
-            "date_published": "2026-12-03T02:37:23.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/212869261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Transmitter-fingerprint presence detection with frozen DINOv3 representations</div>",
+            "url": "https://github.com/cyy-nb/TxFingerprint_DINOv3",
+            "title": "cyy-nb/TxFingerprint_DINOv3: Transmitter-fingerprint presence detection with frozen DINOv3 representations",
+            "date_modified": "2026-12-04T14:31:09.000Z",
+            "date_published": "2026-12-04T11:36:47.000Z",
             "author": {
-                "name": "Stephentynan",
-                "url": "https://github.com/Stephentynan"
+                "name": "cyy-nb",
+                "url": "https://github.com/cyy-nb"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/188714563?u=c8e97d0fac5f5afeea5cda34ac88751bce16911e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/AndressaVonAhnt/Projeto-de-Classifica-o-vegetal-com-DINOV3",
-            "title": "AndressaVonAhnt/Projeto-de-Classifica-o-vegetal-com-DINOV3",
-            "date_modified": "2026-12-03T05:45:40.000Z",
-            "date_published": "2026-12-02T21:55:21.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/55755481?u=41f3829e7f269d99251875ef264a32ae12535355&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models &amp; code for training your own active ViTs.</div>",
+            "url": "https://github.com/nmjfry/active-vision-transformers",
+            "title": "nmjfry/active-vision-transformers: Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
+            "date_modified": "2026-12-05T01:23:50.000Z",
+            "date_published": "2026-11-28T14:36:15.000Z",
             "author": {
-                "name": "AndressaVonAhnt",
-                "url": "https://github.com/AndressaVonAhnt"
+                "name": "nmjfry",
+                "url": "https://github.com/nmjfry"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/19252323?u=d21b96c40ab4f5334cc112c96ad2d43652e30e13&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.</div>",
-            "url": "https://github.com/marco-willi/sat-finder",
-            "title": "marco-willi/sat-finder: Find structures in satellite images using annotations and interactive matching using DINOv3 embeddings.",
-            "date_modified": "2026-11-02T22:46:11.000Z",
-            "date_published": "2025-12-27T21:02:38.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75785469?u=ed39a902a97a4c8c71615b4a0111e4d2363df279&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Master's thesis codebase (OVGU Magdeburg &amp; SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.</div>",
+            "url": "https://github.com/kiranbabuthatha/wild-fish-zeroshot-clustering",
+            "title": "kiranbabuthatha/wild-fish-zeroshot-clustering: Master's thesis codebase (OVGU Magdeburg & SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.",
+            "date_modified": "2026-11-26T17:25:48.000Z",
+            "date_published": "2026-11-26T07:53:59.000Z",
             "author": {
-                "name": "marco-willi",
-                "url": "https://github.com/marco-willi"
+                "name": "kiranbabuthatha",
+                "url": "https://github.com/kiranbabuthatha"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/203834464?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Private model evaluation</div>",
+            "url": "https://github.com/yuan-li115/DINOv3-ZSAD-share",
+            "title": "yuan-li115/DINOv3-ZSAD-share: Private model evaluation",
+            "date_modified": "2026-12-04T14:31:14.000Z",
+            "date_published": "2026-12-04T06:10:52.000Z",
+            "author": {
+                "name": "yuan-li115",
+                "url": "https://github.com/yuan-li115"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/230228593?u=f3efdeb5f8aa26224089d71d23099cf05b032dc1&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Fixed crops and a twin-consistent DINOv3 for in-cabin scene understanding (ISU-Challenge Track B, team Porcupines)</div>",
+            "url": "https://github.com/sudilay/porcupines-isu-trackb",
+            "title": "sudilay/porcupines-isu-trackb: Fixed crops and a twin-consistent DINOv3 for in-cabin scene understanding (ISU-Challenge Track B, team Porcupines)",
+            "date_modified": "2026-12-04T09:32:36.000Z",
+            "date_published": "2026-12-04T09:32:24.000Z",
+            "author": {
+                "name": "sudilay",
+                "url": "https://github.com/sudilay"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/7415563?u=d40ac742d9cbd0f30b98a9361e35b6098813ab5d&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reference PyTorch implementation and models for DINOv3</div>",
+            "url": "https://github.com/firmanhadi/dinov3",
+            "title": "firmanhadi/dinov3: Reference PyTorch implementation and models for DINOv3",
+            "date_modified": "2026-12-04T07:53:05.000Z",
+            "date_published": "2026-12-04T07:52:38.000Z",
+            "author": {
+                "name": "firmanhadi",
+                "url": "https://github.com/firmanhadi"
             }
         },
         {
@@ -171,58 +171,58 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/136749920?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Crop emergence counting from proximal RGB — frozen DINOv3 ConvNeXt backbone, pyramid decoder, point heatmap.</div>",
-            "url": "https://github.com/InsightML/crop-counter",
-            "title": "InsightML/crop-counter: Crop emergence counting from proximal RGB — frozen DINOv3 ConvNeXt backbone, pyramid decoder, point heatmap.",
-            "date_modified": "2026-12-02T16:35:50.000Z",
-            "date_published": "2026-08-18T18:07:16.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/258871854?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>无人零售柜纯视觉商品识别：ROI 检测、DINOv3 LoRA SKU 匹配与多帧候选结算。Vision-only retail cabinet recognition with ROI detection, DINOv3 LoRA SKU matching, and multi-frame settlement.</div>",
+            "url": "https://github.com/qlaa2012/vending_cabinet_product_recognition",
+            "title": "qlaa2012/vending_cabinet_product_recognition: 无人零售柜纯视觉商品识别：ROI 检测、DINOv3 LoRA SKU 匹配与多帧候选结算。Vision-only retail cabinet recognition with ROI detection, DINOv3 LoRA SKU matching, and multi-frame settlement.",
+            "date_modified": "2026-12-05T06:02:39.000Z",
+            "date_published": "2026-12-04T04:47:54.000Z",
             "author": {
-                "name": "InsightML",
-                "url": "https://github.com/InsightML"
+                "name": "qlaa2012",
+                "url": "https://github.com/qlaa2012"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/241505715?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Task 2, Group C, 1MD049: cardiac anomaly detection on the ACDC MRI dataset using V-JEPA 2.1. We study anomalies across cardiac phases, compare V-JEPA with DINOv3 and investigate the role of temporal information, and analyse which diseases are detected or missed.</div>",
-            "url": "https://github.com/1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA",
-            "title": "1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA: Task 2, Group C, 1MD049: cardiac anomaly detection on the ACDC MRI dataset using V-JEPA 2.1. We study anomalies across cardiac phases, compare V-JEPA with DINOv3 and investigate the role of temporal information, and analyse which diseases are detected or missed.",
-            "date_modified": "2026-12-02T13:05:48.000Z",
-            "date_published": "2026-12-02T12:25:37.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/326343203?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.</div>",
+            "url": "https://github.com/hj020723/SELO",
+            "title": "hj020723/SELO: Source-free domain adaptation for semantic segmentation in adverse weather using SegFormer and DINOv3.",
+            "date_modified": "2026-12-03T04:43:44.000Z",
+            "date_published": "2026-12-03T04:11:27.000Z",
             "author": {
-                "name": "1MD049-Contemporary-Methods-Course",
-                "url": "https://github.com/1MD049-Contemporary-Methods-Course"
+                "name": "hj020723",
+                "url": "https://github.com/hj020723"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/42668840?u=976411f1a8ea0cb8fb241689648f6237b44ebb21&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.</div>",
-            "url": "https://github.com/ElikplimSunu/model-shop",
-            "title": "ElikplimSunu/model-shop: Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.",
-            "date_modified": "2026-12-01T23:31:55.000Z",
-            "date_published": "2026-04-11T04:09:55.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/36097028?u=43ef8e5c953f545afd85a8476d970d82076e03df&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>基于Dinov3的embedding模型搭建</div>",
+            "url": "https://github.com/wondron/dinov3_machine",
+            "title": "wondron/dinov3_machine: 基于Dinov3的embedding模型搭建",
+            "date_modified": "2026-10-17T09:09:43.000Z",
+            "date_published": "2026-09-27T07:18:18.000Z",
             "author": {
-                "name": "ElikplimSunu",
-                "url": "https://github.com/ElikplimSunu"
+                "name": "wondron",
+                "url": "https://github.com/wondron"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/12496416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper</div>",
-            "url": "https://github.com/harveyalferez/zircon-morphology",
-            "title": "harveyalferez/zircon-morphology: Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper",
-            "date_modified": "2026-12-01T15:05:46.000Z",
-            "date_published": "2026-12-01T15:05:24.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/111170043?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Web app for annotating and classifying underwater imagery, with DINOv3 AI suggestions and human-in-the-loop review. DECO3801 @ UQ.</div>",
+            "url": "https://github.com/MingXuanthegoat/AquaSight",
+            "title": "MingXuanthegoat/AquaSight: Web app for annotating and classifying underwater imagery, with DINOv3 AI suggestions and human-in-the-loop review. DECO3801 @ UQ.",
+            "date_modified": "2026-12-04T04:39:18.000Z",
+            "date_published": "2026-04-01T13:12:26.000Z",
             "author": {
-                "name": "harveyalferez",
-                "url": "https://github.com/harveyalferez"
+                "name": "MingXuanthegoat",
+                "url": "https://github.com/MingXuanthegoat"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75785469?u=ed39a902a97a4c8c71615b4a0111e4d2363df279&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Master's thesis codebase (OVGU Magdeburg &amp; SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.</div>",
-            "url": "https://github.com/kiranbabuthatha/wild-fish-zeroshot-clustering",
-            "title": "kiranbabuthatha/wild-fish-zeroshot-clustering: Master's thesis codebase (OVGU Magdeburg & SCHUFI, Univ. of Rostock) for zero-shot clustering of wild marine and brackish fish images using frozen Vision Transformers (DINOv3, BioCLIP 2), dimensionality reduction (openTSNE, UMAP), projection quality metrics, and cross-dataset Baltic Sea analysis.",
-            "date_modified": "2026-11-26T17:25:48.000Z",
-            "date_published": "2026-11-26T07:53:59.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/209926562?u=917c0d92dfab9976a7a800bfd803dd03f54b0b88&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)</div>",
+            "url": "https://github.com/tomgrizz/ganaraska-live",
+            "title": "tomgrizz/ganaraska-live: Ganaraska River live fish counter (DINOv3 model on the counter tunnel camera)",
+            "date_modified": "2026-11-12T16:19:45.000Z",
+            "date_published": "2026-08-25T14:33:27.000Z",
             "author": {
-                "name": "kiranbabuthatha",
-                "url": "https://github.com/kiranbabuthatha"
+                "name": "tomgrizz",
+                "url": "https://github.com/tomgrizz"
             }
         }
     ]
