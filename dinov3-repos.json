@@ -6,6 +6,171 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/25872060?u=dfbd2539626cbf40142d7ff1be7eb997e1f6d93e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.</div>",
+            "url": "https://github.com/riyadhHDA/pixplot-v2",
+            "title": "riyadhHDA/pixplot-v2: Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.",
+            "date_modified": "2026-12-01T22:46:03.000Z",
+            "date_published": "2026-11-15T19:48:41.000Z",
+            "author": {
+                "name": "riyadhHDA",
+                "url": "https://github.com/riyadhHDA"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/80533774?u=f332ba6a56099a2d60a6b4d1be693d8ffcfa05f0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Data and code for \"Characterizing the Visual Homogenization of LLM-Generated Homepages Using DINOv3 Embeddings and a Paired Pre-Generative Web Baseline\" (IDEA HCI 2027): 200 pre-generative homepages paired with Claude Sonnet 5.5 and Gemini 3.6 Flash pages.</div>",
+            "url": "https://github.com/nadiapnworks/llm-homepage-homogenization",
+            "title": "nadiapnworks/llm-homepage-homogenization: Data and code for \"Characterizing the Visual Homogenization of LLM-Generated Homepages Using DINOv3 Embeddings and a Paired Pre-Generative Web Baseline\" (IDEA HCI 2027): 200 pre-generative homepages paired with Claude Sonnet 5.5 and Gemini 3.6 Flash pages.",
+            "date_modified": "2026-12-01T03:52:57.000Z",
+            "date_published": "2026-12-01T03:27:26.000Z",
+            "author": {
+                "name": "nadiapnworks",
+                "url": "https://github.com/nadiapnworks"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/124707403?u=5ea285487a6b9c10d55255d14ff52d78e1a06ca1&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>RoboWorld Challenge 2026 Track 1 (WorldNav): vision-language trajectory prediction from one image and an instruction (DINOv3, LongCLIP, multi-hypothesis transformer decoder)</div>",
+            "url": "https://github.com/AIVIETNAM-AIO-Zhincz/roboworld2026-worldnav",
+            "title": "AIVIETNAM-AIO-Zhincz/roboworld2026-worldnav: RoboWorld Challenge 2026 Track 1 (WorldNav): vision-language trajectory prediction from one image and an instruction (DINOv3, LongCLIP, multi-hypothesis transformer decoder)",
+            "date_modified": "2026-12-08T07:27:18.000Z",
+            "date_published": "2026-12-08T03:50:44.000Z",
+            "author": {
+                "name": "AIVIETNAM-AIO-Zhincz",
+                "url": "https://github.com/AIVIETNAM-AIO-Zhincz"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust, memory-hierarchy-aware, differentiable systems language, 4-backend GPU/CPU super-compiler (PTX/Metal 4/SPIR-V/CPU) &amp; zero-dep LLM inference server</div>",
+            "url": "https://github.com/mikkel32/Strata",
+            "title": "mikkel32/Strata: Pure-Rust, memory-hierarchy-aware, differentiable systems language, 4-backend GPU/CPU super-compiler (PTX/Metal 4/SPIR-V/CPU) & zero-dep LLM inference server",
+            "date_modified": "2026-12-08T03:17:37.000Z",
+            "date_published": "2026-12-06T02:22:50.000Z",
+            "author": {
+                "name": "mikkel32",
+                "url": "https://github.com/mikkel32"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
+            "url": "https://github.com/Pbatch/ChessCam",
+            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
+            "date_modified": "2026-12-05T11:28:09.000Z",
+            "date_published": "2023-06-28T23:07:09.000Z",
+            "author": {
+                "name": "Pbatch",
+                "url": "https://github.com/Pbatch"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75724261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
+            "title": "jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
+            "date_modified": "2026-09-28T00:41:29.000Z",
+            "date_published": "2026-02-05T11:01:15.000Z",
+            "author": {
+                "name": "jayd972",
+                "url": "https://github.com/jayd972"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.</div>",
+            "url": "https://github.com/flyaurelien/kinesia",
+            "title": "flyaurelien/kinesia: Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.",
+            "date_modified": "2026-12-05T11:24:47.000Z",
+            "date_published": "2026-10-08T12:38:06.000Z",
+            "author": {
+                "name": "flyaurelien",
+                "url": "https://github.com/flyaurelien"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
+            "url": "https://github.com/kleinicke/fastforks",
+            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+            "date_modified": "2026-12-07T16:21:46.000Z",
+            "date_published": "2026-11-03T17:21:42.000Z",
+            "author": {
+                "name": "kleinicke",
+                "url": "https://github.com/kleinicke"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>",
+            "url": "https://github.com/kaigeliang/LoupeAD",
+            "title": "kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection",
+            "date_modified": "2026-12-05T13:32:44.000Z",
+            "date_published": "2026-10-20T11:36:55.000Z",
+            "author": {
+                "name": "kaigeliang",
+                "url": "https://github.com/kaigeliang"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/63108064?u=406bac6c79675d7145922b8d4baba291c21f3aca&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)</div>",
+            "url": "https://github.com/Jaywalk18/DAGA",
+            "title": "Jaywalk18/DAGA: Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)",
+            "date_modified": "2026-12-08T02:27:20.000Z",
+            "date_published": "2026-12-07T14:00:57.000Z",
+            "author": {
+                "name": "Jaywalk18",
+                "url": "https://github.com/Jaywalk18"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/155075300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/ErtekBora/dinov3-sat-vs-web-bil458",
+            "title": "ErtekBora/dinov3-sat-vs-web-bil458",
+            "date_modified": "2026-12-05T12:55:13.000Z",
+            "date_published": "2026-12-05T11:18:21.000Z",
+            "author": {
+                "name": "ErtekBora",
+                "url": "https://github.com/ErtekBora"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/69923150?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Evaluating Polarimetric RGB Encodings for Frozen DINOv3 Features in PolSAR Terrain Segmentation</div>",
+            "url": "https://github.com/BressersJesse/Dinov3-polsar",
+            "title": "BressersJesse/Dinov3-polsar: Evaluating Polarimetric RGB Encodings for Frozen DINOv3 Features in PolSAR Terrain Segmentation",
+            "date_modified": "2026-12-07T11:57:08.000Z",
+            "date_published": "2026-12-07T11:57:05.000Z",
+            "author": {
+                "name": "BressersJesse",
+                "url": "https://github.com/BressersJesse"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/180824400?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/joesound212985/deepfake-satellite-detection-using-DINOv3",
+            "title": "joesound212985/deepfake-satellite-detection-using-DINOv3",
+            "date_modified": "2026-11-24T19:19:02.000Z",
+            "date_published": "2026-01-02T09:11:23.000Z",
+            "author": {
+                "name": "joesound212985",
+                "url": "https://github.com/joesound212985"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9141898?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/oilst/dinov3-mlx",
+            "title": "oilst/dinov3-mlx",
+            "date_modified": "2026-11-14T16:35:53.000Z",
+            "date_published": "2026-11-09T22:49:54.000Z",
+            "author": {
+                "name": "oilst",
+                "url": "https://github.com/oilst"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/73510328?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/bjt666/dinov3",
+            "title": "bjt666/dinov3",
+            "date_modified": "2026-12-06T15:30:36.000Z",
+            "date_published": "2026-12-06T15:07:05.000Z",
+            "author": {
+                "name": "bjt666",
+                "url": "https://github.com/bjt666"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
             "url": "https://github.com/wlejon/brovisionml",
             "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
@@ -28,39 +193,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/73510328?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/bjt666/dinov3",
-            "title": "bjt666/dinov3",
-            "date_modified": "2026-12-06T15:30:36.000Z",
-            "date_published": "2026-12-06T15:07:05.000Z",
-            "author": {
-                "name": "bjt666",
-                "url": "https://github.com/bjt666"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/63108064?u=406bac6c79675d7145922b8d4baba291c21f3aca&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)</div>",
-            "url": "https://github.com/Jaywalk18/DAGA",
-            "title": "Jaywalk18/DAGA: Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)",
-            "date_modified": "2026-12-07T04:01:11.000Z",
-            "date_published": "2026-12-07T04:00:54.000Z",
-            "author": {
-                "name": "Jaywalk18",
-                "url": "https://github.com/Jaywalk18"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-07T04:47:49.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/119227760?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Training-free Few Shot Anomaly Classification with Frozen DINOv3 Residual Prototypes</div>",
             "url": "https://github.com/ldenezza22/anomaly_few_shot_classification_resid_proto",
             "title": "ldenezza22/anomaly_few_shot_classification_resid_proto: Training-free Few Shot Anomaly Classification with Frozen DINOv3 Residual Prototypes",
@@ -75,22 +207,11 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9475974?u=76fb9f6fefbcf1bbe5c6423379b66fd98c61e78b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Frozen DINOv3 defect localization with leakage-aware MVTec evaluation, a CPU baseline, and an interactive demo</div>",
             "url": "https://github.com/christinestraub/dinov3-defect-lab",
             "title": "christinestraub/dinov3-defect-lab: Frozen DINOv3 defect localization with leakage-aware MVTec evaluation, a CPU baseline, and an interactive demo",
-            "date_modified": "2026-12-06T22:43:43.000Z",
+            "date_modified": "2026-12-07T07:52:36.000Z",
             "date_published": "2026-12-06T22:01:27.000Z",
             "author": {
                 "name": "christinestraub",
                 "url": "https://github.com/christinestraub"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.</div>",
-            "url": "https://github.com/flyaurelien/kinesia",
-            "title": "flyaurelien/kinesia: Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.",
-            "date_modified": "2026-12-05T11:24:47.000Z",
-            "date_published": "2026-10-08T12:38:06.000Z",
-            "author": {
-                "name": "flyaurelien",
-                "url": "https://github.com/flyaurelien"
             }
         },
         {
@@ -102,127 +223,6 @@
             "author": {
                 "name": "FaramarzAboutalebi",
                 "url": "https://github.com/FaramarzAboutalebi"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/307703791?u=eeb4abbc6d22c8268f1848150c1d858a586b348f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.</div>",
-            "url": "https://github.com/ishruq1317/Ultrasound_Lesion_Classification",
-            "title": "ishruq1317/Ultrasound_Lesion_Classification: Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.",
-            "date_modified": "2026-12-05T14:34:21.000Z",
-            "date_published": "2026-11-30T19:42:03.000Z",
-            "author": {
-                "name": "ishruq1317",
-                "url": "https://github.com/ishruq1317"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38573173?u=c782ae0c30b0c5d4b01eda58230ea90a5d9a9287&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3 with burn &amp; Rust</div>",
-            "url": "https://github.com/kingwingfly/burn_dinov3",
-            "title": "kingwingfly/burn_dinov3: DINOv3 with burn & Rust",
-            "date_modified": "2026-05-16T19:23:08.000Z",
-            "date_published": "2026-05-15T18:24:57.000Z",
-            "author": {
-                "name": "kingwingfly",
-                "url": "https://github.com/kingwingfly"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/50146475?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.</div>",
-            "url": "https://github.com/lightly-ai/lightly-train",
-            "title": "lightly-ai/lightly-train: All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.",
-            "date_modified": "2026-12-02T13:53:19.000Z",
-            "date_published": "2025-04-10T08:23:51.000Z",
-            "author": {
-                "name": "lightly-ai",
-                "url": "https://github.com/lightly-ai"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust, memory-hierarchy-aware, differentiable systems language &amp; direct NVIDIA PTX super-compiler (sm_75-sm_100a) with zero-copy PyTorch bridge</div>",
-            "url": "https://github.com/mikkel32/Strata",
-            "title": "mikkel32/Strata: Pure-Rust, memory-hierarchy-aware, differentiable systems language & direct NVIDIA PTX super-compiler (sm_75-sm_100a) with zero-copy PyTorch bridge",
-            "date_modified": "2026-12-06T14:50:06.000Z",
-            "date_published": "2026-12-06T02:22:50.000Z",
-            "author": {
-                "name": "mikkel32",
-                "url": "https://github.com/mikkel32"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
-            "url": "https://github.com/Pbatch/ChessCam",
-            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
-            "date_modified": "2026-12-05T11:28:09.000Z",
-            "date_published": "2023-06-28T23:07:09.000Z",
-            "author": {
-                "name": "Pbatch",
-                "url": "https://github.com/Pbatch"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/119805776?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Damage triage of individual buildings in post-earthquake street-level photos: SAM 3 finds each building from text prompts, and a DINOv3 ViT-S/16 model grades it from A (intact) to F (debris) using INSARAG-based categories. Training data grown with active learning.</div>",
-            "url": "https://github.com/leeelyehezkel/insarag-damage-triage",
-            "title": "leeelyehezkel/insarag-damage-triage: Damage triage of individual buildings in post-earthquake street-level photos: SAM 3 finds each building from text prompts, and a DINOv3 ViT-S/16 model grades it from A (intact) to F (debris) using INSARAG-based categories. Training data grown with active learning.",
-            "date_modified": "2026-11-23T20:17:30.000Z",
-            "date_published": "2026-11-04T14:04:09.000Z",
-            "author": {
-                "name": "leeelyehezkel",
-                "url": "https://github.com/leeelyehezkel"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/360067297?u=2cba6aefcb9b77952e73258dd17f2f05a31a1a94&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Controlled ablation of Environmental-Context (ECA) vs. Acquisition-Quality Augmentation (AQA) for lab-to-field plant disease classification using frozen DINOv3 ViT-S/16 features across PlantVillage, PlantSeg, PlantDoc, and PlantCity (Statistical Machine Learning (2026) — Group 2, Class D | Department of Statistics, ITS).</div>",
-            "url": "https://github.com/nazhiraalifa/dinov3-plant-disease-augmentation",
-            "title": "nazhiraalifa/dinov3-plant-disease-augmentation: Controlled ablation of Environmental-Context (ECA) vs. Acquisition-Quality Augmentation (AQA) for lab-to-field plant disease classification using frozen DINOv3 ViT-S/16 features across PlantVillage, PlantSeg, PlantDoc, and PlantCity (Statistical Machine Learning (2026) — Group 2, Class D | Department of Statistics, ITS).",
-            "date_modified": "2026-12-06T12:32:59.000Z",
-            "date_published": "2026-12-05T15:51:55.000Z",
-            "author": {
-                "name": "nazhiraalifa",
-                "url": "https://github.com/nazhiraalifa"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/7981353?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>图书《视觉自监督模型DINOv3：原理、训练到部署》学习导航</div>",
-            "url": "https://github.com/little51/dinov3-course",
-            "title": "little51/dinov3-course: 图书《视觉自监督模型DINOv3：原理、训练到部署》学习导航",
-            "date_modified": "2026-12-07T02:48:06.000Z",
-            "date_published": "2026-05-03T12:40:56.000Z",
-            "author": {
-                "name": "little51",
-                "url": "https://github.com/little51"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/155075300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/ErtekBora/dinov3-sat-vs-web-bil458",
-            "title": "ErtekBora/dinov3-sat-vs-web-bil458",
-            "date_modified": "2026-12-05T12:55:13.000Z",
-            "date_published": "2026-12-05T11:18:21.000Z",
-            "author": {
-                "name": "ErtekBora",
-                "url": "https://github.com/ErtekBora"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>",
-            "url": "https://github.com/kaigeliang/LoupeAD",
-            "title": "kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection",
-            "date_modified": "2026-12-05T13:32:44.000Z",
-            "date_published": "2026-10-20T11:36:55.000Z",
-            "author": {
-                "name": "kaigeliang",
-                "url": "https://github.com/kaigeliang"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/212869261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Transmitter-fingerprint presence detection with frozen DINOv3 representations</div>",
-            "url": "https://github.com/cyy-nb/TxFingerprint_DINOv3",
-            "title": "cyy-nb/TxFingerprint_DINOv3: Transmitter-fingerprint presence detection with frozen DINOv3 representations",
-            "date_modified": "2026-12-05T14:52:15.000Z",
-            "date_published": "2026-12-04T11:36:47.000Z",
-            "author": {
-                "name": "cyy-nb",
-                "url": "https://github.com/cyy-nb"
             }
         }
     ]
