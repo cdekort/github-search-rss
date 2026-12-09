@@ -6,10 +6,186 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/207846407?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Finding People Under Dense Vegetation with DINOv3</div>",
+            "url": "https://github.com/canberkandemir/forest-drones",
+            "title": "canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3",
+            "date_modified": "2026-12-09T09:14:05.000Z",
+            "date_published": "2026-10-22T11:07:28.000Z",
+            "author": {
+                "name": "canberkandemir",
+                "url": "https://github.com/canberkandemir"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/31261570?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/peanutcorn/DINOv3-image-seperate",
+            "title": "peanutcorn/DINOv3-image-seperate",
+            "date_modified": "2026-10-18T04:55:59.000Z",
+            "date_published": "2026-10-08T05:53:31.000Z",
+            "author": {
+                "name": "peanutcorn",
+                "url": "https://github.com/peanutcorn"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/179105444?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Habilis Brain 0 Light: a lightweight robot manipulation policy with Hindsight Spatial Guidance (frozen DINOv3 + task encoder + DiT rectified-flow action expert).</div>",
+            "url": "https://github.com/Tommoro-AI/habilis-brain-0-light",
+            "title": "Tommoro-AI/habilis-brain-0-light: Habilis Brain 0 Light: a lightweight robot manipulation policy with Hindsight Spatial Guidance (frozen DINOv3 + task encoder + DiT rectified-flow action expert).",
+            "date_modified": "2026-12-09T06:25:29.000Z",
+            "date_published": "2026-11-26T06:59:16.000Z",
+            "author": {
+                "name": "Tommoro-AI",
+                "url": "https://github.com/Tommoro-AI"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
+            "url": "https://github.com/wlejon/brovisionml",
+            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
+            "date_modified": "2026-12-06T00:07:27.000Z",
+            "date_published": "2026-05-31T17:50:51.000Z",
+            "author": {
+                "name": "wlejon",
+                "url": "https://github.com/wlejon"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/112977859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/mithila15/DINOv3-ConvNeXt-Base",
+            "title": "mithila15/DINOv3-ConvNeXt-Base",
+            "date_modified": "2026-12-09T08:32:16.000Z",
+            "date_published": "2026-12-09T04:41:37.000Z",
+            "author": {
+                "name": "mithila15",
+                "url": "https://github.com/mithila15"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust, memory-hierarchy-aware systems language, autonomous discovery engine (strata invent), 4-backend GPU/CPU compiler &amp; post-Transformer Living-Weights runtime (GENESIS-1)</div>",
+            "url": "https://github.com/mikkel32/Strata",
+            "title": "mikkel32/Strata: Pure-Rust, memory-hierarchy-aware systems language, autonomous discovery engine (strata invent), 4-backend GPU/CPU compiler & post-Transformer Living-Weights runtime (GENESIS-1)",
+            "date_modified": "2026-12-09T02:19:25.000Z",
+            "date_published": "2026-12-06T02:22:50.000Z",
+            "author": {
+                "name": "mikkel32",
+                "url": "https://github.com/mikkel32"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/36097028?u=43ef8e5c953f545afd85a8476d970d82076e03df&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>基于Dinov3的embedding模型搭建</div>",
+            "url": "https://github.com/wondron/dinov3_machine",
+            "title": "wondron/dinov3_machine: 基于Dinov3的embedding模型搭建",
+            "date_modified": "2026-10-17T09:09:43.000Z",
+            "date_published": "2026-09-27T07:18:18.000Z",
+            "author": {
+                "name": "wondron",
+                "url": "https://github.com/wondron"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/241505715?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Task 2, Group C, 1MD049: cardiac anomaly detection on the ACDC MRI dataset using V-JEPA 2.1. We study anomalies across cardiac phases, compare V-JEPA with DINOv3 and investigate the role of temporal information, and analyse which diseases are detected or missed.</div>",
+            "url": "https://github.com/1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA",
+            "title": "1MD049-Contemporary-Methods-Course/HT2026_Task2_GroupC_JEPA: Task 2, Group C, 1MD049: cardiac anomaly detection on the ACDC MRI dataset using V-JEPA 2.1. We study anomalies across cardiac phases, compare V-JEPA with DINOv3 and investigate the role of temporal information, and analyse which diseases are detected or missed.",
+            "date_modified": "2026-12-02T13:05:48.000Z",
+            "date_published": "2026-12-02T12:25:37.000Z",
+            "author": {
+                "name": "1MD049-Contemporary-Methods-Course",
+                "url": "https://github.com/1MD049-Contemporary-Methods-Course"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
+            "url": "https://github.com/Pbatch/ChessCam",
+            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
+            "date_modified": "2026-12-08T15:37:42.000Z",
+            "date_published": "2023-06-28T23:07:09.000Z",
+            "author": {
+                "name": "Pbatch",
+                "url": "https://github.com/Pbatch"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/161049439?u=6cb2e5d7876c4bfb45094bbfe3eb69dec6c7ef10&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Real-time 7-class facial expression recognition using frozen DINOv3 (ViT-S/16) features and logistic regression (RAF-DB: 76.8% test accuracy).</div>",
+            "url": "https://github.com/holalin/face-test",
+            "title": "holalin/face-test: Real-time 7-class facial expression recognition using frozen DINOv3 (ViT-S/16) features and logistic regression (RAF-DB: 76.8% test accuracy).",
+            "date_modified": "2026-12-08T19:32:53.000Z",
+            "date_published": "2026-08-14T08:08:20.000Z",
+            "author": {
+                "name": "holalin",
+                "url": "https://github.com/holalin"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/208807959?u=f2b56063362ce0e35386924488dfc1ef3767fdf7&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div># Mini-lab : modèles de fondation en vision  Ce projet sert à tester et comparer **DINOv2/DINOv3**, **SAM** et **CLIP** sur des images. Un modèle de fondation est pré-entraîné sur beaucoup de données et peut être réutilisé pour plusieurs tâches, souvent avec peu ou pas d'entraînement supplémentaire.</div>",
+            "url": "https://github.com/ErwynOfficial/Mini_lab_modeles_fondation",
+            "title": "ErwynOfficial/Mini_lab_modeles_fondation: # Mini-lab : modèles de fondation en vision  Ce projet sert à tester et comparer **DINOv2/DINOv3**, **SAM** et **CLIP** sur des images. Un modèle de fondation est pré-entraîné sur beaucoup de données et peut être réutilisé pour plusieurs tâches, souvent avec peu ou pas d'entraînement supplémentaire.",
+            "date_modified": "2026-12-08T16:04:54.000Z",
+            "date_published": "2026-11-25T10:27:57.000Z",
+            "author": {
+                "name": "ErwynOfficial",
+                "url": "https://github.com/ErwynOfficial"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/214130794?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>SignDEG (DINO Eats Geometry): Self-Supervised Sign Representations that Absorb Articulated Hand Geometry</div>",
+            "url": "https://github.com/junyi2005/signDEG",
+            "title": "junyi2005/signDEG: SignDEG (DINO Eats Geometry): Self-Supervised Sign Representations that Absorb Articulated Hand Geometry",
+            "date_modified": "2026-10-21T18:20:41.000Z",
+            "date_published": "2026-09-05T18:48:45.000Z",
+            "author": {
+                "name": "junyi2005",
+                "url": "https://github.com/junyi2005"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/206111288?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3-Based Prototype-Assisted Semi-Supervised Learning for Multi-Class Chest X-Ray Classification</div>",
+            "url": "https://github.com/MohammedWaseem06/DINOv3-Chest-XRay-Classification",
+            "title": "MohammedWaseem06/DINOv3-Chest-XRay-Classification: DINOv3-Based Prototype-Assisted Semi-Supervised Learning for Multi-Class Chest X-Ray Classification",
+            "date_modified": "2026-12-08T13:14:07.000Z",
+            "date_published": "2026-12-08T13:13:06.000Z",
+            "author": {
+                "name": "MohammedWaseem06",
+                "url": "https://github.com/MohammedWaseem06"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/155075300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/ErtekBora/dinov3-sat-vs-web-bil458",
+            "title": "ErtekBora/dinov3-sat-vs-web-bil458",
+            "date_modified": "2026-12-05T12:55:13.000Z",
+            "date_published": "2026-12-05T11:18:21.000Z",
+            "author": {
+                "name": "ErtekBora",
+                "url": "https://github.com/ErtekBora"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/360067297?u=2cba6aefcb9b77952e73258dd17f2f05a31a1a94&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Controlled ablation of Environmental-Context (ECA) vs. Acquisition-Quality Augmentation (AQA) for lab-to-field plant disease classification using frozen DINOv3 ViT-S/16 features across PlantVillage, PlantSeg, PlantDoc, and PlantCity (Statistical Machine Learning (2026) — Group 2, Class D | Department of Statistics, ITS).</div>",
+            "url": "https://github.com/nazhiraalifa/dinov3-plant-disease-augmentation",
+            "title": "nazhiraalifa/dinov3-plant-disease-augmentation: Controlled ablation of Environmental-Context (ECA) vs. Acquisition-Quality Augmentation (AQA) for lab-to-field plant disease classification using frozen DINOv3 ViT-S/16 features across PlantVillage, PlantSeg, PlantDoc, and PlantCity (Statistical Machine Learning (2026) — Group 2, Class D | Department of Statistics, ITS).",
+            "date_modified": "2026-12-06T12:32:59.000Z",
+            "date_published": "2026-12-05T15:51:55.000Z",
+            "author": {
+                "name": "nazhiraalifa",
+                "url": "https://github.com/nazhiraalifa"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/212869261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Transmitter-fingerprint presence detection with frozen DINOv3 representations</div>",
+            "url": "https://github.com/cyy-nb/TxFingerprint_DINOv3",
+            "title": "cyy-nb/TxFingerprint_DINOv3: Transmitter-fingerprint presence detection with frozen DINOv3 representations",
+            "date_modified": "2026-12-05T14:52:15.000Z",
+            "date_published": "2026-12-04T11:36:47.000Z",
+            "author": {
+                "name": "cyy-nb",
+                "url": "https://github.com/cyy-nb"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/25872060?u=dfbd2539626cbf40142d7ff1be7eb997e1f6d93e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.</div>",
             "url": "https://github.com/riyadhHDA/pixplot-v2",
             "title": "riyadhHDA/pixplot-v2: Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.",
-            "date_modified": "2026-12-01T22:46:03.000Z",
+            "date_modified": "2026-12-08T11:30:59.000Z",
             "date_published": "2026-11-15T19:48:41.000Z",
             "author": {
                 "name": "riyadhHDA",
@@ -39,28 +215,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust, memory-hierarchy-aware, differentiable systems language, 4-backend GPU/CPU super-compiler (PTX/Metal 4/SPIR-V/CPU) &amp; zero-dep LLM inference server</div>",
-            "url": "https://github.com/mikkel32/Strata",
-            "title": "mikkel32/Strata: Pure-Rust, memory-hierarchy-aware, differentiable systems language, 4-backend GPU/CPU super-compiler (PTX/Metal 4/SPIR-V/CPU) & zero-dep LLM inference server",
-            "date_modified": "2026-12-08T03:17:37.000Z",
-            "date_published": "2026-12-06T02:22:50.000Z",
-            "author": {
-                "name": "mikkel32",
-                "url": "https://github.com/mikkel32"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
-            "url": "https://github.com/Pbatch/ChessCam",
-            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
-            "date_modified": "2026-12-05T11:28:09.000Z",
-            "date_published": "2023-06-28T23:07:09.000Z",
-            "author": {
-                "name": "Pbatch",
-                "url": "https://github.com/Pbatch"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/75724261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
             "url": "https://github.com/jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
             "title": "jayd972/Multi-Agent-dinov3-explainable-tumor-detection-framework",
@@ -69,160 +223,6 @@
             "author": {
                 "name": "jayd972",
                 "url": "https://github.com/jayd972"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.</div>",
-            "url": "https://github.com/flyaurelien/kinesia",
-            "title": "flyaurelien/kinesia: Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.",
-            "date_modified": "2026-12-05T11:24:47.000Z",
-            "date_published": "2026-10-08T12:38:06.000Z",
-            "author": {
-                "name": "flyaurelien",
-                "url": "https://github.com/flyaurelien"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-07T16:21:46.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection</div>",
-            "url": "https://github.com/kaigeliang/LoupeAD",
-            "title": "kaigeliang/LoupeAD: LoupeAD: View-Compatible Four-Window Retrieval for Training-Free Few-Shot Industrial Anomaly Detection",
-            "date_modified": "2026-12-05T13:32:44.000Z",
-            "date_published": "2026-10-20T11:36:55.000Z",
-            "author": {
-                "name": "kaigeliang",
-                "url": "https://github.com/kaigeliang"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/63108064?u=406bac6c79675d7145922b8d4baba291c21f3aca&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)</div>",
-            "url": "https://github.com/Jaywalk18/DAGA",
-            "title": "Jaywalk18/DAGA: Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)",
-            "date_modified": "2026-12-08T02:27:20.000Z",
-            "date_published": "2026-12-07T14:00:57.000Z",
-            "author": {
-                "name": "Jaywalk18",
-                "url": "https://github.com/Jaywalk18"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/155075300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/ErtekBora/dinov3-sat-vs-web-bil458",
-            "title": "ErtekBora/dinov3-sat-vs-web-bil458",
-            "date_modified": "2026-12-05T12:55:13.000Z",
-            "date_published": "2026-12-05T11:18:21.000Z",
-            "author": {
-                "name": "ErtekBora",
-                "url": "https://github.com/ErtekBora"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/69923150?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Evaluating Polarimetric RGB Encodings for Frozen DINOv3 Features in PolSAR Terrain Segmentation</div>",
-            "url": "https://github.com/BressersJesse/Dinov3-polsar",
-            "title": "BressersJesse/Dinov3-polsar: Evaluating Polarimetric RGB Encodings for Frozen DINOv3 Features in PolSAR Terrain Segmentation",
-            "date_modified": "2026-12-07T11:57:08.000Z",
-            "date_published": "2026-12-07T11:57:05.000Z",
-            "author": {
-                "name": "BressersJesse",
-                "url": "https://github.com/BressersJesse"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/180824400?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/joesound212985/deepfake-satellite-detection-using-DINOv3",
-            "title": "joesound212985/deepfake-satellite-detection-using-DINOv3",
-            "date_modified": "2026-11-24T19:19:02.000Z",
-            "date_published": "2026-01-02T09:11:23.000Z",
-            "author": {
-                "name": "joesound212985",
-                "url": "https://github.com/joesound212985"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9141898?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/oilst/dinov3-mlx",
-            "title": "oilst/dinov3-mlx",
-            "date_modified": "2026-11-14T16:35:53.000Z",
-            "date_published": "2026-11-09T22:49:54.000Z",
-            "author": {
-                "name": "oilst",
-                "url": "https://github.com/oilst"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/73510328?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/bjt666/dinov3",
-            "title": "bjt666/dinov3",
-            "date_modified": "2026-12-06T15:30:36.000Z",
-            "date_published": "2026-12-06T15:07:05.000Z",
-            "author": {
-                "name": "bjt666",
-                "url": "https://github.com/bjt666"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=3a8733f95c925185a5af007bacc2f51bed8b0bd5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
-            "url": "https://github.com/wlejon/brovisionml",
-            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
-            "date_modified": "2026-12-06T00:07:27.000Z",
-            "date_published": "2026-05-31T17:50:51.000Z",
-            "author": {
-                "name": "wlejon",
-                "url": "https://github.com/wlejon"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/241854893?u=352dff6da6796818253ae70c38d8d4895b0d562c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Building-level disaster damage assessment from before/after satellite imagery (xBD): Mask R-CNN + DINOv3 ViT</div>",
-            "url": "https://github.com/kaashyapmurali/disaster-lens",
-            "title": "kaashyapmurali/disaster-lens: Building-level disaster damage assessment from before/after satellite imagery (xBD): Mask R-CNN + DINOv3 ViT",
-            "date_modified": "2026-11-02T16:02:00.000Z",
-            "date_published": "2026-10-26T08:59:19.000Z",
-            "author": {
-                "name": "kaashyapmurali",
-                "url": "https://github.com/kaashyapmurali"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/119227760?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Training-free Few Shot Anomaly Classification with Frozen DINOv3 Residual Prototypes</div>",
-            "url": "https://github.com/ldenezza22/anomaly_few_shot_classification_resid_proto",
-            "title": "ldenezza22/anomaly_few_shot_classification_resid_proto: Training-free Few Shot Anomaly Classification with Frozen DINOv3 Residual Prototypes",
-            "date_modified": "2026-12-07T01:15:54.000Z",
-            "date_published": "2026-12-06T03:47:31.000Z",
-            "author": {
-                "name": "ldenezza22",
-                "url": "https://github.com/ldenezza22"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9475974?u=76fb9f6fefbcf1bbe5c6423379b66fd98c61e78b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Frozen DINOv3 defect localization with leakage-aware MVTec evaluation, a CPU baseline, and an interactive demo</div>",
-            "url": "https://github.com/christinestraub/dinov3-defect-lab",
-            "title": "christinestraub/dinov3-defect-lab: Frozen DINOv3 defect localization with leakage-aware MVTec evaluation, a CPU baseline, and an interactive demo",
-            "date_modified": "2026-12-07T07:52:36.000Z",
-            "date_published": "2026-12-06T22:01:27.000Z",
-            "author": {
-                "name": "christinestraub",
-                "url": "https://github.com/christinestraub"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/111402088?u=544d6a75e7e37ccf45c4214071de399943b1f769&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.</div>",
-            "url": "https://github.com/FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging",
-            "title": "FaramarzAboutalebi/CAP6411-Adaptive-Token-Merging: Content-adaptive token merging for brain MRI segmentation using DINOv3 and BraTS.",
-            "date_modified": "2026-12-06T13:02:28.000Z",
-            "date_published": "2026-11-06T10:18:51.000Z",
-            "author": {
-                "name": "FaramarzAboutalebi",
-                "url": "https://github.com/FaramarzAboutalebi"
             }
         }
     ]
