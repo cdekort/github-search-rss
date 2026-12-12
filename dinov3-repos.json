@@ -6,6 +6,28 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/16224416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding</div>",
+            "url": "https://github.com/smriaz/featjscc-uav",
+            "title": "smriaz/featjscc-uav: Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding",
+            "date_modified": "2026-12-12T12:36:33.000Z",
+            "date_published": "2026-12-12T12:19:32.000Z",
+            "author": {
+                "name": "smriaz",
+                "url": "https://github.com/smriaz"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/458752?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! </div>",
+            "url": "https://github.com/hotosm/fbm",
+            "title": "hotosm/fbm: fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! ",
+            "date_modified": "2026-12-12T11:29:21.000Z",
+            "date_published": "2026-12-12T11:29:18.000Z",
+            "author": {
+                "name": "hotosm",
+                "url": "https://github.com/hotosm"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/207846407?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Finding People Under Dense Vegetation with DINOv3</div>",
             "url": "https://github.com/canberkandemir/forest-drones",
             "title": "canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3",
@@ -14,6 +36,116 @@
             "author": {
                 "name": "canberkandemir",
                 "url": "https://github.com/canberkandemir"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer, Blender retargeting. No training.</div>",
+            "url": "https://github.com/flyaurelien/kinesia",
+            "title": "flyaurelien/kinesia: Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer, Blender retargeting. No training.",
+            "date_modified": "2026-12-12T13:46:36.000Z",
+            "date_published": "2026-10-08T12:38:06.000Z",
+            "author": {
+                "name": "flyaurelien",
+                "url": "https://github.com/flyaurelien"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/99110904?u=47da51f04abb8e4caf3f76d6f91c8292f054ef9c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/Tuananhdeptrai16/landslide-dinov3-btl",
+            "title": "Tuananhdeptrai16/landslide-dinov3-btl",
+            "date_modified": "2026-12-12T04:39:04.000Z",
+            "date_published": "2026-12-12T04:32:58.000Z",
+            "author": {
+                "name": "Tuananhdeptrai16",
+                "url": "https://github.com/Tuananhdeptrai16"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/79350884?u=03c51d1ee8e989db4c0b2d02dd05d8c1da07dda0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-image, multi-label plant phenology classification from iNaturalist photos</div>",
+            "url": "https://github.com/etiennegodin/inat-phenology-cv",
+            "title": "etiennegodin/inat-phenology-cv: Multi-image, multi-label plant phenology classification from iNaturalist photos",
+            "date_modified": "2026-12-12T06:56:11.000Z",
+            "date_published": "2026-04-24T18:59:00.000Z",
+            "author": {
+                "name": "etiennegodin",
+                "url": "https://github.com/etiennegodin"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/176650282?u=02c9bc1ee148abfa9ecb84e50a3ad8c6381a610c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>3D-aware object relations for scene graphs: RelateAnything's head on frozen DINOv3, fine-tuned on 3RScan with metric 3D cues</div>",
+            "url": "https://github.com/piumalnipun9/RelateAnything3D",
+            "title": "piumalnipun9/RelateAnything3D: 3D-aware object relations for scene graphs: RelateAnything's head on frozen DINOv3, fine-tuned on 3RScan with metric 3D cues",
+            "date_modified": "2026-12-12T03:43:51.000Z",
+            "date_published": "2026-12-12T03:43:24.000Z",
+            "author": {
+                "name": "piumalnipun9",
+                "url": "https://github.com/piumalnipun9"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/102946350?u=deb6d52ebedc36602615f6b21eb69d7c68f4883e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Industrial defect detection and localization using DINOv3, DINOv2, and WideResNet on the MVTec AD dataset, with 450 experiments across 15 categories.</div>",
+            "url": "https://github.com/himasriyaengu/SmartInspect",
+            "title": "himasriyaengu/SmartInspect: Industrial defect detection and localization using DINOv3, DINOv2, and WideResNet on the MVTec AD dataset, with 450 experiments across 15 categories.",
+            "date_modified": "2026-12-12T03:06:39.000Z",
+            "date_published": "2026-12-12T03:01:54.000Z",
+            "author": {
+                "name": "himasriyaengu",
+                "url": "https://github.com/himasriyaengu"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/169764605?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.</div>",
+            "url": "https://github.com/vedantichavan/fruit-crowd-detection",
+            "title": "vedantichavan/fruit-crowd-detection: Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.",
+            "date_modified": "2026-12-11T21:50:42.000Z",
+            "date_published": "2026-11-26T23:58:55.000Z",
+            "author": {
+                "name": "vedantichavan",
+                "url": "https://github.com/vedantichavan"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/19557763?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.</div>",
+            "url": "https://github.com/isuchy/uav-geolocalization-spatial-structure",
+            "title": "isuchy/uav-geolocalization-spatial-structure: Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.",
+            "date_modified": "2026-10-01T01:17:16.000Z",
+            "date_published": "2026-09-28T12:12:13.000Z",
+            "author": {
+                "name": "isuchy",
+                "url": "https://github.com/isuchy"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) &amp; local copilot</div>",
+            "url": "https://github.com/mikkel32/Strata",
+            "title": "mikkel32/Strata: Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) & local copilot",
+            "date_modified": "2026-12-11T17:27:06.000Z",
+            "date_published": "2026-12-06T02:22:50.000Z",
+            "author": {
+                "name": "mikkel32",
+                "url": "https://github.com/mikkel32"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/Prdeblog/DINOv3-Dry-Matter",
+            "title": "Prdeblog/DINOv3-Dry-Matter",
+            "date_modified": "2026-12-11T14:13:31.000Z",
+            "date_published": "2026-12-11T14:11:16.000Z",
+            "author": {
+                "name": "Prdeblog",
+                "url": "https://github.com/Prdeblog"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/76399389?u=79063834f48942ec42a0ada208252d024fe816a6&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.</div>",
+            "url": "https://github.com/S-SAMRINA/Find_the_viewpoint",
+            "title": "S-SAMRINA/Find_the_viewpoint: Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.",
+            "date_modified": "2026-11-02T14:32:03.000Z",
+            "date_published": "2026-11-01T18:56:47.000Z",
+            "author": {
+                "name": "S-SAMRINA",
+                "url": "https://github.com/S-SAMRINA"
             }
         },
         {
@@ -47,17 +179,6 @@
             "author": {
                 "name": "IoT-gamer",
                 "url": "https://github.com/IoT-gamer"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215951859?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.</div>",
-            "url": "https://github.com/flyaurelien/kinesia",
-            "title": "flyaurelien/kinesia: Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.",
-            "date_modified": "2026-12-11T12:41:54.000Z",
-            "date_published": "2026-10-08T12:38:06.000Z",
-            "author": {
-                "name": "flyaurelien",
-                "url": "https://github.com/flyaurelien"
             }
         },
         {
@@ -102,127 +223,6 @@
             "author": {
                 "name": "Mohammad-Aman-Ullah-Khan",
                 "url": "https://github.com/Mohammad-Aman-Ullah-Khan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/187723371?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>This project investigates scan-level COVID-19 classification using three deep learning approaches: a ResNet-50-GRU baseline, DINOv3 with slice attention pooling (DINOv3-SAP), and a 3D MedicalNet model with spatial attention pooling. All models were evaluated using the same center-stratified five-fold cross-validation and a held-out test set. </div>",
-            "url": "https://github.com/Anonymous-ab/EC500",
-            "title": "Anonymous-ab/EC500: This project investigates scan-level COVID-19 classification using three deep learning approaches: a ResNet-50-GRU baseline, DINOv3 with slice attention pooling (DINOv3-SAP), and a 3D MedicalNet model with spatial attention pooling. All models were evaluated using the same center-stratified five-fold cross-validation and a held-out test set. ",
-            "date_modified": "2026-12-11T00:08:34.000Z",
-            "date_published": "2026-12-10T21:58:48.000Z",
-            "author": {
-                "name": "Anonymous-ab",
-                "url": "https://github.com/Anonymous-ab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/233908832?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/q12365381/DINOV3-LGSCNet",
-            "title": "q12365381/DINOV3-LGSCNet",
-            "date_modified": "2026-12-10T16:47:25.000Z",
-            "date_published": "2026-12-10T14:31:21.000Z",
-            "author": {
-                "name": "q12365381",
-                "url": "https://github.com/q12365381"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust, memory-hierarchy-aware systems language, 4-backend GPU/CPU compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), GENESIS-3 continual-learning Living Brain &amp; sub-15ms desktop copilot</div>",
-            "url": "https://github.com/mikkel32/Strata",
-            "title": "mikkel32/Strata: Pure-Rust, memory-hierarchy-aware systems language, 4-backend GPU/CPU compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), GENESIS-3 continual-learning Living Brain & sub-15ms desktop copilot",
-            "date_modified": "2026-12-10T14:19:56.000Z",
-            "date_published": "2026-12-06T02:22:50.000Z",
-            "author": {
-                "name": "mikkel32",
-                "url": "https://github.com/mikkel32"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/76399389?u=79063834f48942ec42a0ada208252d024fe816a6&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.</div>",
-            "url": "https://github.com/S-SAMRINA/Find_the_viewpoint",
-            "title": "S-SAMRINA/Find_the_viewpoint: Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.",
-            "date_modified": "2026-11-02T14:32:03.000Z",
-            "date_published": "2026-11-01T18:56:47.000Z",
-            "author": {
-                "name": "S-SAMRINA",
-                "url": "https://github.com/S-SAMRINA"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model</div>",
-            "url": "https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo",
-            "title": "IoT-gamer/flutter_dinov3_one_shot_demo: Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model",
-            "date_modified": "2026-12-03T10:50:58.000Z",
-            "date_published": "2025-09-18T08:33:33.000Z",
-            "author": {
-                "name": "IoT-gamer",
-                "url": "https://github.com/IoT-gamer"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/142091446?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning</div>",
-            "url": "https://github.com/R2Squared/KERAFound",
-            "title": "R2Squared/KERAFound: KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning",
-            "date_modified": "2026-11-17T20:18:33.000Z",
-            "date_published": "2026-11-17T12:17:03.000Z",
-            "author": {
-                "name": "R2Squared",
-                "url": "https://github.com/R2Squared"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/222131206?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>[DEIMv2] Real Time Object Detection Meets DINOv3 </div>",
-            "url": "https://github.com/Intellindust-AI-Lab/DEIMv2",
-            "title": "Intellindust-AI-Lab/DEIMv2: [DEIMv2] Real Time Object Detection Meets DINOv3 ",
-            "date_modified": "2026-12-11T12:05:48.000Z",
-            "date_published": "2025-09-19T02:27:19.000Z",
-            "author": {
-                "name": "Intellindust-AI-Lab",
-                "url": "https://github.com/Intellindust-AI-Lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/222131206?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>[TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation</div>",
-            "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter",
-            "title": "Intellindust-AI-Lab/EdgeCrafter: [TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation",
-            "date_modified": "2026-12-09T16:23:00.000Z",
-            "date_published": "2026-03-16T10:28:22.000Z",
-            "author": {
-                "name": "Intellindust-AI-Lab",
-                "url": "https://github.com/Intellindust-AI-Lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/105666108?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/qjl1104/DINOv3-wave-reconstruction",
-            "title": "qjl1104/DINOv3-wave-reconstruction",
-            "date_modified": "2026-12-10T03:35:15.000Z",
-            "date_published": "2026-03-29T07:51:40.000Z",
-            "author": {
-                "name": "qjl1104",
-                "url": "https://github.com/qjl1104"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-11T13:30:05.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/94043316?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official implementation of Pairwise Bottleneck Connectivity Loss (PBCL) for Structurally Separable Raft-Aquaculture Mapping — standalone PyTorch loss, 11-loss same-carrier benchmarks, 8-architecture factorials, splits, and verified results.</div>",
-            "url": "https://github.com/XT-Zang/PBCL",
-            "title": "XT-Zang/PBCL: Official implementation of Pairwise Bottleneck Connectivity Loss (PBCL) for Structurally Separable Raft-Aquaculture Mapping — standalone PyTorch loss, 11-loss same-carrier benchmarks, 8-architecture factorials, splits, and verified results.",
-            "date_modified": "2026-12-01T10:29:41.000Z",
-            "date_published": "2026-09-04T08:45:19.000Z",
-            "author": {
-                "name": "XT-Zang",
-                "url": "https://github.com/XT-Zang"
             }
         }
     ]

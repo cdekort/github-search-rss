@@ -2,11 +2,37 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cdekort.github.io/github-search-rss/dinov3-repos.rss</id>
     <title>DINOv3 Repositories</title>
-    <updated>2026-12-11T13:57:17.360Z</updated>
+    <updated>2026-12-12T13:55:05.241Z</updated>
     <generator>github-search-rss</generator>
     <link rel="alternate" href="https://cdekort.github.io/github-search-rss/dinov3-repos.rss"/>
     <subtitle>DINOv3 Repositories on GitHub</subtitle>
     <rights>github-search-rss</rights>
+    <entry>
+        <title type="html"><![CDATA[smriaz/featjscc-uav: Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding]]></title>
+        <id>https://github.com/smriaz/featjscc-uav</id>
+        <link href="https://github.com/smriaz/featjscc-uav"/>
+        <updated>2026-12-12T12:36:33.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/16224416?v=4" width="64" height="64" alt=""/><br/><div>Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding</div>]]></content>
+        <author>
+            <name>smriaz</name>
+            <email>smriaz@noreply.github.com</email>
+            <uri>https://github.com/smriaz</uri>
+        </author>
+        <published>2026-12-12T12:19:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[hotosm/fbm: fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! ]]></title>
+        <id>https://github.com/hotosm/fbm</id>
+        <link href="https://github.com/hotosm/fbm"/>
+        <updated>2026-12-12T11:29:21.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/458752?v=4" width="64" height="64" alt=""/><br/><div>fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! </div>]]></content>
+        <author>
+            <name>hotosm</name>
+            <email>hotosm@noreply.github.com</email>
+            <uri>https://github.com/hotosm</uri>
+        </author>
+        <published>2026-12-12T11:29:18.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3]]></title>
         <id>https://github.com/canberkandemir/forest-drones</id>
@@ -19,6 +45,136 @@
             <uri>https://github.com/canberkandemir</uri>
         </author>
         <published>2026-10-22T11:07:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[flyaurelien/kinesia: Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer, Blender retargeting. No training.]]></title>
+        <id>https://github.com/flyaurelien/kinesia</id>
+        <link href="https://github.com/flyaurelien/kinesia"/>
+        <updated>2026-12-12T13:46:36.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/215951859?v=4" width="64" height="64" alt=""/><br/><div>Open-source, multi-person, markerless motion capture and 3D reconstruction from monocular video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer, Blender retargeting. No training.</div>]]></content>
+        <author>
+            <name>flyaurelien</name>
+            <email>flyaurelien@noreply.github.com</email>
+            <uri>https://github.com/flyaurelien</uri>
+        </author>
+        <published>2026-10-08T12:38:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tuananhdeptrai16/landslide-dinov3-btl]]></title>
+        <id>https://github.com/Tuananhdeptrai16/landslide-dinov3-btl</id>
+        <link href="https://github.com/Tuananhdeptrai16/landslide-dinov3-btl"/>
+        <updated>2026-12-12T04:39:04.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/99110904?u=47da51f04abb8e4caf3f76d6f91c8292f054ef9c&v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
+        <author>
+            <name>Tuananhdeptrai16</name>
+            <email>Tuananhdeptrai16@noreply.github.com</email>
+            <uri>https://github.com/Tuananhdeptrai16</uri>
+        </author>
+        <published>2026-12-12T04:32:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[etiennegodin/inat-phenology-cv: Multi-image, multi-label plant phenology classification from iNaturalist photos]]></title>
+        <id>https://github.com/etiennegodin/inat-phenology-cv</id>
+        <link href="https://github.com/etiennegodin/inat-phenology-cv"/>
+        <updated>2026-12-12T06:56:11.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/79350884?u=03c51d1ee8e989db4c0b2d02dd05d8c1da07dda0&v=4" width="64" height="64" alt=""/><br/><div>Multi-image, multi-label plant phenology classification from iNaturalist photos</div>]]></content>
+        <author>
+            <name>etiennegodin</name>
+            <email>etiennegodin@noreply.github.com</email>
+            <uri>https://github.com/etiennegodin</uri>
+        </author>
+        <published>2026-04-24T18:59:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[piumalnipun9/RelateAnything3D: 3D-aware object relations for scene graphs: RelateAnything's head on frozen DINOv3, fine-tuned on 3RScan with metric 3D cues]]></title>
+        <id>https://github.com/piumalnipun9/RelateAnything3D</id>
+        <link href="https://github.com/piumalnipun9/RelateAnything3D"/>
+        <updated>2026-12-12T03:43:51.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/176650282?u=02c9bc1ee148abfa9ecb84e50a3ad8c6381a610c&v=4" width="64" height="64" alt=""/><br/><div>3D-aware object relations for scene graphs: RelateAnything's head on frozen DINOv3, fine-tuned on 3RScan with metric 3D cues</div>]]></content>
+        <author>
+            <name>piumalnipun9</name>
+            <email>piumalnipun9@noreply.github.com</email>
+            <uri>https://github.com/piumalnipun9</uri>
+        </author>
+        <published>2026-12-12T03:43:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[himasriyaengu/SmartInspect: Industrial defect detection and localization using DINOv3, DINOv2, and WideResNet on the MVTec AD dataset, with 450 experiments across 15 categories.]]></title>
+        <id>https://github.com/himasriyaengu/SmartInspect</id>
+        <link href="https://github.com/himasriyaengu/SmartInspect"/>
+        <updated>2026-12-12T03:06:39.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/102946350?u=deb6d52ebedc36602615f6b21eb69d7c68f4883e&v=4" width="64" height="64" alt=""/><br/><div>Industrial defect detection and localization using DINOv3, DINOv2, and WideResNet on the MVTec AD dataset, with 450 experiments across 15 categories.</div>]]></content>
+        <author>
+            <name>himasriyaengu</name>
+            <email>himasriyaengu@noreply.github.com</email>
+            <uri>https://github.com/himasriyaengu</uri>
+        </author>
+        <published>2026-12-12T03:01:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[vedantichavan/fruit-crowd-detection: Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.]]></title>
+        <id>https://github.com/vedantichavan/fruit-crowd-detection</id>
+        <link href="https://github.com/vedantichavan/fruit-crowd-detection"/>
+        <updated>2026-12-11T21:50:42.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/169764605?v=4" width="64" height="64" alt=""/><br/><div>Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.</div>]]></content>
+        <author>
+            <name>vedantichavan</name>
+            <email>vedantichavan@noreply.github.com</email>
+            <uri>https://github.com/vedantichavan</uri>
+        </author>
+        <published>2026-11-26T23:58:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[isuchy/uav-geolocalization-spatial-structure: Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.]]></title>
+        <id>https://github.com/isuchy/uav-geolocalization-spatial-structure</id>
+        <link href="https://github.com/isuchy/uav-geolocalization-spatial-structure"/>
+        <updated>2026-10-01T01:17:16.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/19557763?v=4" width="64" height="64" alt=""/><br/><div>Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.</div>]]></content>
+        <author>
+            <name>isuchy</name>
+            <email>isuchy@noreply.github.com</email>
+            <uri>https://github.com/isuchy</uri>
+        </author>
+        <published>2026-09-28T12:12:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mikkel32/Strata: Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) & local copilot]]></title>
+        <id>https://github.com/mikkel32/Strata</id>
+        <link href="https://github.com/mikkel32/Strata"/>
+        <updated>2026-12-11T17:27:06.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4" width="64" height="64" alt=""/><br/><div>Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) &amp; local copilot</div>]]></content>
+        <author>
+            <name>mikkel32</name>
+            <email>mikkel32@noreply.github.com</email>
+            <uri>https://github.com/mikkel32</uri>
+        </author>
+        <published>2026-12-06T02:22:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prdeblog/DINOv3-Dry-Matter]]></title>
+        <id>https://github.com/Prdeblog/DINOv3-Dry-Matter</id>
+        <link href="https://github.com/Prdeblog/DINOv3-Dry-Matter"/>
+        <updated>2026-12-11T14:13:31.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
+        <author>
+            <name>Prdeblog</name>
+            <email>Prdeblog@noreply.github.com</email>
+            <uri>https://github.com/Prdeblog</uri>
+        </author>
+        <published>2026-12-11T14:11:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[S-SAMRINA/Find_the_viewpoint: Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.]]></title>
+        <id>https://github.com/S-SAMRINA/Find_the_viewpoint</id>
+        <link href="https://github.com/S-SAMRINA/Find_the_viewpoint"/>
+        <updated>2026-11-02T14:32:03.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/76399389?u=79063834f48942ec42a0ada208252d024fe816a6&v=4" width="64" height="64" alt=""/><br/><div>Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.</div>]]></content>
+        <author>
+            <name>S-SAMRINA</name>
+            <email>S-SAMRINA@noreply.github.com</email>
+            <uri>https://github.com/S-SAMRINA</uri>
+        </author>
+        <published>2026-11-01T18:56:47.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[kaigeliang/LoupeAD: LoupeAD: Training-Free Foveated Four-Window Retrieval for Few-Shot Industrial Anomaly Detection]]></title>
@@ -58,19 +214,6 @@
             <uri>https://github.com/IoT-gamer</uri>
         </author>
         <published>2025-10-03T03:17:56.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[flyaurelien/kinesia: Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.]]></title>
-        <id>https://github.com/flyaurelien/kinesia</id>
-        <link href="https://github.com/flyaurelien/kinesia"/>
-        <updated>2026-12-11T12:41:54.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/215951859?v=4" width="64" height="64" alt=""/><br/><div>Multi-person 3D human pose estimation, human mesh recovery and markerless motion capture from one fixed-camera video. SAM 3.1 + SAM 3D Body turned into a video system: tracking, re-identification, foot-contact physics, web viewer. No training.</div>]]></content>
-        <author>
-            <name>flyaurelien</name>
-            <email>flyaurelien@noreply.github.com</email>
-            <uri>https://github.com/flyaurelien</uri>
-        </author>
-        <published>2026-10-08T12:38:06.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[sahmedAdnan/biocluster: A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2]]></title>
@@ -123,148 +266,5 @@
             <uri>https://github.com/Mohammad-Aman-Ullah-Khan</uri>
         </author>
         <published>2026-10-09T02:17:13.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anonymous-ab/EC500: This project investigates scan-level COVID-19 classification using three deep learning approaches: a ResNet-50-GRU baseline, DINOv3 with slice attention pooling (DINOv3-SAP), and a 3D MedicalNet model with spatial attention pooling. All models were evaluated using the same center-stratified five-fold cross-validation and a held-out test set. ]]></title>
-        <id>https://github.com/Anonymous-ab/EC500</id>
-        <link href="https://github.com/Anonymous-ab/EC500"/>
-        <updated>2026-12-11T00:08:34.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/187723371?v=4" width="64" height="64" alt=""/><br/><div>This project investigates scan-level COVID-19 classification using three deep learning approaches: a ResNet-50-GRU baseline, DINOv3 with slice attention pooling (DINOv3-SAP), and a 3D MedicalNet model with spatial attention pooling. All models were evaluated using the same center-stratified five-fold cross-validation and a held-out test set. </div>]]></content>
-        <author>
-            <name>Anonymous-ab</name>
-            <email>Anonymous-ab@noreply.github.com</email>
-            <uri>https://github.com/Anonymous-ab</uri>
-        </author>
-        <published>2026-12-10T21:58:48.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[q12365381/DINOV3-LGSCNet]]></title>
-        <id>https://github.com/q12365381/DINOV3-LGSCNet</id>
-        <link href="https://github.com/q12365381/DINOV3-LGSCNet"/>
-        <updated>2026-12-10T16:47:25.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/233908832?v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
-        <author>
-            <name>q12365381</name>
-            <email>q12365381@noreply.github.com</email>
-            <uri>https://github.com/q12365381</uri>
-        </author>
-        <published>2026-12-10T14:31:21.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[mikkel32/Strata: Pure-Rust, memory-hierarchy-aware systems language, 4-backend GPU/CPU compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), GENESIS-3 continual-learning Living Brain & sub-15ms desktop copilot]]></title>
-        <id>https://github.com/mikkel32/Strata</id>
-        <link href="https://github.com/mikkel32/Strata"/>
-        <updated>2026-12-10T14:19:56.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4" width="64" height="64" alt=""/><br/><div>Pure-Rust, memory-hierarchy-aware systems language, 4-backend GPU/CPU compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), GENESIS-3 continual-learning Living Brain &amp; sub-15ms desktop copilot</div>]]></content>
-        <author>
-            <name>mikkel32</name>
-            <email>mikkel32@noreply.github.com</email>
-            <uri>https://github.com/mikkel32</uri>
-        </author>
-        <published>2026-12-06T02:22:50.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[S-SAMRINA/Find_the_viewpoint: Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.]]></title>
-        <id>https://github.com/S-SAMRINA/Find_the_viewpoint</id>
-        <link href="https://github.com/S-SAMRINA/Find_the_viewpoint"/>
-        <updated>2026-11-02T14:32:03.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/76399389?u=79063834f48942ec42a0ada208252d024fe816a6&v=4" width="64" height="64" alt=""/><br/><div>Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.</div>]]></content>
-        <author>
-            <name>S-SAMRINA</name>
-            <email>S-SAMRINA@noreply.github.com</email>
-            <uri>https://github.com/S-SAMRINA</uri>
-        </author>
-        <published>2026-11-01T18:56:47.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IoT-gamer/flutter_dinov3_one_shot_demo: Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model]]></title>
-        <id>https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo</id>
-        <link href="https://github.com/IoT-gamer/flutter_dinov3_one_shot_demo"/>
-        <updated>2026-12-03T10:50:58.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4" width="64" height="64" alt=""/><br/><div>Flutter application demonstrating real-time, one-shot object detection, segmentation, and 2D in-plane rotation (angle) estimation using a DINOv3 feature extractor model</div>]]></content>
-        <author>
-            <name>IoT-gamer</name>
-            <email>IoT-gamer@noreply.github.com</email>
-            <uri>https://github.com/IoT-gamer</uri>
-        </author>
-        <published>2025-09-18T08:33:33.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[R2Squared/KERAFound: KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning]]></title>
-        <id>https://github.com/R2Squared/KERAFound</id>
-        <link href="https://github.com/R2Squared/KERAFound"/>
-        <updated>2026-11-17T20:18:33.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/142091446?v=4" width="64" height="64" alt=""/><br/><div>KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning</div>]]></content>
-        <author>
-            <name>R2Squared</name>
-            <email>R2Squared@noreply.github.com</email>
-            <uri>https://github.com/R2Squared</uri>
-        </author>
-        <published>2026-11-17T12:17:03.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intellindust-AI-Lab/DEIMv2: [DEIMv2] Real Time Object Detection Meets DINOv3 ]]></title>
-        <id>https://github.com/Intellindust-AI-Lab/DEIMv2</id>
-        <link href="https://github.com/Intellindust-AI-Lab/DEIMv2"/>
-        <updated>2026-12-11T12:05:48.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/222131206?v=4" width="64" height="64" alt=""/><br/><div>[DEIMv2] Real Time Object Detection Meets DINOv3 </div>]]></content>
-        <author>
-            <name>Intellindust-AI-Lab</name>
-            <email>Intellindust-AI-Lab@noreply.github.com</email>
-            <uri>https://github.com/Intellindust-AI-Lab</uri>
-        </author>
-        <published>2025-09-19T02:27:19.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intellindust-AI-Lab/EdgeCrafter: [TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation]]></title>
-        <id>https://github.com/Intellindust-AI-Lab/EdgeCrafter</id>
-        <link href="https://github.com/Intellindust-AI-Lab/EdgeCrafter"/>
-        <updated>2026-12-09T16:23:00.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/222131206?v=4" width="64" height="64" alt=""/><br/><div>[TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation</div>]]></content>
-        <author>
-            <name>Intellindust-AI-Lab</name>
-            <email>Intellindust-AI-Lab@noreply.github.com</email>
-            <uri>https://github.com/Intellindust-AI-Lab</uri>
-        </author>
-        <published>2026-03-16T10:28:22.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[qjl1104/DINOv3-wave-reconstruction]]></title>
-        <id>https://github.com/qjl1104/DINOv3-wave-reconstruction</id>
-        <link href="https://github.com/qjl1104/DINOv3-wave-reconstruction"/>
-        <updated>2026-12-10T03:35:15.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/105666108?v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
-        <author>
-            <name>qjl1104</name>
-            <email>qjl1104@noreply.github.com</email>
-            <uri>https://github.com/qjl1104</uri>
-        </author>
-        <published>2026-03-29T07:51:40.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup]]></title>
-        <id>https://github.com/kleinicke/fastforks</id>
-        <link href="https://github.com/kleinicke/fastforks"/>
-        <updated>2026-12-11T13:30:05.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4" width="64" height="64" alt=""/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>]]></content>
-        <author>
-            <name>kleinicke</name>
-            <email>kleinicke@noreply.github.com</email>
-            <uri>https://github.com/kleinicke</uri>
-        </author>
-        <published>2026-11-03T17:21:42.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XT-Zang/PBCL: Official implementation of Pairwise Bottleneck Connectivity Loss (PBCL) for Structurally Separable Raft-Aquaculture Mapping — standalone PyTorch loss, 11-loss same-carrier benchmarks, 8-architecture factorials, splits, and verified results.]]></title>
-        <id>https://github.com/XT-Zang/PBCL</id>
-        <link href="https://github.com/XT-Zang/PBCL"/>
-        <updated>2026-12-01T10:29:41.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/94043316?v=4" width="64" height="64" alt=""/><br/><div>Official implementation of Pairwise Bottleneck Connectivity Loss (PBCL) for Structurally Separable Raft-Aquaculture Mapping — standalone PyTorch loss, 11-loss same-carrier benchmarks, 8-architecture factorials, splits, and verified results.</div>]]></content>
-        <author>
-            <name>XT-Zang</name>
-            <email>XT-Zang@noreply.github.com</email>
-            <uri>https://github.com/XT-Zang</uri>
-        </author>
-        <published>2026-09-04T08:45:19.000Z</published>
     </entry>
 </feed>
