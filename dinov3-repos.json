@@ -6,25 +6,14 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/16224416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding</div>",
-            "url": "https://github.com/smriaz/featjscc-uav",
-            "title": "smriaz/featjscc-uav: Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding",
-            "date_modified": "2026-12-12T12:36:33.000Z",
-            "date_published": "2026-12-12T12:19:32.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/56826099?u=624f6a46a72c93543e37b536855a2293215b554b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Few-shot visual anomaly detection on MVTec AD: reproducing AnomalyDINO (DINOv2 + FAISS) and extending to DINOv3, WinCLIP+, and SAM.</div>",
+            "url": "https://github.com/Farfire/anomalydino",
+            "title": "Farfire/anomalydino: Few-shot visual anomaly detection on MVTec AD: reproducing AnomalyDINO (DINOv2 + FAISS) and extending to DINOv3, WinCLIP+, and SAM.",
+            "date_modified": "2026-12-13T11:52:55.000Z",
+            "date_published": "2026-11-28T21:31:52.000Z",
             "author": {
-                "name": "smriaz",
-                "url": "https://github.com/smriaz"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/458752?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! </div>",
-            "url": "https://github.com/hotosm/fbm",
-            "title": "hotosm/fbm: fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! ",
-            "date_modified": "2026-12-12T11:29:21.000Z",
-            "date_published": "2026-12-12T11:29:18.000Z",
-            "author": {
-                "name": "hotosm",
-                "url": "https://github.com/hotosm"
+                "name": "Farfire",
+                "url": "https://github.com/Farfire"
             }
         },
         {
@@ -50,14 +39,157 @@
             }
         },
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/177401636?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Click any object in a video and track it, with no training, no detector and no class list. Uses frozen DINOv3 ViT features with object-level template matching, an anchored keyframe memory that prevents drift, and automatic re-detection after occlusion.</div>",
+            "url": "https://github.com/prem151105/OneClickTrack",
+            "title": "prem151105/OneClickTrack: Click any object in a video and track it, with no training, no detector and no class list. Uses frozen DINOv3 ViT features with object-level template matching, an anchored keyframe memory that prevents drift, and automatic re-detection after occlusion.",
+            "date_modified": "2026-12-13T10:09:35.000Z",
+            "date_published": "2026-12-05T12:59:59.000Z",
+            "author": {
+                "name": "prem151105",
+                "url": "https://github.com/prem151105"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/189723928?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations </div>",
+            "url": "https://github.com/siinwook/Amplified-Gram-Anchoring",
+            "title": "siinwook/Amplified-Gram-Anchoring: Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations ",
+            "date_modified": "2026-11-23T10:35:10.000Z",
+            "date_published": "2026-11-22T08:05:17.000Z",
+            "author": {
+                "name": "siinwook",
+                "url": "https://github.com/siinwook"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/229033303?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API &amp; MCP server</div>",
+            "url": "https://github.com/ethancorn21/foundry3d",
+            "title": "ethancorn21/foundry3d: Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API & MCP server",
+            "date_modified": "2026-12-13T05:08:21.000Z",
+            "date_published": "2026-12-13T05:08:12.000Z",
+            "author": {
+                "name": "ethancorn21",
+                "url": "https://github.com/ethancorn21"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/93283437?u=060c763636919101795994de4cb30e1e5bda48df&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Classified cloud types from 180 degree fisheye sky photos which helps forecast solar power. Trained on 1,381 labelled images across seven classes our blend of EfficientNetV2-M and DINOv3 reaches 0.942 macro F1 and 95% accuracy on held-out images with explanability focus maps showing where the models look</div>",
+            "url": "https://github.com/Hrishikesh332/Cloud-Classification-Model-Training",
+            "title": "Hrishikesh332/Cloud-Classification-Model-Training: Classified cloud types from 180 degree fisheye sky photos which helps forecast solar power. Trained on 1,381 labelled images across seven classes our blend of EfficientNetV2-M and DINOv3 reaches 0.942 macro F1 and 95% accuracy on held-out images with explanability focus maps showing where the models look",
+            "date_modified": "2026-12-12T23:53:15.000Z",
+            "date_published": "2026-12-12T17:14:48.000Z",
+            "author": {
+                "name": "Hrishikesh332",
+                "url": "https://github.com/Hrishikesh332"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2581?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Searchable food and travel memory from your own photos and location history, with local open Meta models (Muse Glimmer, DINOv3). Meta Global AI Developer Hackathon 2026.</div>",
+            "url": "https://github.com/lhl/crumbs",
+            "title": "lhl/crumbs: Searchable food and travel memory from your own photos and location history, with local open Meta models (Muse Glimmer, DINOv3). Meta Global AI Developer Hackathon 2026.",
+            "date_modified": "2026-12-04T00:35:03.000Z",
+            "date_published": "2026-11-04T20:42:42.000Z",
+            "author": {
+                "name": "lhl",
+                "url": "https://github.com/lhl"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/99110904?u=47da51f04abb8e4caf3f76d6f91c8292f054ef9c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
             "url": "https://github.com/Tuananhdeptrai16/landslide-dinov3-btl",
             "title": "Tuananhdeptrai16/landslide-dinov3-btl",
-            "date_modified": "2026-12-12T04:39:04.000Z",
+            "date_modified": "2026-12-12T17:42:22.000Z",
             "date_published": "2026-12-12T04:32:58.000Z",
             "author": {
                 "name": "Tuananhdeptrai16",
                 "url": "https://github.com/Tuananhdeptrai16"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/307703791?u=eeb4abbc6d22c8268f1848150c1d858a586b348f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.</div>",
+            "url": "https://github.com/ishruq1317/Ultrasound_Lesion_Classification",
+            "title": "ishruq1317/Ultrasound_Lesion_Classification: Benign vs malignant breast ultrasound lesion classification. A U-Net finds the lesion; DINOv3 ViT-L/16, ConvNeXt-T and DenseNet-121 score the crop, ConvNeXt-T the whole scan, and a logistic-regression stacker adds lesion geometry. AUROC 0.910 on a sealed 2,301-image external test. DIU FYDP 2026. Research only, not for clinical use.",
+            "date_modified": "2026-12-05T14:34:21.000Z",
+            "date_published": "2026-11-30T19:42:03.000Z",
+            "author": {
+                "name": "ishruq1317",
+                "url": "https://github.com/ishruq1317"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/62241733?u=4c121464a7c01d63ab46b93b839be2bbbfd15fe5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/Sompote/DinoV3-DETR",
+            "title": "Sompote/DinoV3-DETR",
+            "date_modified": "2026-10-21T17:19:53.000Z",
+            "date_published": "2026-10-13T13:05:40.000Z",
+            "author": {
+                "name": "Sompote",
+                "url": "https://github.com/Sompote"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2223231?u=e6937f87fabf1c66761685ed5b77c65e06bed421&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.</div>",
+            "url": "https://github.com/xocialize/mlx-trellis2-swift",
+            "title": "xocialize/mlx-trellis2-swift: Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.",
+            "date_modified": "2026-11-09T17:49:55.000Z",
+            "date_published": "2026-07-14T18:36:41.000Z",
+            "author": {
+                "name": "xocialize",
+                "url": "https://github.com/xocialize"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/25872060?u=dfbd2539626cbf40142d7ff1be7eb997e1f6d93e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.</div>",
+            "url": "https://github.com/riyadhHDA/pixplot-v2",
+            "title": "riyadhHDA/pixplot-v2: Visual exploration of large art corpora for art history — DINOv3, SigLIP 2, e-means, UMAP, FAISS, MCP. Maps 80,716 WikiArt works on one PC. By Riyadh HADJBA, art history student, University of Strasbourg.",
+            "date_modified": "2026-12-08T11:30:59.000Z",
+            "date_published": "2026-11-15T19:48:41.000Z",
+            "author": {
+                "name": "riyadhHDA",
+                "url": "https://github.com/riyadhHDA"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
+            "url": "https://github.com/Pbatch/ChessCam",
+            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
+            "date_modified": "2026-12-11T04:58:02.000Z",
+            "date_published": "2023-06-28T23:07:09.000Z",
+            "author": {
+                "name": "Pbatch",
+                "url": "https://github.com/Pbatch"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/50146475?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.</div>",
+            "url": "https://github.com/lightly-ai/lightly-train",
+            "title": "lightly-ai/lightly-train: All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.",
+            "date_modified": "2026-12-11T14:18:49.000Z",
+            "date_published": "2025-04-10T08:23:51.000Z",
+            "author": {
+                "name": "lightly-ai",
+                "url": "https://github.com/lightly-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/16224416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding</div>",
+            "url": "https://github.com/smriaz/featjscc-uav",
+            "title": "smriaz/featjscc-uav: Feature-domain joint source-channel coding of DINOv3 patch tokens for UAV scene understanding",
+            "date_modified": "2026-12-12T12:36:33.000Z",
+            "date_published": "2026-12-12T12:19:32.000Z",
+            "author": {
+                "name": "smriaz",
+                "url": "https://github.com/smriaz"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/458752?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! </div>",
+            "url": "https://github.com/hotosm/fbm",
+            "title": "hotosm/fbm: fAIr Building Model : Dinov3 Convnext Building Model trained on HOT Dataset ! ",
+            "date_modified": "2026-12-12T11:29:21.000Z",
+            "date_published": "2026-12-12T11:29:18.000Z",
+            "author": {
+                "name": "hotosm",
+                "url": "https://github.com/hotosm"
             }
         },
         {
@@ -91,138 +223,6 @@
             "author": {
                 "name": "himasriyaengu",
                 "url": "https://github.com/himasriyaengu"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/169764605?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.</div>",
-            "url": "https://github.com/vedantichavan/fruit-crowd-detection",
-            "title": "vedantichavan/fruit-crowd-detection: Crowd detection and counting across different fruit categories using YOLO, CSRNet and DINOv3.",
-            "date_modified": "2026-12-11T21:50:42.000Z",
-            "date_published": "2026-11-26T23:58:55.000Z",
-            "author": {
-                "name": "vedantichavan",
-                "url": "https://github.com/vedantichavan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/19557763?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.</div>",
-            "url": "https://github.com/isuchy/uav-geolocalization-spatial-structure",
-            "title": "isuchy/uav-geolocalization-spatial-structure: Retrieval pipeline, tile catalogues and flight ground truth for a controlled evaluation of descriptor pooling and geographic index partitioning in UAV visual geolocalization with a frozen DINOv3 backbone.",
-            "date_modified": "2026-10-01T01:17:16.000Z",
-            "date_published": "2026-09-28T12:12:13.000Z",
-            "author": {
-                "name": "isuchy",
-                "url": "https://github.com/isuchy"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/120693567?u=ef4fd76d1d18cf62cfe09263ecf1e285ff4b6beb&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) &amp; local copilot</div>",
-            "url": "https://github.com/mikkel32/Strata",
-            "title": "mikkel32/Strata: Pure-Rust GPU/CPU super-compiler (PTX sm_75..sm_120a / Metal 4 / SPIR-V / CPU), strata invent v2, post-Transformer Strata-3 Living Brain (Latent Thought, DiffEdit, Dream RLVR, JEPA L-MCTS) & local copilot",
-            "date_modified": "2026-12-11T17:27:06.000Z",
-            "date_published": "2026-12-06T02:22:50.000Z",
-            "author": {
-                "name": "mikkel32",
-                "url": "https://github.com/mikkel32"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/89032007?u=552dc7d34460d9b2167763c1836e0521186fb762&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/Prdeblog/DINOv3-Dry-Matter",
-            "title": "Prdeblog/DINOv3-Dry-Matter",
-            "date_modified": "2026-12-11T14:13:31.000Z",
-            "date_published": "2026-12-11T14:11:16.000Z",
-            "author": {
-                "name": "Prdeblog",
-                "url": "https://github.com/Prdeblog"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/76399389?u=79063834f48942ec42a0ada208252d024fe816a6&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.</div>",
-            "url": "https://github.com/S-SAMRINA/Find_the_viewpoint",
-            "title": "S-SAMRINA/Find_the_viewpoint: Active-perception next-best-view planning for an eye-in-hand UR5e: from one reference image, find and move to the matching camera viewpoint. DINOv3+SIFT, CLIP, ORB+RANSAC and ZNCC search in PyBullet with reachability checks and CuRobo motion planning, plus ROS 2 deployment on the real robot.",
-            "date_modified": "2026-11-02T14:32:03.000Z",
-            "date_published": "2026-11-01T18:56:47.000Z",
-            "author": {
-                "name": "S-SAMRINA",
-                "url": "https://github.com/S-SAMRINA"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: Training-Free Foveated Four-Window Retrieval for Few-Shot Industrial Anomaly Detection</div>",
-            "url": "https://github.com/kaigeliang/LoupeAD",
-            "title": "kaigeliang/LoupeAD: LoupeAD: Training-Free Foveated Four-Window Retrieval for Few-Shot Industrial Anomaly Detection",
-            "date_modified": "2026-12-10T05:55:34.000Z",
-            "date_published": "2026-12-10T05:55:08.000Z",
-            "author": {
-                "name": "kaigeliang",
-                "url": "https://github.com/kaigeliang"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/155075300?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/ErtekBora/dinov3-sat-vs-web-bil458",
-            "title": "ErtekBora/dinov3-sat-vs-web-bil458",
-            "date_modified": "2026-12-05T12:55:13.000Z",
-            "date_published": "2026-12-05T11:18:21.000Z",
-            "author": {
-                "name": "ErtekBora",
-                "url": "https://github.com/ErtekBora"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115783156?u=fc9a93ecb024efaaef15bc6f8b33a367f302366e&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor</div>",
-            "url": "https://github.com/IoT-gamer/flutter_dinov3_arcore_demo",
-            "title": "IoT-gamer/flutter_dinov3_arcore_demo: Flutter app that automates ARCore hit-test on object using single reference image and DINOv3 feature extractor",
-            "date_modified": "2026-11-28T11:52:55.000Z",
-            "date_published": "2025-10-03T03:17:56.000Z",
-            "author": {
-                "name": "IoT-gamer",
-                "url": "https://github.com/IoT-gamer"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/121240366?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2</div>",
-            "url": "https://github.com/sahmedAdnan/biocluster",
-            "title": "sahmedAdnan/biocluster: A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2",
-            "date_modified": "2026-11-09T22:19:58.000Z",
-            "date_published": "2026-10-04T00:03:29.000Z",
-            "author": {
-                "name": "sahmedAdnan",
-                "url": "https://github.com/sahmedAdnan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/3102538?u=87ac15760bbc6db8a8fb03f55ebcd028a044bae5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Converting pretrained DINOv3 into a causal vision foundation model using the COCO 2017 dataset.</div>",
-            "url": "https://github.com/qinhy/csd-coco",
-            "title": "qinhy/csd-coco: Converting pretrained DINOv3 into a causal vision foundation model using the COCO 2017 dataset.",
-            "date_modified": "2026-12-10T02:35:11.000Z",
-            "date_published": "2026-12-10T02:35:02.000Z",
-            "author": {
-                "name": "qinhy",
-                "url": "https://github.com/qinhy"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/17938877?u=a228f917a6577617b8ffb3994192ec7acfb964af&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/TylerRust-1/SALT-DINOv3",
-            "title": "TylerRust-1/SALT-DINOv3",
-            "date_modified": "2026-10-31T22:03:27.000Z",
-            "date_published": "2026-10-22T06:01:34.000Z",
-            "author": {
-                "name": "TylerRust-1",
-                "url": "https://github.com/TylerRust-1"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/81073022?u=6d368459d75823a4a270357b24ae9acba5517960&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3 ConvNeXt-B with LADA, ADSF, and CSGA for dermoscopic skin lesion classification on HAM10000 (99.36% accuracy, 99.01% macro F1)</div>",
-            "url": "https://github.com/Mohammad-Aman-Ullah-Khan/dinov3-skin-lesion",
-            "title": "Mohammad-Aman-Ullah-Khan/dinov3-skin-lesion: DINOv3 ConvNeXt-B with LADA, ADSF, and CSGA for dermoscopic skin lesion classification on HAM10000 (99.36% accuracy, 99.01% macro F1)",
-            "date_modified": "2026-10-11T10:00:05.000Z",
-            "date_published": "2026-10-09T02:17:13.000Z",
-            "author": {
-                "name": "Mohammad-Aman-Ullah-Khan",
-                "url": "https://github.com/Mohammad-Aman-Ullah-Khan"
             }
         }
     ]
