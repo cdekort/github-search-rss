@@ -6,6 +6,138 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115141068?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations</div>",
+            "url": "https://github.com/tianyi-ted/LiLa-WAM-YF10-Baseline",
+            "title": "tianyi-ted/LiLa-WAM-YF10-Baseline: Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations",
+            "date_modified": "2026-11-16T14:03:19.000Z",
+            "date_published": "2026-09-23T06:25:05.000Z",
+            "author": {
+                "name": "tianyi-ted",
+                "url": "https://github.com/tianyi-ted"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/149305261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3-based intelligent video anomaly detection framework using BiLSTM, temporal attention, and hierarchical classification for surveillance video analysis, with Grad-CAM explainability.</div>",
+            "url": "https://github.com/AMANPILANIA0302/Anamoly-detection-system",
+            "title": "AMANPILANIA0302/Anamoly-detection-system: DINOv3-based intelligent video anomaly detection framework using BiLSTM, temporal attention, and hierarchical classification for surveillance video analysis, with Grad-CAM explainability.",
+            "date_modified": "2026-12-16T08:02:05.000Z",
+            "date_published": "2026-12-16T07:55:29.000Z",
+            "author": {
+                "name": "AMANPILANIA0302",
+                "url": "https://github.com/AMANPILANIA0302"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/227306693?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI</div>",
+            "url": "https://github.com/Janci-Kundana/brainscan",
+            "title": "Janci-Kundana/brainscan: BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI",
+            "date_modified": "2026-12-14T10:41:09.000Z",
+            "date_published": "2026-12-14T09:09:27.000Z",
+            "author": {
+                "name": "Janci-Kundana",
+                "url": "https://github.com/Janci-Kundana"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/200500711?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention</div>",
+            "url": "https://github.com/nischay1277/wildlife-madhav",
+            "title": "nischay1277/wildlife-madhav: Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention",
+            "date_modified": "2026-12-16T06:13:17.000Z",
+            "date_published": "2026-12-16T06:11:17.000Z",
+            "author": {
+                "name": "nischay1277",
+                "url": "https://github.com/nischay1277"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/194391759?u=32c3b4eab3bb27c42b741a7f45a1ec4e9d963288&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Finalist solution for UGM Data Analytics Competition, featuring a reproducible anti-spoofing pipeline with DINOv3, FSFM, TTA, and probability-gated ensemble refinement.</div>",
+            "url": "https://github.com/ElFariss/ugm-dac-2026-anti-spoofing",
+            "title": "ElFariss/ugm-dac-2026-anti-spoofing: Finalist solution for UGM Data Analytics Competition, featuring a reproducible anti-spoofing pipeline with DINOv3, FSFM, TTA, and probability-gated ensemble refinement.",
+            "date_modified": "2026-05-24T06:06:48.000Z",
+            "date_published": "2026-05-22T14:36:22.000Z",
+            "author": {
+                "name": "ElFariss",
+                "url": "https://github.com/ElFariss"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/194391759?u=32c3b4eab3bb27c42b741a7f45a1ec4e9d963288&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>1st Place Data Mining Competition at DATASCAPE 2026 for package condition classification with adaptive preprocessing and LoRA-adapted dual-backbone DINOv3 feature fusion</div>",
+            "url": "https://github.com/ElFariss/datascape-2026",
+            "title": "ElFariss/datascape-2026: 1st Place Data Mining Competition at DATASCAPE 2026 for package condition classification with adaptive preprocessing and LoRA-adapted dual-backbone DINOv3 feature fusion",
+            "date_modified": "2026-11-11T04:59:27.000Z",
+            "date_published": "2026-11-11T03:34:21.000Z",
+            "author": {
+                "name": "ElFariss",
+                "url": "https://github.com/ElFariss"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/226294666?u=e379a24cfca4b915495f42af29bc4763e279a766&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Physics-aware, degradation-robust coral bleaching assessment (5-level grades) from single underwater images, built on a frozen DINOv3 reef backbone and targeting Jetson Orin NX for AUVs.</div>",
+            "url": "https://github.com/lakshitasenthilkumar20/BEACON",
+            "title": "lakshitasenthilkumar20/BEACON: Physics-aware, degradation-robust coral bleaching assessment (5-level grades) from single underwater images, built on a frozen DINOv3 reef backbone and targeting Jetson Orin NX for AUVs.",
+            "date_modified": "2026-12-16T05:14:44.000Z",
+            "date_published": "2026-12-16T05:14:42.000Z",
+            "author": {
+                "name": "lakshitasenthilkumar20",
+                "url": "https://github.com/lakshitasenthilkumar20"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=81b0eb592c64888edfa203183164426dd9454aad&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
+            "url": "https://github.com/wlejon/brovisionml",
+            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
+            "date_modified": "2026-12-06T00:07:27.000Z",
+            "date_published": "2026-05-31T17:50:51.000Z",
+            "author": {
+                "name": "wlejon",
+                "url": "https://github.com/wlejon"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
+            "url": "https://github.com/kleinicke/fastforks",
+            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+            "date_modified": "2026-12-16T02:10:27.000Z",
+            "date_published": "2026-11-03T17:21:42.000Z",
+            "author": {
+                "name": "kleinicke",
+                "url": "https://github.com/kleinicke"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/6444018?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A python ggml implementation of dinov2 and dinov3</div>",
+            "url": "https://github.com/ZisIsNotZis/dinov23.cpp.py",
+            "title": "ZisIsNotZis/dinov23.cpp.py: A python ggml implementation of dinov2 and dinov3",
+            "date_modified": "2026-12-16T02:42:39.000Z",
+            "date_published": "2025-11-25T08:46:09.000Z",
+            "author": {
+                "name": "ZisIsNotZis",
+                "url": "https://github.com/ZisIsNotZis"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/6444018?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Click a few pixels to segment a whole batch: interactive segmentation on frozen DINOv3 features for industrial machine vision.</div>",
+            "url": "https://github.com/ZisIsNotZis/dinoseg",
+            "title": "ZisIsNotZis/dinoseg: Click a few pixels to segment a whole batch: interactive segmentation on frozen DINOv3 features for industrial machine vision.",
+            "date_modified": "2026-10-27T13:15:22.000Z",
+            "date_published": "2026-09-30T07:21:06.000Z",
+            "author": {
+                "name": "ZisIsNotZis",
+                "url": "https://github.com/ZisIsNotZis"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/102239275?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Recurrent Transformer for satellite road segmentation using frozen DINOv3 features and PyTorch.</div>",
+            "url": "https://github.com/raheelx15/recurrent-transformer-road-segmentation",
+            "title": "raheelx15/recurrent-transformer-road-segmentation: Recurrent Transformer for satellite road segmentation using frozen DINOv3 features and PyTorch.",
+            "date_modified": "2026-12-15T21:54:48.000Z",
+            "date_published": "2026-12-15T21:51:46.000Z",
+            "author": {
+                "name": "raheelx15",
+                "url": "https://github.com/raheelx15"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/293440238?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A fine-tuned DINOv3 that matches engravings of ancient statues to photographs of the same marble. Built with DINOv3.</div>",
             "url": "https://github.com/metamorphoses-collection/cavalieri-tracker",
             "title": "metamorphoses-collection/cavalieri-tracker: A fine-tuned DINOv3 that matches engravings of ancient statues to photographs of the same marble. Built with DINOv3.",
@@ -31,7 +163,7 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/69923150?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
             "url": "https://github.com/BressersJesse/What-Does-the-Optical-Partner-Contribute-Adapting-a-Frozen-DINOv3",
             "title": "BressersJesse/What-Does-the-Optical-Partner-Contribute-Adapting-a-Frozen-DINOv3",
-            "date_modified": "2026-12-15T16:01:59.000Z",
+            "date_modified": "2026-12-16T02:42:46.000Z",
             "date_published": "2026-12-15T15:42:14.000Z",
             "author": {
                 "name": "BressersJesse",
@@ -42,7 +174,7 @@
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/127398232?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
             "url": "https://github.com/87irfan/cbir-chest-xray-dinov2-dinov3",
             "title": "87irfan/cbir-chest-xray-dinov2-dinov3",
-            "date_modified": "2026-12-15T14:52:19.000Z",
+            "date_modified": "2026-12-16T02:42:47.000Z",
             "date_published": "2026-12-15T14:46:04.000Z",
             "author": {
                 "name": "87irfan",
@@ -91,138 +223,6 @@
             "author": {
                 "name": "cyy-nb",
                 "url": "https://github.com/cyy-nb"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/1155083?u=73418e2606b6a2e5d647ebae87be72b3efbfa9a7&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Looped DINOv3 matting in Rust on Burn — frozen ViT backbone, parameter-shared looped cross-attention decoder, ONNX Runtime inference</div>",
-            "url": "https://github.com/jkin8010/visihue-mini",
-            "title": "jkin8010/visihue-mini: Looped DINOv3 matting in Rust on Burn — frozen ViT backbone, parameter-shared looped cross-attention decoder, ONNX Runtime inference",
-            "date_modified": "2026-12-15T10:07:31.000Z",
-            "date_published": "2026-12-15T10:00:07.000Z",
-            "author": {
-                "name": "jkin8010",
-                "url": "https://github.com/jkin8010"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/227306693?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI</div>",
-            "url": "https://github.com/Janci-Kundana/brainscan",
-            "title": "Janci-Kundana/brainscan: BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI",
-            "date_modified": "2026-12-14T10:41:09.000Z",
-            "date_published": "2026-12-14T09:09:27.000Z",
-            "author": {
-                "name": "Janci-Kundana",
-                "url": "https://github.com/Janci-Kundana"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/129951892?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.</div>",
-            "url": "https://github.com/MikyLanfra/ffdamage",
-            "title": "MikyLanfra/ffdamage: Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.",
-            "date_modified": "2026-12-05T13:26:22.000Z",
-            "date_published": "2026-11-27T14:20:37.000Z",
-            "author": {
-                "name": "MikyLanfra",
-                "url": "https://github.com/MikyLanfra"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-15T11:31:46.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/68187145?u=8afcf0ef55fa216ee511dbc97403dbb206955350&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”</div>",
-            "url": "https://github.com/wzhlearning/DuoDINO-SC",
-            "title": "wzhlearning/DuoDINO-SC: Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”",
-            "date_modified": "2026-12-15T10:46:51.000Z",
-            "date_published": "2026-12-02T02:30:42.000Z",
-            "author": {
-                "name": "wzhlearning",
-                "url": "https://github.com/wzhlearning"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/189723928?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations </div>",
-            "url": "https://github.com/siinwook/Amplified-Gram-Anchoring",
-            "title": "siinwook/Amplified-Gram-Anchoring: Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations ",
-            "date_modified": "2026-11-23T10:35:10.000Z",
-            "date_published": "2026-11-22T08:05:17.000Z",
-            "author": {
-                "name": "siinwook",
-                "url": "https://github.com/siinwook"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/35188201?u=84eaad9ee43b9a39bdcc62f54910eeff842ce134&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3-based semantic segmentation: a frozen DINOv3 backbone extracts features, six conventional decoders produce full-resolution logits, plus PyTorch Lightning training wrappers and data utilities. </div>",
-            "url": "https://github.com/realleewq/dinobench",
-            "title": "realleewq/dinobench: DINOv3-based semantic segmentation: a frozen DINOv3 backbone extracts features, six conventional decoders produce full-resolution logits, plus PyTorch Lightning training wrappers and data utilities. ",
-            "date_modified": "2026-12-15T09:35:41.000Z",
-            "date_published": "2026-12-15T09:14:15.000Z",
-            "author": {
-                "name": "realleewq",
-                "url": "https://github.com/realleewq"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/177401636?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Click any object in a video and track it, with no training, no detector and no class list. Uses frozen DINOv3 ViT features with object-level template matching, an anchored keyframe memory that prevents drift, and automatic re-detection after occlusion.</div>",
-            "url": "https://github.com/prem151105/OneClickTrack",
-            "title": "prem151105/OneClickTrack: Click any object in a video and track it, with no training, no detector and no class list. Uses frozen DINOv3 ViT features with object-level template matching, an anchored keyframe memory that prevents drift, and automatic re-detection after occlusion.",
-            "date_modified": "2026-12-13T10:09:35.000Z",
-            "date_published": "2026-12-05T12:59:59.000Z",
-            "author": {
-                "name": "prem151105",
-                "url": "https://github.com/prem151105"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/207846407?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Finding People Under Dense Vegetation with DINOv3</div>",
-            "url": "https://github.com/canberkandemir/forest-drones",
-            "title": "canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3",
-            "date_modified": "2026-12-09T09:14:05.000Z",
-            "date_published": "2026-10-22T11:07:28.000Z",
-            "author": {
-                "name": "canberkandemir",
-                "url": "https://github.com/canberkandemir"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/253548817?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Aerial-to-satellite visual geolocation: Dual-Scale DINOv3 retrieval + proof-mark fine-tuned RoMa matcher, 199-frame interactive benchmark explorer, and standalone demo</div>",
-            "url": "https://github.com/kimmi0815/drone-sat-localization",
-            "title": "kimmi0815/drone-sat-localization: Aerial-to-satellite visual geolocation: Dual-Scale DINOv3 retrieval + proof-mark fine-tuned RoMa matcher, 199-frame interactive benchmark explorer, and standalone demo",
-            "date_modified": "2026-12-15T11:17:52.000Z",
-            "date_published": "2026-12-15T07:07:37.000Z",
-            "author": {
-                "name": "kimmi0815",
-                "url": "https://github.com/kimmi0815"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/111170043?u=f099061030e2cf704a74662f8f2929f1541fb51f&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Web app for annotating and classifying underwater imagery, with DINOv3 AI suggestions and human-in-the-loop review. DECO3801 @ UQ.</div>",
-            "url": "https://github.com/ivan-chongmx/AquaSight",
-            "title": "ivan-chongmx/AquaSight: Web app for annotating and classifying underwater imagery, with DINOv3 AI suggestions and human-in-the-loop review. DECO3801 @ UQ.",
-            "date_modified": "2026-12-04T04:39:18.000Z",
-            "date_published": "2026-04-01T13:12:26.000Z",
-            "author": {
-                "name": "ivan-chongmx",
-                "url": "https://github.com/ivan-chongmx"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9896958?u=d73d9aa78745ea4f8095cfe10983022ecc397cb2&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3 experiments with a Colab GPU runtime via SSH tunnel</div>",
-            "url": "https://github.com/nutboltu/chinee-apple-cv-benchmark",
-            "title": "nutboltu/chinee-apple-cv-benchmark: DINOv3 experiments with a Colab GPU runtime via SSH tunnel",
-            "date_modified": "2026-10-14T14:36:43.000Z",
-            "date_published": "2026-06-14T02:10:11.000Z",
-            "author": {
-                "name": "nutboltu",
-                "url": "https://github.com/nutboltu"
             }
         }
     ]
