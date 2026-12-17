@@ -6,14 +6,69 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115141068?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations</div>",
-            "url": "https://github.com/tianyi-ted/LiLa-WAM-YF10-Baseline",
-            "title": "tianyi-ted/LiLa-WAM-YF10-Baseline: Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations",
-            "date_modified": "2026-11-16T14:03:19.000Z",
-            "date_published": "2026-09-23T06:25:05.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/54904549?u=0871bda54588981ff31f82c60cfc11cfac1c8e8b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Fine-tuning DINOv3 (EoMT) to find poles, signs and traffic lights in street imagery: honest evaluation on BDD100K + Mapillary, label audit, mapping with VGGT + OpenStreetMap, AWS deployment, drift monitoring</div>",
+            "url": "https://github.com/mikedidem/road-features-dinov3",
+            "title": "mikedidem/road-features-dinov3: Fine-tuning DINOv3 (EoMT) to find poles, signs and traffic lights in street imagery: honest evaluation on BDD100K + Mapillary, label audit, mapping with VGGT + OpenStreetMap, AWS deployment, drift monitoring",
+            "date_modified": "2026-12-17T04:53:00.000Z",
+            "date_published": "2026-12-17T04:07:36.000Z",
             "author": {
-                "name": "tianyi-ted",
-                "url": "https://github.com/tianyi-ted"
+                "name": "mikedidem",
+                "url": "https://github.com/mikedidem"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=81b0eb592c64888edfa203183164426dd9454aad&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
+            "url": "https://github.com/wlejon/brovisionml",
+            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
+            "date_modified": "2026-12-06T00:07:27.000Z",
+            "date_published": "2026-05-31T17:50:51.000Z",
+            "author": {
+                "name": "wlejon",
+                "url": "https://github.com/wlejon"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/335259051?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Phase 2 item `DINOv3` - S-verification (works + converges on simple data) on FashionLetters36</div>",
+            "url": "https://github.com/Statera-Workshop/VFM_Encoder_DINOv3",
+            "title": "Statera-Workshop/VFM_Encoder_DINOv3: Phase 2 item `DINOv3` - S-verification (works + converges on simple data) on FashionLetters36",
+            "date_modified": "2026-12-16T22:18:20.000Z",
+            "date_published": "2026-12-16T22:18:10.000Z",
+            "author": {
+                "name": "Statera-Workshop",
+                "url": "https://github.com/Statera-Workshop"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2223231?u=e6937f87fabf1c66761685ed5b77c65e06bed421&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.</div>",
+            "url": "https://github.com/xocialize/mlx-trellis2-swift",
+            "title": "xocialize/mlx-trellis2-swift: Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.",
+            "date_modified": "2026-11-09T17:49:55.000Z",
+            "date_published": "2026-07-14T18:36:41.000Z",
+            "author": {
+                "name": "xocialize",
+                "url": "https://github.com/xocialize"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
+            "url": "https://github.com/kleinicke/fastforks",
+            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+            "date_modified": "2026-12-16T18:03:15.000Z",
+            "date_published": "2026-11-03T17:21:42.000Z",
+            "author": {
+                "name": "kleinicke",
+                "url": "https://github.com/kleinicke"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/244434060?u=5811d848ebef7ec99e61729176f450134ab0ae92&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>UAV semantic segmentation (Kaggle, 16 classes, unseen fog/dust): DINOv3 ViT-L + ConvNeXt ensemble, 5th on the final leaderboard</div>",
+            "url": "https://github.com/ivylingchiang/uav-semantic-segmentation",
+            "title": "ivylingchiang/uav-semantic-segmentation: UAV semantic segmentation (Kaggle, 16 classes, unseen fog/dust): DINOv3 ViT-L + ConvNeXt ensemble, 5th on the final leaderboard",
+            "date_modified": "2026-12-16T17:39:28.000Z",
+            "date_published": "2026-10-23T12:38:35.000Z",
+            "author": {
+                "name": "ivylingchiang",
+                "url": "https://github.com/ivylingchiang"
             }
         },
         {
@@ -28,25 +83,25 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/227306693?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI</div>",
-            "url": "https://github.com/Janci-Kundana/brainscan",
-            "title": "Janci-Kundana/brainscan: BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI",
-            "date_modified": "2026-12-14T10:41:09.000Z",
-            "date_published": "2026-12-14T09:09:27.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/236241415?u=02999d24e60de3303d0fb2325cf883413330caaf&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Machine-learning palaeography of the Voynich manuscript: do Lisa Fagin Davis's five scribes show in 7,096 handwritten letters k embedded with DINOv3?</div>",
+            "url": "https://github.com/LaineyLouiseWard/voynich-glyph-embeddings",
+            "title": "LaineyLouiseWard/voynich-glyph-embeddings: Machine-learning palaeography of the Voynich manuscript: do Lisa Fagin Davis's five scribes show in 7,096 handwritten letters k embedded with DINOv3?",
+            "date_modified": "2026-12-07T18:30:06.000Z",
+            "date_published": "2026-11-01T15:54:09.000Z",
             "author": {
-                "name": "Janci-Kundana",
-                "url": "https://github.com/Janci-Kundana"
+                "name": "LaineyLouiseWard",
+                "url": "https://github.com/LaineyLouiseWard"
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/200500711?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention</div>",
-            "url": "https://github.com/nischay1277/wildlife-madhav",
-            "title": "nischay1277/wildlife-madhav: Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention",
-            "date_modified": "2026-12-16T06:13:17.000Z",
-            "date_published": "2026-12-16T06:11:17.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/363337867?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/linyuanfan9-svg/DINOv3-IMDL",
+            "title": "linyuanfan9-svg/DINOv3-IMDL",
+            "date_modified": "2026-12-16T14:53:48.000Z",
+            "date_published": "2026-12-16T14:53:45.000Z",
             "author": {
-                "name": "nischay1277",
-                "url": "https://github.com/nischay1277"
+                "name": "linyuanfan9-svg",
+                "url": "https://github.com/linyuanfan9-svg"
             }
         },
         {
@@ -72,6 +127,39 @@
             }
         },
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/115141068?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations</div>",
+            "url": "https://github.com/tianyi-ted/LiLa-WAM-YF10-Baseline",
+            "title": "tianyi-ted/LiLa-WAM-YF10-Baseline: Validated LiLa-WAM YF10 DINOv3-Base+h512 baseline and research configurations",
+            "date_modified": "2026-11-16T14:03:19.000Z",
+            "date_published": "2026-09-23T06:25:05.000Z",
+            "author": {
+                "name": "tianyi-ted",
+                "url": "https://github.com/tianyi-ted"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/227306693?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI</div>",
+            "url": "https://github.com/Janci-Kundana/brainscan",
+            "title": "Janci-Kundana/brainscan: BrainScan AI - Kaggle Brain Tumor MRI Classification (ConvNeXt V2-Tiny, MedViT V2, MobileNetV4-Conv-Medium, DINOv3 ConvNeXt-Tiny) with MedCAM XAI",
+            "date_modified": "2026-12-14T10:41:09.000Z",
+            "date_published": "2026-12-14T09:09:27.000Z",
+            "author": {
+                "name": "Janci-Kundana",
+                "url": "https://github.com/Janci-Kundana"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/200500711?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention</div>",
+            "url": "https://github.com/nischay1277/wildlife-madhav",
+            "title": "nischay1277/wildlife-madhav: Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention",
+            "date_modified": "2026-12-16T06:13:17.000Z",
+            "date_published": "2026-12-16T06:11:17.000Z",
+            "author": {
+                "name": "nischay1277",
+                "url": "https://github.com/nischay1277"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/226294666?u=e379a24cfca4b915495f42af29bc4763e279a766&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Physics-aware, degradation-robust coral bleaching assessment (5-level grades) from single underwater images, built on a frozen DINOv3 reef backbone and targeting Jetson Orin NX for AUVs.</div>",
             "url": "https://github.com/lakshitasenthilkumar20/BEACON",
             "title": "lakshitasenthilkumar20/BEACON: Physics-aware, degradation-robust coral bleaching assessment (5-level grades) from single underwater images, built on a frozen DINOv3 reef backbone and targeting Jetson Orin NX for AUVs.",
@@ -80,28 +168,6 @@
             "author": {
                 "name": "lakshitasenthilkumar20",
                 "url": "https://github.com/lakshitasenthilkumar20"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=81b0eb592c64888edfa203183164426dd9454aad&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
-            "url": "https://github.com/wlejon/brovisionml",
-            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
-            "date_modified": "2026-12-06T00:07:27.000Z",
-            "date_published": "2026-05-31T17:50:51.000Z",
-            "author": {
-                "name": "wlejon",
-                "url": "https://github.com/wlejon"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-16T02:10:27.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
             }
         },
         {
@@ -157,72 +223,6 @@
             "author": {
                 "name": "fahimrayhan",
                 "url": "https://github.com/fahimrayhan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/69923150?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/BressersJesse/What-Does-the-Optical-Partner-Contribute-Adapting-a-Frozen-DINOv3",
-            "title": "BressersJesse/What-Does-the-Optical-Partner-Contribute-Adapting-a-Frozen-DINOv3",
-            "date_modified": "2026-12-16T02:42:46.000Z",
-            "date_published": "2026-12-15T15:42:14.000Z",
-            "author": {
-                "name": "BressersJesse",
-                "url": "https://github.com/BressersJesse"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/127398232?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
-            "url": "https://github.com/87irfan/cbir-chest-xray-dinov2-dinov3",
-            "title": "87irfan/cbir-chest-xray-dinov2-dinov3",
-            "date_modified": "2026-12-16T02:42:47.000Z",
-            "date_published": "2026-12-15T14:46:04.000Z",
-            "author": {
-                "name": "87irfan",
-                "url": "https://github.com/87irfan"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/236241415?u=02999d24e60de3303d0fb2325cf883413330caaf&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Machine-learning palaeography of the Voynich manuscript: do Lisa Fagin Davis's five scribes show in 7,096 handwritten letters k embedded with DINOv3?</div>",
-            "url": "https://github.com/LaineyLouiseWard/voynich-glyph-embeddings",
-            "title": "LaineyLouiseWard/voynich-glyph-embeddings: Machine-learning palaeography of the Voynich manuscript: do Lisa Fagin Davis's five scribes show in 7,096 handwritten letters k embedded with DINOv3?",
-            "date_modified": "2026-12-07T18:30:06.000Z",
-            "date_published": "2026-11-01T15:54:09.000Z",
-            "author": {
-                "name": "LaineyLouiseWard",
-                "url": "https://github.com/LaineyLouiseWard"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/87624644?u=8c9b7685cec467b2ebad93d774f818abb40dac5c&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Uncertainty-guided fusion of U-Net–ResNet34 and DINOv3 for UAV coral-reef benthic segmentation.</div>",
-            "url": "https://github.com/namalhappy/coral-uq-fusion",
-            "title": "namalhappy/coral-uq-fusion: Uncertainty-guided fusion of U-Net–ResNet34 and DINOv3 for UAV coral-reef benthic segmentation.",
-            "date_modified": "2026-12-14T23:38:08.000Z",
-            "date_published": "2026-12-14T13:46:15.000Z",
-            "author": {
-                "name": "namalhappy",
-                "url": "https://github.com/namalhappy"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/100502303?u=e02bdc5db66adc447f0bf96535bd3952bfabf349&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment</div>",
-            "url": "https://github.com/Gargantua43/GEPA-IQA",
-            "title": "Gargantua43/GEPA-IQA: Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment",
-            "date_modified": "2026-12-15T12:46:21.000Z",
-            "date_published": "2026-12-15T12:31:48.000Z",
-            "author": {
-                "name": "Gargantua43",
-                "url": "https://github.com/Gargantua43"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/212869261?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Transmitter-fingerprint presence detection with frozen DINOv3 representations</div>",
-            "url": "https://github.com/cyy-nb/TxFingerprint_DINOv3",
-            "title": "cyy-nb/TxFingerprint_DINOv3: Transmitter-fingerprint presence detection with frozen DINOv3 representations",
-            "date_modified": "2026-12-05T14:52:15.000Z",
-            "date_published": "2026-12-04T11:36:47.000Z",
-            "author": {
-                "name": "cyy-nb",
-                "url": "https://github.com/cyy-nb"
             }
         }
     ]
