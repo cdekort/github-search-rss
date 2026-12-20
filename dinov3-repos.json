@@ -6,25 +6,14 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/189723928?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations </div>",
-            "url": "https://github.com/siinwook/Amplified-Gram-Anchoring",
-            "title": "siinwook/Amplified-Gram-Anchoring: Amplified Gram Anchoring: Selectively Strengthening Patch Relationships for Dense Visual Representations ",
-            "date_modified": "2026-11-23T10:35:10.000Z",
-            "date_published": "2026-11-22T08:05:17.000Z",
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/148311448?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Interactive pages: DINOv3 patch-token clustering against 4D-STEM diffraction content</div>",
+            "url": "https://github.com/PeymanAudioML/dino-feature-clustering",
+            "title": "PeymanAudioML/dino-feature-clustering: Interactive pages: DINOv3 patch-token clustering against 4D-STEM diffraction content",
+            "date_modified": "2026-12-20T03:10:09.000Z",
+            "date_published": "2026-12-20T03:09:55.000Z",
             "author": {
-                "name": "siinwook",
-                "url": "https://github.com/siinwook"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
-            "url": "https://github.com/kleinicke/fastforks",
-            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-18T22:31:05.000Z",
-            "date_published": "2026-11-03T17:21:42.000Z",
-            "author": {
-                "name": "kleinicke",
-                "url": "https://github.com/kleinicke"
+                "name": "PeymanAudioML",
+                "url": "https://github.com/PeymanAudioML"
             }
         },
         {
@@ -36,6 +25,94 @@
             "author": {
                 "name": "bst-sesamex",
                 "url": "https://github.com/bst-sesamex"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/213005092?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Research showcase for DINOv3-based facial image forgery detection, suspicious-region localization, and evidence fusion.</div>",
+            "url": "https://github.com/nikkiiiii03/Explainable-Facial-Image-Forgery-Detection-with-DINOv3",
+            "title": "nikkiiiii03/Explainable-Facial-Image-Forgery-Detection-with-DINOv3: Research showcase for DINOv3-based facial image forgery detection, suspicious-region localization, and evidence fusion.",
+            "date_modified": "2026-12-19T15:39:12.000Z",
+            "date_published": "2026-12-19T15:39:10.000Z",
+            "author": {
+                "name": "nikkiiiii03",
+                "url": "https://github.com/nikkiiiii03"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/116711783?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Training-free auditing of land-cover segmentation labels in high-resolution satellite imagery. VISTA ranks scenes and highlights regions for expert review.</div>",
+            "url": "https://github.com/cutiromero/VISTA",
+            "title": "cutiromero/VISTA: Training-free auditing of land-cover segmentation labels in high-resolution satellite imagery. VISTA ranks scenes and highlights regions for expert review.",
+            "date_modified": "2026-12-19T14:40:59.000Z",
+            "date_published": "2026-12-16T10:06:29.000Z",
+            "author": {
+                "name": "cutiromero",
+                "url": "https://github.com/cutiromero"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/131559301?u=ef32d8aa4f3a15aa01a9856be326316093254df6&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Training-free Virtual VLM Ensembles (CLIP + SigLIP + EVA02) for reliability-weighted Open-Set Recognition (CMC-rw+) on the Semantic Shift Benchmark.</div>",
+            "url": "https://github.com/Mohamed-Elmasry16/vlm-ensemble-osr",
+            "title": "Mohamed-Elmasry16/vlm-ensemble-osr: Training-free Virtual VLM Ensembles (CLIP + SigLIP + EVA02) for reliability-weighted Open-Set Recognition (CMC-rw+) on the Semantic Shift Benchmark.",
+            "date_modified": "2026-12-19T13:45:29.000Z",
+            "date_published": "2026-12-19T13:35:41.000Z",
+            "author": {
+                "name": "Mohamed-Elmasry16",
+                "url": "https://github.com/Mohamed-Elmasry16"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/189723928?u=a0f5fa1d77101a29951e956974c32a4fd11c14d0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Independent research on selective amplification of teacher patch similarities for dense visual representations, evaluated through DINOv2 refinement and frozen-backbone probes.</div>",
+            "url": "https://github.com/siinwook/Amplified-Gram-Anchoring",
+            "title": "siinwook/Amplified-Gram-Anchoring: Independent research on selective amplification of teacher patch similarities for dense visual representations, evaluated through DINOv2 refinement and frozen-backbone probes.",
+            "date_modified": "2026-12-19T04:24:11.000Z",
+            "date_published": "2026-11-22T08:05:17.000Z",
+            "author": {
+                "name": "siinwook",
+                "url": "https://github.com/siinwook"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/56826099?u=624f6a46a72c93543e37b536855a2293215b554b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Few-shot visual anomaly detection on MVTec AD: reproducing AnomalyDINO (DINOv2 + FAISS) and extending to DINOv3, WinCLIP+, and SAM.</div>",
+            "url": "https://github.com/Farfire/anomalydino",
+            "title": "Farfire/anomalydino: Few-shot visual anomaly detection on MVTec AD: reproducing AnomalyDINO (DINOv2 + FAISS) and extending to DINOv3, WinCLIP+, and SAM.",
+            "date_modified": "2026-12-14T23:53:37.000Z",
+            "date_published": "2026-11-28T21:31:52.000Z",
+            "author": {
+                "name": "Farfire",
+                "url": "https://github.com/Farfire"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/129951892?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.</div>",
+            "url": "https://github.com/MikyLanfra/ffdamage",
+            "title": "MikyLanfra/ffdamage: Footprint-free post-disaster building damage detection: one post-event satellite or drone image in, one point per building out with a damage probability. DINOv3 ConvNeXt-L + LoRA with a CenterNet point head, int8 ONNX for CPU serving, and the HOT fAIr adapter.",
+            "date_modified": "2026-12-05T13:26:22.000Z",
+            "date_published": "2026-11-27T14:20:37.000Z",
+            "author": {
+                "name": "MikyLanfra",
+                "url": "https://github.com/MikyLanfra"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2581?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Searchable food and travel memory from your own photos and location history, with local open Meta models (Muse Glimmer, DINOv3). Meta Global AI Developer Hackathon 2026.</div>",
+            "url": "https://github.com/lhl/crumbs",
+            "title": "lhl/crumbs: Searchable food and travel memory from your own photos and location history, with local open Meta models (Muse Glimmer, DINOv3). Meta Global AI Developer Hackathon 2026.",
+            "date_modified": "2026-12-04T00:35:03.000Z",
+            "date_published": "2026-11-04T20:42:42.000Z",
+            "author": {
+                "name": "lhl",
+                "url": "https://github.com/lhl"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
+            "url": "https://github.com/kleinicke/fastforks",
+            "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
+            "date_modified": "2026-12-18T22:31:05.000Z",
+            "date_published": "2026-11-03T17:21:42.000Z",
+            "author": {
+                "name": "kleinicke",
+                "url": "https://github.com/kleinicke"
             }
         },
         {
@@ -146,83 +223,6 @@
             "author": {
                 "name": "turhancan97",
                 "url": "https://github.com/turhancan97"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/222131206?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>[DEIMv2] Real Time Object Detection Meets DINOv3 </div>",
-            "url": "https://github.com/Intellindust-AI-Lab/DEIMv2",
-            "title": "Intellindust-AI-Lab/DEIMv2: [DEIMv2] Real Time Object Detection Meets DINOv3 ",
-            "date_modified": "2026-12-18T04:52:04.000Z",
-            "date_published": "2025-09-19T02:27:19.000Z",
-            "author": {
-                "name": "Intellindust-AI-Lab",
-                "url": "https://github.com/Intellindust-AI-Lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/222131206?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>[TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation</div>",
-            "url": "https://github.com/Intellindust-AI-Lab/EdgeCrafter",
-            "title": "Intellindust-AI-Lab/EdgeCrafter: [TMLR 26] EdgeCrafter: Compact ViTs for Edge Dense Prediction via Task-Specialized Distillation",
-            "date_modified": "2026-12-18T11:03:38.000Z",
-            "date_published": "2026-03-16T10:28:22.000Z",
-            "author": {
-                "name": "Intellindust-AI-Lab",
-                "url": "https://github.com/Intellindust-AI-Lab"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/38573173?u=c782ae0c30b0c5d4b01eda58230ea90a5d9a9287&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.</div>",
-            "url": "https://github.com/kingwingfly/lets_embed",
-            "title": "kingwingfly/lets_embed: A full stack, machine-learning-based, distributed-inference-based image-viewer with Rust, onnx, otel, leptos, pingora, GCP and cloudflare.",
-            "date_modified": "2026-11-29T17:15:46.000Z",
-            "date_published": "2026-05-17T07:13:23.000Z",
-            "author": {
-                "name": "kingwingfly",
-                "url": "https://github.com/kingwingfly"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9896958?u=d73d9aa78745ea4f8095cfe10983022ecc397cb2&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3 experiments with a Colab GPU runtime via SSH tunnel</div>",
-            "url": "https://github.com/nutboltu/chinee-apple-cv-benchmark",
-            "title": "nutboltu/chinee-apple-cv-benchmark: DINOv3 experiments with a Colab GPU runtime via SSH tunnel",
-            "date_modified": "2026-10-14T14:36:43.000Z",
-            "date_published": "2026-06-14T02:10:11.000Z",
-            "author": {
-                "name": "nutboltu",
-                "url": "https://github.com/nutboltu"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/54904549?u=0871bda54588981ff31f82c60cfc11cfac1c8e8b&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Fine-tuning DINOv3 (EoMT) to segment roads, poles, traffic signs and traffic lights in street imagery, with mapping to OpenStreetMap and an AWS deployment</div>",
-            "url": "https://github.com/mikedidem/road-features-dinov3",
-            "title": "mikedidem/road-features-dinov3: Fine-tuning DINOv3 (EoMT) to segment roads, poles, traffic signs and traffic lights in street imagery, with mapping to OpenStreetMap and an AWS deployment",
-            "date_modified": "2026-12-17T22:58:33.000Z",
-            "date_published": "2026-12-17T04:07:36.000Z",
-            "author": {
-                "name": "mikedidem",
-                "url": "https://github.com/mikedidem"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/200500711?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention</div>",
-            "url": "https://github.com/nischay1277/wildlife-madhav",
-            "title": "nischay1277/wildlife-madhav: Wildlife recognition experiments with BioCLIP, DINOv3 and quantum attention",
-            "date_modified": "2026-12-16T06:13:17.000Z",
-            "date_published": "2026-12-16T06:11:17.000Z",
-            "author": {
-                "name": "nischay1277",
-                "url": "https://github.com/nischay1277"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/7981353?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Dual-Path Attention Pooling Network (DAPNet)</div>",
-            "url": "https://github.com/little51/dapnet",
-            "title": "little51/dapnet: Dual-Path Attention Pooling Network (DAPNet)",
-            "date_modified": "2026-12-18T01:33:46.000Z",
-            "date_published": "2026-10-04T01:27:51.000Z",
-            "author": {
-                "name": "little51",
-                "url": "https://github.com/little51"
             }
         }
     ]
