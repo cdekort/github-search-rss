@@ -6,14 +6,168 @@
     "description": "DINOv3 Repositories on GitHub",
     "items": [
         {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/12496416?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper</div>",
+            "url": "https://github.com/harveyalferez/zircon-morphology",
+            "title": "harveyalferez/zircon-morphology: Tool to discover morphological patterns in detrital zircons with self-supervised computer vision (DINOv3), with the analyses of the paper",
+            "date_modified": "2026-12-05T14:52:56.000Z",
+            "date_published": "2026-12-01T15:05:24.000Z",
+            "author": {
+                "name": "harveyalferez",
+                "url": "https://github.com/harveyalferez"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/174947281?u=693cfe02f3e21afb988a7601397aa65697ce1cf0&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>One-class industrial defect detection and localization (PatchCore + tiled DINOv3) under a pre-registered protocol. MVTec AD 2 server: AU-PRO 62.97, SegF1 53.76.</div>",
+            "url": "https://github.com/ThanhDatVN/MVTec-Visual-Inspector",
+            "title": "ThanhDatVN/MVTec-Visual-Inspector: One-class industrial defect detection and localization (PatchCore + tiled DINOv3) under a pre-registered protocol. MVTec AD 2 server: AU-PRO 62.97, SegF1 53.76.",
+            "date_modified": "2026-12-23T03:07:40.000Z",
+            "date_published": "2025-04-27T11:41:09.000Z",
+            "author": {
+                "name": "ThanhDatVN",
+                "url": "https://github.com/ThanhDatVN"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/195271472?u=13c03994848e3d5ba1066268f7b84fdd26624892&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>End-to-end lumbar spine MRI pipeline on the SPIDER dataset (210 scans) benchmarking 3D nnU-Net v2, 2D U-Net, and RF-DETR with PIR 3D post-processing for instance segmentation, coupled with a DINOv3-ViT-Small V5 Pfirrmann grader (Grades 1–5) and an interactive Streamlit app.</div>",
+            "url": "https://github.com/Keeta-Kimila/Project_Discs_Pfirrmann_Grading",
+            "title": "Keeta-Kimila/Project_Discs_Pfirrmann_Grading: End-to-end lumbar spine MRI pipeline on the SPIDER dataset (210 scans) benchmarking 3D nnU-Net v2, 2D U-Net, and RF-DETR with PIR 3D post-processing for instance segmentation, coupled with a DINOv3-ViT-Small V5 Pfirrmann grader (Grades 1–5) and an interactive Streamlit app.",
+            "date_modified": "2026-12-23T03:05:37.000Z",
+            "date_published": "2026-11-01T11:33:56.000Z",
+            "author": {
+                "name": "Keeta-Kimila",
+                "url": "https://github.com/Keeta-Kimila"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/170284001?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Train and improve pretrained vision models with AI agents. Choose from 78 models and components, including ResNet, Faster R-CNN, SAM 3 and DINOv3. Linux only.</div>",
+            "url": "https://github.com/microtaro/llm-agents-for-VisionModel",
+            "title": "microtaro/llm-agents-for-VisionModel: Train and improve pretrained vision models with AI agents. Choose from 78 models and components, including ResNet, Faster R-CNN, SAM 3 and DINOv3. Linux only.",
+            "date_modified": "2026-12-22T06:42:32.000Z",
+            "date_published": "2026-12-22T03:13:55.000Z",
+            "author": {
+                "name": "microtaro",
+                "url": "https://github.com/microtaro"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/229033303?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API &amp; MCP server</div>",
+            "url": "https://github.com/ethancorn21/foundry3d",
+            "title": "ethancorn21/foundry3d: Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API & MCP server",
+            "date_modified": "2026-12-13T05:08:21.000Z",
+            "date_published": "2026-12-13T05:08:12.000Z",
+            "author": {
+                "name": "ethancorn21",
+                "url": "https://github.com/ethancorn21"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/50146475?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.</div>",
+            "url": "https://github.com/lightly-ai/lightly-train",
+            "title": "lightly-ai/lightly-train: All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.",
+            "date_modified": "2026-12-18T09:32:03.000Z",
+            "date_published": "2025-04-10T08:23:51.000Z",
+            "author": {
+                "name": "lightly-ai",
+                "url": "https://github.com/lightly-ai"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/215668219?u=6a2582e3608b89637eb358b0e1d3991e6c4eb6d8&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Zero-Shot Anime Character Detection and tracking system capable of Recognizing and Re-identifying characters without retraining for new classes</div>",
+            "url": "https://github.com/BeUnMerreHuman/Anime-Character-Re-Identification",
+            "title": "BeUnMerreHuman/Anime-Character-Re-Identification: Zero-Shot Anime Character Detection and tracking system capable of Recognizing and Re-identifying characters without retraining for new classes",
+            "date_modified": "2026-12-22T18:01:55.000Z",
+            "date_published": "2026-04-21T15:05:45.000Z",
+            "author": {
+                "name": "BeUnMerreHuman",
+                "url": "https://github.com/BeUnMerreHuman"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/250719238?u=ddbc2f2d46ffabd3ff6d32617ef173792f643621&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/pavithra-576/DINOv3-project",
+            "title": "pavithra-576/DINOv3-project",
+            "date_modified": "2026-12-17T06:49:40.000Z",
+            "date_published": "2026-12-17T06:49:37.000Z",
+            "author": {
+                "name": "pavithra-576",
+                "url": "https://github.com/pavithra-576"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/158272106?u=dd9075bc6db042b2e811d70dfc4f7f34e746b748&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div></div>",
+            "url": "https://github.com/Isaac-KD/JEPA-DINOv3-Motion",
+            "title": "Isaac-KD/JEPA-DINOv3-Motion",
+            "date_modified": "2026-12-22T13:41:37.000Z",
+            "date_published": "2026-12-22T13:41:35.000Z",
+            "author": {
+                "name": "Isaac-KD",
+                "url": "https://github.com/Isaac-KD"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/100502303?u=e02bdc5db66adc447f0bf96535bd3952bfabf349&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment</div>",
+            "url": "https://github.com/Gargantua43/GEPA-IQA_V5.1",
+            "title": "Gargantua43/GEPA-IQA_V5.1: Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment",
+            "date_modified": "2026-12-21T12:20:10.000Z",
+            "date_published": "2026-12-21T12:06:51.000Z",
+            "author": {
+                "name": "Gargantua43",
+                "url": "https://github.com/Gargantua43"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/149549368?u=d27b6fca6afe3c5c8878c919452009bcb2018ec7&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Sistem auto-cropping dan pengelompokan aset pemasaran batch berbasis Zero-Shot Object Detection (DINOv3 + Multi-MaP) pada Azure Cloud.</div>",
+            "url": "https://github.com/bgsprayogi/cropbatch-ai",
+            "title": "bgsprayogi/cropbatch-ai: Sistem auto-cropping dan pengelompokan aset pemasaran batch berbasis Zero-Shot Object Detection (DINOv3 + Multi-MaP) pada Azure Cloud.",
+            "date_modified": "2026-12-21T13:43:39.000Z",
+            "date_published": "2026-12-20T12:22:51.000Z",
+            "author": {
+                "name": "bgsprayogi",
+                "url": "https://github.com/bgsprayogi"
+            }
+        },
+        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>",
             "url": "https://github.com/kleinicke/fastforks",
             "title": "kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-            "date_modified": "2026-12-22T03:27:37.000Z",
+            "date_modified": "2026-12-23T00:21:51.000Z",
             "date_published": "2026-11-03T17:21:42.000Z",
             "author": {
                 "name": "kleinicke",
                 "url": "https://github.com/kleinicke"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/91008694?u=18e572522b9b460429e84f7c5847795576f13a5d&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Class-agnostic visual object counting (V4 ConvNeXt-Tiny DINOv3) with pure-ONNX Python demo</div>",
+            "url": "https://github.com/tanphan07/MobileCount",
+            "title": "tanphan07/MobileCount: Class-agnostic visual object counting (V4 ConvNeXt-Tiny DINOv3) with pure-ONNX Python demo",
+            "date_modified": "2026-12-22T09:22:38.000Z",
+            "date_published": "2026-12-22T08:47:19.000Z",
+            "author": {
+                "name": "tanphan07",
+                "url": "https://github.com/tanphan07"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/264918625?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>LoupeAD: Training-Free Foveated Four-Window Retrieval for Few-Shot Industrial Anomaly Detection</div>",
+            "url": "https://github.com/kaigeliang/LoupeAD",
+            "title": "kaigeliang/LoupeAD: LoupeAD: Training-Free Foveated Four-Window Retrieval for Few-Shot Industrial Anomaly Detection",
+            "date_modified": "2026-12-10T05:55:34.000Z",
+            "date_published": "2026-12-10T05:55:08.000Z",
+            "author": {
+                "name": "kaigeliang",
+                "url": "https://github.com/kaigeliang"
+            }
+        },
+        {
+            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/228338166?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>FROST: Training-Free Few-Shot Segmentation with Frozen Features and Nonparametric Statistics</div>",
+            "url": "https://github.com/jhpark-ai/FROST",
+            "title": "jhpark-ai/FROST: FROST: Training-Free Few-Shot Segmentation with Frozen Features and Nonparametric Statistics",
+            "date_modified": "2026-12-22T02:42:47.000Z",
+            "date_published": "2026-06-30T05:26:07.000Z",
+            "author": {
+                "name": "jhpark-ai",
+                "url": "https://github.com/jhpark-ai"
             }
         },
         {
@@ -50,17 +204,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/149549368?u=d27b6fca6afe3c5c8878c919452009bcb2018ec7&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Sistem auto-cropping dan pengelompokan aset pemasaran batch berbasis Zero-Shot Object Detection (DINOv3 + Multi-MaP) pada Azure Cloud.</div>",
-            "url": "https://github.com/bgsprayogi/cropbatch-ai",
-            "title": "bgsprayogi/cropbatch-ai: Sistem auto-cropping dan pengelompokan aset pemasaran batch berbasis Zero-Shot Object Detection (DINOv3 + Multi-MaP) pada Azure Cloud.",
-            "date_modified": "2026-12-21T13:43:39.000Z",
-            "date_published": "2026-12-20T12:22:51.000Z",
-            "author": {
-                "name": "bgsprayogi",
-                "url": "https://github.com/bgsprayogi"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/161277469?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>computer-vision, object-tracking, yolo, dinov3, knowledge-distillation, trackeval</div>",
             "url": "https://github.com/afiaMahpara/Helmet-bike-tracking-dinov3-yolo26",
             "title": "afiaMahpara/Helmet-bike-tracking-dinov3-yolo26: computer-vision, object-tracking, yolo, dinov3, knowledge-distillation, trackeval",
@@ -72,17 +215,6 @@
             }
         },
         {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/100502303?u=e02bdc5db66adc447f0bf96535bd3952bfabf349&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment</div>",
-            "url": "https://github.com/Gargantua43/GEPA-IQA_V5.1",
-            "title": "Gargantua43/GEPA-IQA_V5.1: Reflective Optimization of Multi-Level Feature Fusion for DINOv3-based Image Quality Assessment",
-            "date_modified": "2026-12-21T12:20:10.000Z",
-            "date_published": "2026-12-21T12:06:51.000Z",
-            "author": {
-                "name": "Gargantua43",
-                "url": "https://github.com/Gargantua43"
-            }
-        },
-        {
             "content_html": "<img src=\"https://avatars.githubusercontent.com/u/88944384?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.</div>",
             "url": "https://github.com/xocialize-code/gaea-plugin-trellis2",
             "title": "xocialize-code/gaea-plugin-trellis2: TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.",
@@ -91,138 +223,6 @@
             "author": {
                 "name": "xocialize-code",
                 "url": "https://github.com/xocialize-code"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/2223231?u=e6937f87fabf1c66761685ed5b77c65e06bed421&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.</div>",
-            "url": "https://github.com/xocialize/mlx-trellis2-swift",
-            "title": "xocialize/mlx-trellis2-swift: Verified Swift-MLX re-port of Microsoft TRELLIS.2 — single image → textured 3D mesh (GLB) on Apple Silicon. MLXEngine imageTo3D. Built with DINOv3. Successor to mlx-trellis2-swift-old.",
-            "date_modified": "2026-11-09T17:49:55.000Z",
-            "date_published": "2026-07-14T18:36:41.000Z",
-            "author": {
-                "name": "xocialize",
-                "url": "https://github.com/xocialize"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/921636?u=81b0eb592c64888edfa203183164426dd9454aad&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.</div>",
-            "url": "https://github.com/wlejon/brovisionml",
-            "title": "wlejon/brovisionml: C++20 vision-model inference on brotensor: SAM, depth, normals, matting, OWLv2, DINOv3, and ControlNet.",
-            "date_modified": "2026-12-06T00:07:27.000Z",
-            "date_published": "2026-05-31T17:50:51.000Z",
-            "author": {
-                "name": "wlejon",
-                "url": "https://github.com/wlejon"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/137478241?u=7f93ba10401e683763d253e19938f5301057c098&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>MapLU: Updating Selected Map Layers via Open-Vocabulary Map–Image Change Detection</div>",
-            "url": "https://github.com/venrrow/MapLU",
-            "title": "venrrow/MapLU: MapLU: Updating Selected Map Layers via Open-Vocabulary Map–Image Change Detection",
-            "date_modified": "2026-12-21T04:17:49.000Z",
-            "date_published": "2026-12-14T07:27:40.000Z",
-            "author": {
-                "name": "venrrow",
-                "url": "https://github.com/venrrow"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/7981353?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>图书《视觉自监督模型DINOv3：原理、训练到部署》学习导航</div>",
-            "url": "https://github.com/little51/dinov3-course",
-            "title": "little51/dinov3-course: 图书《视觉自监督模型DINOv3：原理、训练到部署》学习导航",
-            "date_modified": "2026-12-15T10:39:04.000Z",
-            "date_published": "2026-05-03T12:40:56.000Z",
-            "author": {
-                "name": "little51",
-                "url": "https://github.com/little51"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/148311448?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Interactive pages: DINOv3 patch-token clustering against 4D-STEM diffraction content</div>",
-            "url": "https://github.com/PeymanAudioML/dino-feature-clustering",
-            "title": "PeymanAudioML/dino-feature-clustering: Interactive pages: DINOv3 patch-token clustering against 4D-STEM diffraction content",
-            "date_modified": "2026-12-20T03:10:09.000Z",
-            "date_published": "2026-12-20T03:09:55.000Z",
-            "author": {
-                "name": "PeymanAudioML",
-                "url": "https://github.com/PeymanAudioML"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/63108064?u=406bac6c79675d7145922b8d4baba291c21f3aca&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)</div>",
-            "url": "https://github.com/Jaywalk18/DAGA",
-            "title": "Jaywalk18/DAGA: Official code for 'DAGA: Dynamic Attention-Guided Adaptation for Self-Supervised Vision Transformers' (NeurIPS 2026)",
-            "date_modified": "2026-12-20T13:57:10.000Z",
-            "date_published": "2026-12-20T13:56:56.000Z",
-            "author": {
-                "name": "Jaywalk18",
-                "url": "https://github.com/Jaywalk18"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/62967299?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Local bar beverage fridge inventory CV (~1.3s/photo on Apple Silicon MPS) — YOLO26s + DINOv3/SigLIP2 + Sub-Center ArcFace</div>",
-            "url": "https://github.com/psukhopompos/pingo",
-            "title": "psukhopompos/pingo: Local bar beverage fridge inventory CV (~1.3s/photo on Apple Silicon MPS) — YOLO26s + DINOv3/SigLIP2 + Sub-Center ArcFace",
-            "date_modified": "2026-12-21T02:35:54.000Z",
-            "date_published": "2026-12-21T02:35:45.000Z",
-            "author": {
-                "name": "psukhopompos",
-                "url": "https://github.com/psukhopompos"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/188662411?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Fine-tune SigLIP2 &amp; DINOv3 for joint arousal / valence / emotion classification on 5,532 annotated artworks (EmoArt-5k), with a shared split, imbalance-aware losses and full eval pipeline.</div>",
-            "url": "https://github.com/Sv-Arcode/emoart-multitask",
-            "title": "Sv-Arcode/emoart-multitask: Fine-tune SigLIP2 & DINOv3 for joint arousal / valence / emotion classification on 5,532 annotated artworks (EmoArt-5k), with a shared split, imbalance-aware losses and full eval pipeline.",
-            "date_modified": "2026-09-07T13:57:02.000Z",
-            "date_published": "2026-09-07T13:51:45.000Z",
-            "author": {
-                "name": "Sv-Arcode",
-                "url": "https://github.com/Sv-Arcode"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/9896958?u=d73d9aa78745ea4f8095cfe10983022ecc397cb2&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>DINOv3 experiments with a Colab GPU runtime via SSH tunnel</div>",
-            "url": "https://github.com/nutboltu/chinee-apple-cv-benchmark",
-            "title": "nutboltu/chinee-apple-cv-benchmark: DINOv3 experiments with a Colab GPU runtime via SSH tunnel",
-            "date_modified": "2026-10-14T14:36:43.000Z",
-            "date_published": "2026-06-14T02:10:11.000Z",
-            "author": {
-                "name": "nutboltu",
-                "url": "https://github.com/nutboltu"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/335259051?v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Phase 2 item `DINOv3` - S-verification (works + converges on simple data) on FashionLetters36</div>",
-            "url": "https://github.com/Statera-Workshop/VFM_Encoder_DINOv3",
-            "title": "Statera-Workshop/VFM_Encoder_DINOv3: Phase 2 item `DINOv3` - S-verification (works + converges on simple data) on FashionLetters36",
-            "date_modified": "2026-12-16T22:18:20.000Z",
-            "date_published": "2026-12-16T22:18:10.000Z",
-            "author": {
-                "name": "Statera-Workshop",
-                "url": "https://github.com/Statera-Workshop"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/37177749?u=b2bc66322a8e149c188e2278240aa1c00f9937b5&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Record a chess game live and upload the PGN to Lichess</div>",
-            "url": "https://github.com/Pbatch/ChessCam",
-            "title": "Pbatch/ChessCam: Record a chess game live and upload the PGN to Lichess",
-            "date_modified": "2026-12-18T03:40:48.000Z",
-            "date_published": "2023-06-28T23:07:09.000Z",
-            "author": {
-                "name": "Pbatch",
-                "url": "https://github.com/Pbatch"
-            }
-        },
-        {
-            "content_html": "<img src=\"https://avatars.githubusercontent.com/u/1155083?u=73418e2606b6a2e5d647ebae87be72b3efbfa9a7&v=4\" width=\"64\" height=\"64\" alt=\"\"/><br/><div>Looped DINOv3 matting in Rust on Burn — frozen ViT backbone, parameter-shared looped cross-attention decoder, ONNX Runtime inference</div>",
-            "url": "https://github.com/jkin8010/visihue-mini",
-            "title": "jkin8010/visihue-mini: Looped DINOv3 matting in Rust on Burn — frozen ViT backbone, parameter-shared looped cross-attention decoder, ONNX Runtime inference",
-            "date_modified": "2026-12-15T10:07:31.000Z",
-            "date_published": "2026-12-15T10:00:07.000Z",
-            "author": {
-                "name": "jkin8010",
-                "url": "https://github.com/jkin8010"
             }
         }
     ]
