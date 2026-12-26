@@ -2,75 +2,140 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cdekort.github.io/github-search-rss/dinov3-repos.rss</id>
     <title>DINOv3 Repositories</title>
-    <updated>2026-12-25T04:54:49.197Z</updated>
+    <updated>2026-12-26T04:52:41.258Z</updated>
     <generator>github-search-rss</generator>
     <link rel="alternate" href="https://cdekort.github.io/github-search-rss/dinov3-repos.rss"/>
     <subtitle>DINOv3 Repositories on GitHub</subtitle>
     <rights>github-search-rss</rights>
     <entry>
-        <title type="html"><![CDATA[onyx-assistant/porte-fidelite: La porte de fidélité du personnage : ΔE CIEDE2000, proportions, DINOv3, vérificateur de voix.]]></title>
-        <id>https://github.com/onyx-assistant/porte-fidelite</id>
-        <link href="https://github.com/onyx-assistant/porte-fidelite"/>
-        <updated>2026-12-25T00:43:02.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/359704442?u=2c22114e3c6302b655d0a2e3108799c0bb99b940&v=4" width="64" height="64" alt=""/><br/><div>La porte de fidélité du personnage : ΔE CIEDE2000, proportions, DINOv3, vérificateur de voix.</div>]]></content>
+        <title type="html"><![CDATA[ElikplimSunu/model-shop: Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.]]></title>
+        <id>https://github.com/ElikplimSunu/model-shop</id>
+        <link href="https://github.com/ElikplimSunu/model-shop"/>
+        <updated>2026-12-01T23:31:55.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/42668840?u=976411f1a8ea0cb8fb241689648f6237b44ebb21&v=4" width="64" height="64" alt=""/><br/><div>Turn a photo or a short description into a 3D model you can turn, inspect and download. Open models (TRELLIS.2 with Meta DINOv3) on your own Modal GPU.</div>]]></content>
         <author>
-            <name>onyx-assistant</name>
-            <email>onyx-assistant@noreply.github.com</email>
-            <uri>https://github.com/onyx-assistant</uri>
+            <name>ElikplimSunu</name>
+            <email>ElikplimSunu@noreply.github.com</email>
+            <uri>https://github.com/ElikplimSunu</uri>
         </author>
-        <published>2026-11-23T16:51:21.000Z</published>
+        <published>2026-04-11T04:09:55.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[lightly-ai/lightly-train: All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.]]></title>
-        <id>https://github.com/lightly-ai/lightly-train</id>
-        <link href="https://github.com/lightly-ai/lightly-train"/>
-        <updated>2026-12-18T09:32:03.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/50146475?v=4" width="64" height="64" alt=""/><br/><div>All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.</div>]]></content>
+        <title type="html"><![CDATA[xocialize-code/gaea-plugin-trellis2: TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.]]></title>
+        <id>https://github.com/xocialize-code/gaea-plugin-trellis2</id>
+        <link href="https://github.com/xocialize-code/gaea-plugin-trellis2"/>
+        <updated>2026-11-09T18:02:30.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/88944384?v=4" width="64" height="64" alt=""/><br/><div>TRELLIS.2 as a Gaea plugin: a textured 3D mesh (GLB) of the object in one picture, on MES Mesh 0.1. Built with DINOv3.</div>]]></content>
         <author>
-            <name>lightly-ai</name>
-            <email>lightly-ai@noreply.github.com</email>
-            <uri>https://github.com/lightly-ai</uri>
+            <name>xocialize-code</name>
+            <email>xocialize-code@noreply.github.com</email>
+            <uri>https://github.com/xocialize-code</uri>
         </author>
-        <published>2025-04-10T08:23:51.000Z</published>
+        <published>2026-11-09T18:02:18.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[wzhlearning/DuoDINO-SC: Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”]]></title>
-        <id>https://github.com/wzhlearning/DuoDINO-SC</id>
-        <link href="https://github.com/wzhlearning/DuoDINO-SC"/>
-        <updated>2026-12-15T10:46:51.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/68187145?u=8afcf0ef55fa216ee511dbc97403dbb206955350&v=4" width="64" height="64" alt=""/><br/><div>Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”</div>]]></content>
+        <title type="html"><![CDATA[xocialize-code/gaea-plugin-hairdeck: HairDeck as a Gaea plugin: hair for an avatar from one character picture (MES mesh.generate_part). Built with DINOv3. Not released yet.]]></title>
+        <id>https://github.com/xocialize-code/gaea-plugin-hairdeck</id>
+        <link href="https://github.com/xocialize-code/gaea-plugin-hairdeck"/>
+        <updated>2026-11-14T17:58:16.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/88944384?v=4" width="64" height="64" alt=""/><br/><div>HairDeck as a Gaea plugin: hair for an avatar from one character picture (MES mesh.generate_part). Built with DINOv3. Not released yet.</div>]]></content>
         <author>
-            <name>wzhlearning</name>
-            <email>wzhlearning@noreply.github.com</email>
-            <uri>https://github.com/wzhlearning</uri>
+            <name>xocialize-code</name>
+            <email>xocialize-code@noreply.github.com</email>
+            <uri>https://github.com/xocialize-code</uri>
         </author>
-        <published>2026-12-02T02:30:42.000Z</published>
+        <published>2026-11-14T04:58:08.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3]]></title>
-        <id>https://github.com/canberkandemir/forest-drones</id>
-        <link href="https://github.com/canberkandemir/forest-drones"/>
-        <updated>2026-12-09T09:14:05.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/207846407?v=4" width="64" height="64" alt=""/><br/><div>Finding People Under Dense Vegetation with DINOv3</div>]]></content>
+        <title type="html"><![CDATA[jjunsss/STAND: STAND base-session checkpoints, data splits and preprocessing for fine-grained few-shot class-incremental learning.]]></title>
+        <id>https://github.com/jjunsss/STAND</id>
+        <link href="https://github.com/jjunsss/STAND"/>
+        <updated>2026-12-26T03:21:06.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/71339943?v=4" width="64" height="64" alt=""/><br/><div>STAND base-session checkpoints, data splits and preprocessing for fine-grained few-shot class-incremental learning.</div>]]></content>
         <author>
-            <name>canberkandemir</name>
-            <email>canberkandemir@noreply.github.com</email>
-            <uri>https://github.com/canberkandemir</uri>
+            <name>jjunsss</name>
+            <email>jjunsss@noreply.github.com</email>
+            <uri>https://github.com/jjunsss</uri>
         </author>
-        <published>2026-10-22T11:07:28.000Z</published>
+        <published>2026-12-26T03:12:27.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[sahmedAdnan/biocluster: A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2]]></title>
-        <id>https://github.com/sahmedAdnan/biocluster</id>
-        <link href="https://github.com/sahmedAdnan/biocluster"/>
-        <updated>2026-12-22T17:01:13.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/121240366?v=4" width="64" height="64" alt=""/><br/><div>A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2</div>]]></content>
+        <title type="html"><![CDATA[danielsunyuan/tree-crown-segmentation: Individual tree crown segmentation in aerial imagery with DINOv3 and Mask R-CNN: training, evaluation and tiled GIS inference]]></title>
+        <id>https://github.com/danielsunyuan/tree-crown-segmentation</id>
+        <link href="https://github.com/danielsunyuan/tree-crown-segmentation"/>
+        <updated>2026-12-26T01:43:06.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/108215382?v=4" width="64" height="64" alt=""/><br/><div>Individual tree crown segmentation in aerial imagery with DINOv3 and Mask R-CNN: training, evaluation and tiled GIS inference</div>]]></content>
         <author>
-            <name>sahmedAdnan</name>
-            <email>sahmedAdnan@noreply.github.com</email>
-            <uri>https://github.com/sahmedAdnan</uri>
+            <name>danielsunyuan</name>
+            <email>danielsunyuan@noreply.github.com</email>
+            <uri>https://github.com/danielsunyuan</uri>
         </author>
-        <published>2026-10-04T00:03:29.000Z</published>
+        <published>2026-12-26T01:42:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nazirii/satria-data-2026: Satria Data 2026 Big Data Challenge, 1st place: waste image classification and e-waste discovery without labels]]></title>
+        <id>https://github.com/Nazirii/satria-data-2026</id>
+        <link href="https://github.com/Nazirii/satria-data-2026"/>
+        <updated>2026-12-26T00:04:58.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/194308372?u=7db44121f41adc791baeca934f912b8d977845c6&v=4" width="64" height="64" alt=""/><br/><div>Satria Data 2026 Big Data Challenge, 1st place: waste image classification and e-waste discovery without labels</div>]]></content>
+        <author>
+            <name>Nazirii</name>
+            <email>Nazirii@noreply.github.com</email>
+            <uri>https://github.com/Nazirii</uri>
+        </author>
+        <published>2026-12-26T00:04:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nazirii/sipilah-backend: E-waste recognition API with DINOv3 and SigLIP2 similarity search (Satria Data 2026 prototype)]]></title>
+        <id>https://github.com/Nazirii/sipilah-backend</id>
+        <link href="https://github.com/Nazirii/sipilah-backend"/>
+        <updated>2026-12-25T22:19:36.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/194308372?u=7db44121f41adc791baeca934f912b8d977845c6&v=4" width="64" height="64" alt=""/><br/><div>E-waste recognition API with DINOv3 and SigLIP2 similarity search (Satria Data 2026 prototype)</div>]]></content>
+        <author>
+            <name>Nazirii</name>
+            <email>Nazirii@noreply.github.com</email>
+            <uri>https://github.com/Nazirii</uri>
+        </author>
+        <published>2026-10-19T21:37:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xocialize-code/gaea-plugin-gem-x: NVIDIA GEM-X for Gaea: motion.capture, a video of one person to the motion of their body as a VRM Animation clip. Built with DINOv3.]]></title>
+        <id>https://github.com/xocialize-code/gaea-plugin-gem-x</id>
+        <link href="https://github.com/xocialize-code/gaea-plugin-gem-x"/>
+        <updated>2026-12-25T21:34:46.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/88944384?v=4" width="64" height="64" alt=""/><br/><div>NVIDIA GEM-X for Gaea: motion.capture, a video of one person to the motion of their body as a VRM Animation clip. Built with DINOv3.</div>]]></content>
+        <author>
+            <name>xocialize-code</name>
+            <email>xocialize-code@noreply.github.com</email>
+            <uri>https://github.com/xocialize-code</uri>
+        </author>
+        <published>2026-12-25T21:34:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AthillaZaidan/Fishora: AI catch-intelligence platform for Indonesian fisheries: a DINOv3 fish classifier (86% real-world accuracy) paired with a writer–critic RAG pipeline that generates fully evidence-grounded knowledge cards (100% supported claims).]]></title>
+        <id>https://github.com/AthillaZaidan/Fishora</id>
+        <link href="https://github.com/AthillaZaidan/Fishora"/>
+        <updated>2026-12-25T19:30:12.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/100414351?u=efb6004c2e9f8df8bddcbf8f6d51c97b56515d1a&v=4" width="64" height="64" alt=""/><br/><div>AI catch-intelligence platform for Indonesian fisheries: a DINOv3 fish classifier (86% real-world accuracy) paired with a writer–critic RAG pipeline that generates fully evidence-grounded knowledge cards (100% supported claims).</div>]]></content>
+        <author>
+            <name>AthillaZaidan</name>
+            <email>AthillaZaidan@noreply.github.com</email>
+            <uri>https://github.com/AthillaZaidan</uri>
+        </author>
+        <published>2026-09-04T01:23:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xocialize/mlx-gemx-swift: NVIDIA GEM-X in Swift on MLX and MLXEngine: a video of one person to the motion of their body as a VRM Animation clip (.vrma). Built with DINOv3.]]></title>
+        <id>https://github.com/xocialize/mlx-gemx-swift</id>
+        <link href="https://github.com/xocialize/mlx-gemx-swift"/>
+        <updated>2026-12-25T21:30:28.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/2223231?u=e6937f87fabf1c66761685ed5b77c65e06bed421&v=4" width="64" height="64" alt=""/><br/><div>NVIDIA GEM-X in Swift on MLX and MLXEngine: a video of one person to the motion of their body as a VRM Animation clip (.vrma). Built with DINOv3.</div>]]></content>
+        <author>
+            <name>xocialize</name>
+            <email>xocialize@noreply.github.com</email>
+            <uri>https://github.com/xocialize</uri>
+        </author>
+        <published>2026-12-25T21:30:19.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Farfire/anomalydino: Few-shot visual anomaly detection on MVTec AD: reproducing AnomalyDINO (DINOv2 + FAISS) and extending to DINOv3, WinCLIP+, and SAM.]]></title>
@@ -86,185 +151,120 @@
         <published>2026-11-28T21:31:52.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LylianChallier/vjepa-vs-dinov3-ssv2]]></title>
-        <id>https://github.com/LylianChallier/vjepa-vs-dinov3-ssv2</id>
-        <link href="https://github.com/LylianChallier/vjepa-vs-dinov3-ssv2"/>
-        <updated>2026-12-24T21:35:28.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/132379959?u=7ee2cb60cfda0c4b397cfa360586c6b1aed08e5f&v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
+        <title type="html"><![CDATA[AdambHatim/Motion_Understanding_Visual_Encoders: How much temporal information do visual foundation models capture? A comparative study of DINOv3 and V-JEPA 2.1 on Something-Something V2, exploring motion understanding, temporal order sensitivity and action recognition.]]></title>
+        <id>https://github.com/AdambHatim/Motion_Understanding_Visual_Encoders</id>
+        <link href="https://github.com/AdambHatim/Motion_Understanding_Visual_Encoders"/>
+        <updated>2026-12-25T21:09:23.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/157933868?v=4" width="64" height="64" alt=""/><br/><div>How much temporal information do visual foundation models capture? A comparative study of DINOv3 and V-JEPA 2.1 on Something-Something V2, exploring motion understanding, temporal order sensitivity and action recognition.</div>]]></content>
         <author>
-            <name>LylianChallier</name>
-            <email>LylianChallier@noreply.github.com</email>
-            <uri>https://github.com/LylianChallier</uri>
+            <name>AdambHatim</name>
+            <email>AdambHatim@noreply.github.com</email>
+            <uri>https://github.com/AdambHatim</uri>
         </author>
-        <published>2026-12-18T15:33:51.000Z</published>
+        <published>2026-12-25T21:02:36.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[JeonHaneul/2D-PDM_DINOv3]]></title>
-        <id>https://github.com/JeonHaneul/2D-PDM_DINOv3</id>
-        <link href="https://github.com/JeonHaneul/2D-PDM_DINOv3"/>
-        <updated>2026-11-06T09:53:29.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/76903862?v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
+        <title type="html"><![CDATA[lightly-ai/lightly-train: All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.]]></title>
+        <id>https://github.com/lightly-ai/lightly-train</id>
+        <link href="https://github.com/lightly-ai/lightly-train"/>
+        <updated>2026-12-18T09:32:03.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/50146475?v=4" width="64" height="64" alt=""/><br/><div>All-in-one training for vision models (YOLO, ViTs, RT-DETR, DINOv3): pretraining, fine-tuning, distillation.</div>]]></content>
         <author>
-            <name>JeonHaneul</name>
-            <email>JeonHaneul@noreply.github.com</email>
-            <uri>https://github.com/JeonHaneul</uri>
+            <name>lightly-ai</name>
+            <email>lightly-ai@noreply.github.com</email>
+            <uri>https://github.com/lightly-ai</uri>
         </author>
-        <published>2026-07-15T08:27:58.000Z</published>
+        <published>2025-04-10T08:23:51.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ethancorn21/foundry3d: Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API & MCP server]]></title>
-        <id>https://github.com/ethancorn21/foundry3d</id>
-        <link href="https://github.com/ethancorn21/foundry3d"/>
-        <updated>2026-12-13T05:08:21.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/229033303?v=4" width="64" height="64" alt=""/><br/><div>Local prompt-to-game-ready-GLB 3D asset foundry (Qwen-Image 2.1 + BiRefNet + MoGe-2 + DINOv3 + Pixal3D + TRELLIS.2 + Blender) with Web Studio, CLI, Python API &amp; MCP server</div>]]></content>
+        <title type="html"><![CDATA[nayyiidaysar/soybean-unseen-dinov3: Comparative study of Frozen DINOv3 vs. LoRA adaptation for unseen Indonesian soybean seed variety detection (LOVO protocol, Mahalanobis distance).]]></title>
+        <id>https://github.com/nayyiidaysar/soybean-unseen-dinov3</id>
+        <link href="https://github.com/nayyiidaysar/soybean-unseen-dinov3"/>
+        <updated>2026-12-25T15:38:21.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/206423285?v=4" width="64" height="64" alt=""/><br/><div>Comparative study of Frozen DINOv3 vs. LoRA adaptation for unseen Indonesian soybean seed variety detection (LOVO protocol, Mahalanobis distance).</div>]]></content>
         <author>
-            <name>ethancorn21</name>
-            <email>ethancorn21@noreply.github.com</email>
-            <uri>https://github.com/ethancorn21</uri>
+            <name>nayyiidaysar</name>
+            <email>nayyiidaysar@noreply.github.com</email>
+            <uri>https://github.com/nayyiidaysar</uri>
         </author>
-        <published>2026-12-13T05:08:12.000Z</published>
+        <published>2026-12-25T14:25:07.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[kleinicke/fastforks: Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup]]></title>
-        <id>https://github.com/kleinicke/fastforks</id>
-        <link href="https://github.com/kleinicke/fastforks"/>
-        <updated>2026-12-25T04:46:59.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/10370975?u=9fa31ebfc067622eaedce426f1f6845009039492&v=4" width="64" height="64" alt=""/><br/><div>Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup</div>]]></content>
+        <title type="html"><![CDATA[onyx-assistant/porte-fidelite: La porte de fidélité du personnage : ΔE CIEDE2000, proportions, DINOv3, vérificateur de voix.]]></title>
+        <id>https://github.com/onyx-assistant/porte-fidelite</id>
+        <link href="https://github.com/onyx-assistant/porte-fidelite"/>
+        <updated>2026-12-25T13:40:18.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/359704442?u=2c22114e3c6302b655d0a2e3108799c0bb99b940&v=4" width="64" height="64" alt=""/><br/><div>La porte de fidélité du personnage : ΔE CIEDE2000, proportions, DINOv3, vérificateur de voix.</div>]]></content>
         <author>
-            <name>kleinicke</name>
-            <email>kleinicke@noreply.github.com</email>
-            <uri>https://github.com/kleinicke</uri>
+            <name>onyx-assistant</name>
+            <email>onyx-assistant@noreply.github.com</email>
+            <uri>https://github.com/onyx-assistant</uri>
         </author>
-        <published>2026-11-03T17:21:42.000Z</published>
+        <published>2026-12-25T13:20:01.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[sohankallur18/nantes-embryo-assessment: Embryo Vision — Full-stack time-lapse human embryo assessment platform (DINOv3 ViT-S/16 + Temporal Transformer, FastAPI, React, MongoDB)]]></title>
-        <id>https://github.com/sohankallur18/nantes-embryo-assessment</id>
-        <link href="https://github.com/sohankallur18/nantes-embryo-assessment"/>
-        <updated>2026-12-24T15:33:13.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/193112660?v=4" width="64" height="64" alt=""/><br/><div>Embryo Vision — Full-stack time-lapse human embryo assessment platform (DINOv3 ViT-S/16 + Temporal Transformer, FastAPI, React, MongoDB)</div>]]></content>
+        <title type="html"><![CDATA[hola-go/FaceLotus: Experimental local portrait-to-"lotus" visual matching studio (DINOv3 & SigLIP 2). The gallery (bodys.bin) contains no faces and cannot identify anyone. Results are NOT reliable or scientifically validated.]]></title>
+        <id>https://github.com/hola-go/FaceLotus</id>
+        <link href="https://github.com/hola-go/FaceLotus"/>
+        <updated>2026-12-25T05:37:28.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/371111719?v=4" width="64" height="64" alt=""/><br/><div>Experimental local portrait-to-"lotus" visual matching studio (DINOv3 &amp; SigLIP 2). The gallery (bodys.bin) contains no faces and cannot identify anyone. Results are NOT reliable or scientifically validated.</div>]]></content>
         <author>
-            <name>sohankallur18</name>
-            <email>sohankallur18@noreply.github.com</email>
-            <uri>https://github.com/sohankallur18</uri>
+            <name>hola-go</name>
+            <email>hola-go@noreply.github.com</email>
+            <uri>https://github.com/hola-go</uri>
         </author>
-        <published>2026-12-24T14:57:26.000Z</published>
+        <published>2026-12-24T17:05:10.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[R2Squared/KERAFound: KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning]]></title>
-        <id>https://github.com/R2Squared/KERAFound</id>
-        <link href="https://github.com/R2Squared/KERAFound"/>
-        <updated>2026-12-21T20:06:49.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/142091446?v=4" width="64" height="64" alt=""/><br/><div>KERAFound: DINOv3 and MAE foundation models for corneal and anterior segment imaging (ViT-L/16) - weights, linear probing and fine-tuning</div>]]></content>
+        <title type="html"><![CDATA[Savo-Shen/mju-dl-dinov3-locate: 闽江大学《深度学习》｜课堂分享 DINOv3 鸟种分类与前景分割 · 期末课设 DINO-Inspect 点击建档、实时追踪与双向防错]]></title>
+        <id>https://github.com/Savo-Shen/mju-dl-dinov3-locate</id>
+        <link href="https://github.com/Savo-Shen/mju-dl-dinov3-locate"/>
+        <updated>2026-12-25T10:25:08.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/49292942?u=0f586c55c1978e042d71d6842c42a0051a52869c&v=4" width="64" height="64" alt=""/><br/><div>闽江大学《深度学习》｜课堂分享 DINOv3 鸟种分类与前景分割 · 期末课设 DINO-Inspect 点击建档、实时追踪与双向防错</div>]]></content>
         <author>
-            <name>R2Squared</name>
-            <email>R2Squared@noreply.github.com</email>
-            <uri>https://github.com/R2Squared</uri>
+            <name>Savo-Shen</name>
+            <email>Savo-Shen@noreply.github.com</email>
+            <uri>https://github.com/Savo-Shen</uri>
         </author>
-        <published>2026-11-17T12:17:03.000Z</published>
+        <published>2026-09-18T04:21:55.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[microtaro/llm-agents-for-VisionModel: Train and improve pretrained vision models with AI agents. Choose from 78 models and components, including ResNet, Faster R-CNN, SAM 3 and DINOv3. Runs on Linux. On Windows, start the app in WSL2 and open it in your browser.]]></title>
-        <id>https://github.com/microtaro/llm-agents-for-VisionModel</id>
-        <link href="https://github.com/microtaro/llm-agents-for-VisionModel"/>
-        <updated>2026-12-24T08:51:27.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/170284001?v=4" width="64" height="64" alt=""/><br/><div>Train and improve pretrained vision models with AI agents. Choose from 78 models and components, including ResNet, Faster R-CNN, SAM 3 and DINOv3. Runs on Linux. On Windows, start the app in WSL2 and open it in your browser.</div>]]></content>
+        <title type="html"><![CDATA[canberkandemir/forest-drones: Finding People Under Dense Vegetation with DINOv3]]></title>
+        <id>https://github.com/canberkandemir/forest-drones</id>
+        <link href="https://github.com/canberkandemir/forest-drones"/>
+        <updated>2026-12-09T09:14:05.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/207846407?v=4" width="64" height="64" alt=""/><br/><div>Finding People Under Dense Vegetation with DINOv3</div>]]></content>
         <author>
-            <name>microtaro</name>
-            <email>microtaro@noreply.github.com</email>
-            <uri>https://github.com/microtaro</uri>
+            <name>canberkandemir</name>
+            <email>canberkandemir@noreply.github.com</email>
+            <uri>https://github.com/canberkandemir</uri>
         </author>
-        <published>2026-12-22T03:13:55.000Z</published>
+        <published>2026-10-22T11:07:28.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[kingmars2022/eurosat-foundation-models: How many labelled satellite images do you need? Benchmarks CNNs, ImageNet transfer, DINOv3, CLIP/SigLIP 2/RemoteCLIP and Qwen3.5 VLMs on EuroSAT with 0-500 labels per class: 170 runs on free T4 GPUs. Python, PyTorch, LoRA.]]></title>
-        <id>https://github.com/kingmars2022/eurosat-foundation-models</id>
-        <link href="https://github.com/kingmars2022/eurosat-foundation-models"/>
-        <updated>2026-12-24T07:34:39.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/107815039?u=9d128947ed1b55b57cb1da5e04c38c43c9d20813&v=4" width="64" height="64" alt=""/><br/><div>How many labelled satellite images do you need? Benchmarks CNNs, ImageNet transfer, DINOv3, CLIP/SigLIP 2/RemoteCLIP and Qwen3.5 VLMs on EuroSAT with 0-500 labels per class: 170 runs on free T4 GPUs. Python, PyTorch, LoRA.</div>]]></content>
+        <title type="html"><![CDATA[wzhlearning/DuoDINO-SC: Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”]]></title>
+        <id>https://github.com/wzhlearning/DuoDINO-SC</id>
+        <link href="https://github.com/wzhlearning/DuoDINO-SC"/>
+        <updated>2026-12-15T10:46:51.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/68187145?u=8afcf0ef55fa216ee511dbc97403dbb206955350&v=4" width="64" height="64" alt=""/><br/><div>Official Implementation of “DINOv2 Meets DINOv3: Boosting Semantic Correspondence via Synergy and Complementarity”</div>]]></content>
         <author>
-            <name>kingmars2022</name>
-            <email>kingmars2022@noreply.github.com</email>
-            <uri>https://github.com/kingmars2022</uri>
+            <name>wzhlearning</name>
+            <email>wzhlearning@noreply.github.com</email>
+            <uri>https://github.com/wzhlearning</uri>
         </author>
-        <published>2026-10-01T22:37:58.000Z</published>
+        <published>2026-12-02T02:30:42.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[etiennegodin/inat-phenology-cv: Multi-instance, multi-label plant phenology classification on 173k iNaturalist photos (BioCLIP 2, DINOv3, attention MIL)]]></title>
-        <id>https://github.com/etiennegodin/inat-phenology-cv</id>
-        <link href="https://github.com/etiennegodin/inat-phenology-cv"/>
-        <updated>2026-12-24T15:56:49.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/79350884?u=03c51d1ee8e989db4c0b2d02dd05d8c1da07dda0&v=4" width="64" height="64" alt=""/><br/><div>Multi-instance, multi-label plant phenology classification on 173k iNaturalist photos (BioCLIP 2, DINOv3, attention MIL)</div>]]></content>
+        <title type="html"><![CDATA[sahmedAdnan/biocluster: A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2]]></title>
+        <id>https://github.com/sahmedAdnan/biocluster</id>
+        <link href="https://github.com/sahmedAdnan/biocluster"/>
+        <updated>2026-12-22T17:01:13.000Z</updated>
+        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/121240366?v=4" width="64" height="64" alt=""/><br/><div>A modular, reproducible pipeline that tests whether biological images can be grouped by species without training labels. It extracts features using foundation models, runs multiple unsupervised clustering methods, and evaluates clustering quality using ground-truth species labels. It also helps to annotate the clusters using BioCLIP-2</div>]]></content>
         <author>
-            <name>etiennegodin</name>
-            <email>etiennegodin@noreply.github.com</email>
-            <uri>https://github.com/etiennegodin</uri>
+            <name>sahmedAdnan</name>
+            <email>sahmedAdnan@noreply.github.com</email>
+            <uri>https://github.com/sahmedAdnan</uri>
         </author>
-        <published>2026-04-24T18:59:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Irennnne/DINOv3-IML: [ICLR 2027] DINOv3 Beats Specialized Detectors: Revisiting Image Manipulation Localization from a Foundation Model Perspective]]></title>
-        <id>https://github.com/Irennnne/DINOv3-IML</id>
-        <link href="https://github.com/Irennnne/DINOv3-IML"/>
-        <updated>2026-12-24T03:44:52.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/99130111?v=4" width="64" height="64" alt=""/><br/><div>[ICLR 2027] DINOv3 Beats Specialized Detectors: Revisiting Image Manipulation Localization from a Foundation Model Perspective</div>]]></content>
-        <author>
-            <name>Irennnne</name>
-            <email>Irennnne@noreply.github.com</email>
-            <uri>https://github.com/Irennnne</uri>
-        </author>
-        <published>2026-04-14T09:06:01.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChenHongshan333/cp4281-as2: CP4281 (AI for Graphics, AY26/27 Sem1) Assignment 2. Image- and text-to-3D generation with TRELLIS.2 on a Slurm A100 cluster, with decoded flow-matching states and a composed 3D scene. ]]></title>
-        <id>https://github.com/ChenHongshan333/cp4281-as2</id>
-        <link href="https://github.com/ChenHongshan333/cp4281-as2"/>
-        <updated>2026-12-24T05:27:18.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/194691673?u=1aa6f1c20b1f269d9cdacb5f22a893c1bc8aeac0&v=4" width="64" height="64" alt=""/><br/><div>CP4281 (AI for Graphics, AY26/27 Sem1) Assignment 2. Image- and text-to-3D generation with TRELLIS.2 on a Slurm A100 cluster, with decoded flow-matching states and a composed 3D scene. </div>]]></content>
-        <author>
-            <name>ChenHongshan333</name>
-            <email>ChenHongshan333@noreply.github.com</email>
-            <uri>https://github.com/ChenHongshan333</uri>
-        </author>
-        <published>2026-09-15T07:11:33.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[bst-sesamex/sesamex-nx7-dinov3]]></title>
-        <id>https://github.com/bst-sesamex/sesamex-nx7-dinov3</id>
-        <link href="https://github.com/bst-sesamex/sesamex-nx7-dinov3"/>
-        <updated>2026-12-24T05:17:04.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/316498155?v=4" width="64" height="64" alt=""/><br/><div></div>]]></content>
-        <author>
-            <name>bst-sesamex</name>
-            <email>bst-sesamex@noreply.github.com</email>
-            <uri>https://github.com/bst-sesamex</uri>
-        </author>
-        <published>2026-12-23T16:58:03.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Core43/SuVQ: SuVQ: a compact PyTorch VQ-VAE image tokenizer with dual L2 codebooks, local-window attention, hybrid DINOv3+VGG16 perceptual loss, and a pixel-level U-Net GAN discriminator.]]></title>
-        <id>https://github.com/Core43/SuVQ</id>
-        <link href="https://github.com/Core43/SuVQ"/>
-        <updated>2026-12-24T04:30:55.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/320488024?u=cbd9fb536435e6e882ef39632aaf756cfbfab7ca&v=4" width="64" height="64" alt=""/><br/><div>SuVQ: a compact PyTorch VQ-VAE image tokenizer with dual L2 codebooks, local-window attention, hybrid DINOv3+VGG16 perceptual loss, and a pixel-level U-Net GAN discriminator.</div>]]></content>
-        <author>
-            <name>Core43</name>
-            <email>Core43@noreply.github.com</email>
-            <uri>https://github.com/Core43</uri>
-        </author>
-        <published>2026-12-24T04:30:01.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Angknpng/ATR: Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection]]></title>
-        <id>https://github.com/Angknpng/ATR</id>
-        <link href="https://github.com/Angknpng/ATR"/>
-        <updated>2026-12-22T07:38:26.000Z</updated>
-        <content type="html"><![CDATA[<img src="https://avatars.githubusercontent.com/u/40995761?u=cec7a159d51aec8e580b29f3a5d0f6e28a8ca7b8&v=4" width="64" height="64" alt=""/><br/><div>Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection</div>]]></content>
-        <author>
-            <name>Angknpng</name>
-            <email>Angknpng@noreply.github.com</email>
-            <uri>https://github.com/Angknpng</uri>
-        </author>
-        <published>2026-12-14T06:40:24.000Z</published>
+        <published>2026-10-04T00:03:29.000Z</published>
     </entry>
 </feed>
